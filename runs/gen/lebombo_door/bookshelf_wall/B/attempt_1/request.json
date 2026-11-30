@@ -1,0 +1,86 @@
+{
+  "room_id": "lebombo_door",
+  "case": "bookshelf_wall",
+  "variant": "B",
+  "attempt": 1,
+  "product": {
+    "id": "bookshelf",
+    "name": "bookshelf",
+    "dims_cm": {
+      "width": 80.0,
+      "depth": 30.0,
+      "height": 180.0
+    },
+    "placement": "against_wall"
+  },
+  "plan": "runs/plan/lebombo_door/bookshelf_wall",
+  "backend": "codex_image_gen",
+  "model": "gpt-image-2 (Codex built-in image_gen)",
+  "template_version": "v1",
+  "cache_key": "1f09e337fed66c9266c2c3eb",
+  "cache_hit": true,
+  "seconds": 39.444719,
+  "usage": {
+    "input_tokens": 53122,
+    "cached_input_tokens": 45312,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 497,
+    "reasoning_output_tokens": 0
+  },
+  "backend_meta": {
+    "thread_id": "01a22ce3-ee09-7013-bd05-ca03537d9676",
+    "codex_output": "$CODEX_HOME/generated_images/01a22ce3-ee09-7013-bd05-ca03537d9676/exec-60565210-6ccc-4e45-9b60-dd7af2bd7171.png",
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "orchestrator_reasoning_effort": "low",
+    "n_inputs": 2
+  },
+  "raw_size": [
+    1536,
+    1024
+  ],
+  "composite": {
+    "mode": "planned_mask_union_changed",
+    "alignment": {
+      "aligned": true,
+      "ecc": 0.995301,
+      "shift_px": 1.669031,
+      "linear_dev": 0.005142,
+      "warp": [
+        [
+          1.000972,
+          0.000786,
+          -1.154825
+        ],
+        [
+          -0.000299,
+          0.994858,
+          1.205007
+        ]
+      ]
+    },
+    "color_fit_gain_offset": [
+      [
+        1.039727,
+        -13.160274
+      ],
+      [
+        1.025056,
+        -6.351394
+      ],
+      [
+        1.026925,
+        -4.552672
+      ]
+    ],
+    "drift_outside_zone_mean_abs_raw": 10.557498,
+    "drift_outside_zone_mean_abs_after_align_color": 8.5778,
+    "changed_outside_zone_frac": 0.003653,
+    "edit_mask_px": 396981,
+    "composite_mask_px": 399045,
+    "composite_beyond_plan_px": 2064,
+    "zone_radius_px": 111
+  },
+  "cost_usd": null,
+  "cost_note": "Codex sign-in (subscription); no per-call price is returned",
+  "timestamp": "2026-11-30T15:04:17+00:00"
+}

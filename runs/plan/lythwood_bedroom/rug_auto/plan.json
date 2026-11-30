@@ -1,0 +1,238 @@
+{
+  "room_id": "lythwood_bedroom",
+  "request": {
+    "product_id": "rug_200x140",
+    "anchor_px": [
+      933.018599,
+      678.259542
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "rug_auto"
+  },
+  "product": {
+    "id": "rug_200x140",
+    "name": "rug",
+    "dims_cm": {
+      "width": 200.0,
+      "depth": 140.0,
+      "height": 1.0
+    },
+    "placement": "flat"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [
+    "nudged 33 cm away from a wall",
+    "2% of the rug lies under existing furniture"
+  ],
+  "pose": {
+    "center_cam_m": [
+      0.360688,
+      0.687979,
+      2.566547
+    ],
+    "center_floor_st_m": [
+      -1.529975,
+      -1.803524
+    ],
+    "center_px": [
+      866.899981,
+      700.642437
+    ],
+    "x_axis": [
+      0.526035,
+      0.192819,
+      -0.828316
+    ],
+    "z_axis_front": [
+      -0.850438,
+      0.126741,
+      -0.51058
+    ],
+    "distance_m": 2.365062,
+    "depth_z_m": 2.566547,
+    "front_vs_camera_deg": 49.691199
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        0.42996,
+        0.406441,
+        3.752269
+      ],
+      [
+        1.482029,
+        0.792079,
+        2.095636
+      ],
+      [
+        0.291416,
+        0.969516,
+        1.380824
+      ],
+      [
+        -0.760653,
+        0.583878,
+        3.037457
+      ],
+      [
+        0.429895,
+        0.396711,
+        3.749963
+      ],
+      [
+        1.481964,
+        0.782349,
+        2.09333
+      ],
+      [
+        0.291351,
+        0.959786,
+        1.378518
+      ],
+      [
+        -0.760719,
+        0.574148,
+        3.035151
+      ]
+    ],
+    "corners_px": [
+      [
+        848.639459,
+        588.228408
+      ],
+      [
+        1265.685046,
+        777.990619
+      ],
+      [
+        916.521355,
+        1006.117748
+      ],
+      [
+        591.765758,
+        647.27752
+      ],
+      [
+        848.6768,
+        586.449271
+      ],
+      [
+        1266.211455,
+        775.012584
+      ],
+      [
+        916.736511,
+        1001.977191
+      ],
+      [
+        591.616687,
+        645.12425
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -2.229975,
+        -2.803524
+      ],
+      [
+        -2.229975,
+        -0.803523
+      ],
+      [
+        -0.829975,
+        -0.803523
+      ],
+      [
+        -0.829975,
+        -2.803524
+      ]
+    ],
+    "footprint_px": [
+      [
+        848.639459,
+        588.228408
+      ],
+      [
+        1265.685046,
+        777.990619
+      ],
+      [
+        916.521355,
+        1006.117748
+      ],
+      [
+        591.765758,
+        647.27752
+      ]
+    ],
+    "silhouette_bbox_px": [
+      591.616687,
+      586.449271,
+      1266.211455,
+      1006.117748
+    ],
+    "silhouette_area_px": 138663
+  },
+  "target": {
+    "base_px": [
+      866.899981,
+      700.642437
+    ],
+    "top_px": [
+      866.971014,
+      698.14173
+    ],
+    "height_px": 2.501715,
+    "footprint_extent_px": 673.919288,
+    "footprint_extent_px_sigma": 35.789652,
+    "n": 30
+  },
+  "checks": {
+    "under_furniture_frac": 0.024927,
+    "footprint_cells": {
+      "cells": 6499,
+      "counts": {
+        "free floor": 6337,
+        "furniture/object": 162,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "target_frac_of_image": 0.658124,
+    "occluded_frac": 0.026481,
+    "edit_mask_frac_of_image": 0.123338,
+    "edit_margin_px": 20,
+    "shadow_assumption": "soft light: contact-shadow band only",
+    "auto_search": {
+      "n_candidates": 422,
+      "n_accepted": 60,
+      "rejection_reasons": {
+        "goes through a wall": 189,
+        "cut by the image border": 181,
+        "extends beyond the visible floor": 144,
+        "mostly hidden behind other objects": 64,
+        "product would be behind or too close to the camera": 14
+      }
+    },
+    "expected": "accept"
+  },
+  "wall": null
+}

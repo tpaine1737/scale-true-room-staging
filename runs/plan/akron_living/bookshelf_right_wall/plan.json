@@ -1,0 +1,247 @@
+{
+  "room_id": "akron_living",
+  "request": {
+    "product_id": "bookshelf",
+    "anchor_px": [
+      1000.0,
+      790.0
+    ],
+    "against_wall": true,
+    "axis": "auto",
+    "label": "bookshelf_right_wall"
+  },
+  "product": {
+    "id": "bookshelf",
+    "name": "bookshelf",
+    "dims_cm": {
+      "width": 80.0,
+      "depth": 30.0,
+      "height": 180.0
+    },
+    "placement": "against_wall"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [],
+  "pose": {
+    "center_cam_m": [
+      1.245946,
+      1.260002,
+      3.072362
+    ],
+    "center_floor_st_m": [
+      -3.081436,
+      -1.224829
+    ],
+    "center_px": [
+      1024.739332,
+      771.635725
+    ],
+    "x_axis": [
+      0.722364,
+      -0.00022,
+      -0.691513
+    ],
+    "z_axis_front": [
+      -0.691513,
+      -0.000385,
+      -0.722364
+    ],
+    "distance_m": 3.315939,
+    "depth_z_m": 3.072362,
+    "front_vs_camera_deg": 21.677151
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        1.060727,
+        1.260147,
+        3.457322
+      ],
+      [
+        1.638618,
+        1.259971,
+        2.904111
+      ],
+      [
+        1.431164,
+        1.259856,
+        2.687402
+      ],
+      [
+        0.853273,
+        1.260032,
+        3.240612
+      ],
+      [
+        1.06092,
+        -0.539853,
+        3.458096
+      ],
+      [
+        1.638811,
+        -0.540029,
+        2.904885
+      ],
+      [
+        1.431357,
+        -0.540144,
+        2.688176
+      ],
+      [
+        0.853466,
+        -0.539968,
+        3.241386
+      ]
+    ],
+    "corners_px": [
+      [
+        962.2359,
+        742.752945
+      ],
+      [
+        1125.215424,
+        786.671188
+      ],
+      [
+        1105.149506,
+        808.793193
+      ],
+      [
+        934.696553,
+        758.161525
+      ],
+      [
+        962.227686,
+        413.166564
+      ],
+      [
+        1125.16222,
+        394.306221
+      ],
+      [
+        1105.09779,
+        384.791081
+      ],
+      [
+        934.694366,
+        406.536327
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -3.231436,
+        -1.624829
+      ],
+      [
+        -3.231436,
+        -0.824829
+      ],
+      [
+        -2.931436,
+        -0.824829
+      ],
+      [
+        -2.931436,
+        -1.624829
+      ]
+    ],
+    "footprint_px": [
+      [
+        962.2359,
+        742.752945
+      ],
+      [
+        1125.215424,
+        786.671188
+      ],
+      [
+        1105.149506,
+        808.793193
+      ],
+      [
+        934.696553,
+        758.161525
+      ]
+    ],
+    "silhouette_bbox_px": [
+      934.694366,
+      384.791081,
+      1125.215424,
+      808.793193
+    ],
+    "silhouette_area_px": 74601
+  },
+  "target": {
+    "base_px": [
+      1024.739332,
+      771.635725
+    ],
+    "top_px": [
+      1024.714347,
+      400.756066
+    ],
+    "height_px": 370.87966,
+    "height_px_sigma": 5.693552,
+    "height_px_mc_mean": 372.857093,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 444,
+      "counts": {
+        "free floor": 444,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 1.07093
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.0,
+        "clearance_m": 2.403697
+      }
+    ],
+    "window_covered_frac": 0.0,
+    "target_frac_of_image": 0.362187,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.085211,
+    "edit_margin_px": 11,
+    "shadow_assumption": "hard light: footprint swept 40 deg sun elevation (assumed)",
+    "expected": "accept"
+  },
+  "wall": {
+    "axis": "s",
+    "offset_m": -3.251436,
+    "extent_m": [
+      -5.056102,
+      0.383898
+    ],
+    "room_side": 1,
+    "anchor_distance_m": 0.451302,
+    "gap_m": 0.02,
+    "shift_along_m": 0.0
+  }
+}

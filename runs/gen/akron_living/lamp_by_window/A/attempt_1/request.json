@@ -1,0 +1,48 @@
+{
+  "room_id": "akron_living",
+  "case": "lamp_by_window",
+  "variant": "A",
+  "attempt": 1,
+  "product": {
+    "id": "floor_lamp",
+    "name": "floor lamp",
+    "dims_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "placement": "free"
+  },
+  "plan": "runs/plan/akron_living/lamp_by_window",
+  "backend": "codex_image_gen",
+  "model": "gpt-image-2 (Codex built-in image_gen)",
+  "template_version": "v1",
+  "cache_key": "83f03ab0d53f00eac516a8e1",
+  "cache_hit": true,
+  "seconds": 33.977747,
+  "usage": {
+    "input_tokens": 46962,
+    "cached_input_tokens": 38400,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 345,
+    "reasoning_output_tokens": 0
+  },
+  "backend_meta": {
+    "thread_id": "01a22ceb-bc53-7ed2-92b6-e0814a6bcd46",
+    "codex_output": "$CODEX_HOME/generated_images/01a22ceb-bc53-7ed2-92b6-e0814a6bcd46/exec-b7dcdf9d-01ae-4049-b821-878c53ec1a3a.png",
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "orchestrator_reasoning_effort": "low",
+    "n_inputs": 1
+  },
+  "raw_size": [
+    1536,
+    1024
+  ],
+  "composite": {
+    "mode": "none",
+    "mean_abs_diff_raw": 8.211039
+  },
+  "cost_usd": null,
+  "cost_note": "Codex sign-in (subscription); no per-call price is returned",
+  "timestamp": "2026-11-30T15:04:13+00:00"
+}

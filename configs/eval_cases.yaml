@@ -1,0 +1,17 @@
+# Evaluation set: the 11 placements accepted by the planner (configs/plan_demo.yaml).
+# `location` is the only placement hint given to the prompt-only baseline (variant A).
+# Variant B = guided generation, first attempt. Variant C = B + verification loop
+# (geometric check, up to 3 attempts with a corrective prompt).
+max_attempts: 3
+cases:
+  - {room: akron_living, plan: sofa_window_wall, location: "against the wall under the window"}
+  - {room: akron_living, plan: lamp_by_window, location: "on the floor to the right of the window, next to the front door"}
+  - {room: akron_living, plan: rug_center, location: "on the floor in the middle of the room"}
+  - {room: akron_living, plan: bookshelf_right_wall, location: "against the long wall on the right"}
+  - {room: akron_living, plan: plant_auto, location: "on the floor in the foreground, slightly right of centre"}
+  - {room: akron_living, plan: armchair_auto, location: "on the floor in the foreground, right of centre, facing the camera"}
+  - {room: lebombo_door, plan: lamp_between_door_window, location: "on the floor between the door and the window"}
+  - {room: lebombo_door, plan: bookshelf_wall, location: "against the wall between the door and the window"}
+  - {room: lythwood_bedroom, plan: armchair_auto, location: "in the free space between the bed and the desk"}
+  - {room: lythwood_bedroom, plan: lamp_auto, location: "on the floor near the closed door"}
+  - {room: lythwood_bedroom, plan: rug_auto, location: "on the carpet between the bed and the desk"}

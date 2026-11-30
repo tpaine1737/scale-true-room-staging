@@ -1,0 +1,82 @@
+# Products with real-world dimensions (cm). Generic designs only: no brands, no logos.
+#
+# dims_cm is the overall bounding box that verification measures:
+#   width  = along the product's own x axis (left-right when facing its front)
+#   depth  = front-back
+#   height = floor to top
+# parts approximate the silhouette for the edit mask (union of boxes / cylinders);
+# z0 is the bottom of a part above the floor.
+# placement:
+#   against_wall : back face snapped to the nearest wall, width along the wall
+#   free         : stands anywhere on free floor, front faces the camera
+#   flat         : lies on the floor (rugs); only the footprint is measured
+
+products:
+  sofa_3seat:
+    name: "three-seat sofa"
+    category: sofa
+    dims_cm: {width: 210, depth: 90, height: 85}
+    placement: against_wall
+    parts:
+      - {shape: box, width: 210, depth: 90, height: 85, z0: 0}
+    prompt:
+      description: "a modern three-seat sofa with a low straight back, square arms, loose seat cushions and slim wooden legs"
+      material: "warm grey woven linen upholstery (matte, no sheen); oiled light-oak legs"
+
+  floor_lamp:
+    name: "floor lamp"
+    category: lamp
+    dims_cm: {width: 45, depth: 45, height: 160}
+    placement: free
+    parts:
+      - {shape: cylinder, diameter: 30, height: 3, z0: 0}      # round weighted base
+      - {shape: cylinder, diameter: 4, height: 126, z0: 3}     # pole
+      - {shape: cylinder, diameter: 45, height: 31, z0: 129}   # drum shade, top at 160
+    prompt:
+      description: "a floor lamp with a round weighted base, a thin straight pole and a cylindrical drum shade"
+      material: "matte black powder-coated steel; off-white translucent linen shade; the lamp is switched off"
+
+  rug_200x140:
+    name: "rug"
+    category: rug
+    dims_cm: {width: 200, depth: 140, height: 1}
+    placement: flat
+    parts:
+      - {shape: box, width: 200, depth: 140, height: 1, z0: 0}
+    prompt:
+      description: "a rectangular low-pile wool rug with a subtle abstract pattern"
+      material: "matte wool in muted beige and warm grey, no sheen, flat on the floor"
+
+  potted_plant:
+    name: "potted plant"
+    category: plant
+    dims_cm: {width: 60, depth: 60, height: 120}
+    placement: free
+    parts:
+      - {shape: cylinder, diameter: 34, height: 40, z0: 0}     # pot
+      - {shape: cylinder, diameter: 60, height: 80, z0: 40}    # foliage envelope
+    prompt:
+      description: "a fiddle-leaf fig plant in a round ceramic pot"
+      material: "matte white ceramic pot; broad glossy dark-green leaves"
+
+  bookshelf:
+    name: "bookshelf"
+    category: bookshelf
+    dims_cm: {width: 80, depth: 30, height: 180}
+    placement: against_wall
+    parts:
+      - {shape: box, width: 80, depth: 30, height: 180, z0: 0}
+    prompt:
+      description: "a tall open bookshelf with five fixed shelves holding a few plain books and storage boxes"
+      material: "light oak veneer with a satin finish; books with plain unlabeled spines"
+
+  armchair:
+    name: "armchair"
+    category: armchair
+    dims_cm: {width: 80, depth: 85, height: 95}
+    placement: free
+    parts:
+      - {shape: box, width: 80, depth: 85, height: 95, z0: 0}
+    prompt:
+      description: "a lounge armchair with a high back, wide armrests and tapered legs"
+      material: "olive-green boucle fabric (matte, textured); walnut legs"

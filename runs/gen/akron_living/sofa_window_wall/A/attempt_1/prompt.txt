@@ -1,0 +1,6 @@
+Use case: precise-object-edit
+Input images: Image 1 = edit target (photo of a living room).
+Primary request: Add a modern three-seat sofa with a low straight back, square arms, loose seat cushions and slim wooden legs against the wall under the window in this room photo. Real size 210 cm wide, 90 cm deep, 85 cm high.
+Materials/textures: warm grey woven linen upholstery (matte, no sheen); oiled light-oak legs.
+Constraints: photorealistic; keep the rest of the room unchanged; output the full room photo with the same framing.
+Avoid: labels or text; extra objects.

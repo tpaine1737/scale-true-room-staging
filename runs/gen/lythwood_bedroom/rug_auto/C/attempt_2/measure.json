@@ -1,0 +1,44 @@
+{
+  "locate": {
+    "found": true,
+    "how": "planned box",
+    "sam_score": 0.93883,
+    "box": [
+      456.697733,
+      451.530317,
+      1401.130409,
+      1023
+    ],
+    "changed_px": 104178,
+    "mask_px": 122525
+  },
+  "product": "rug_200x140",
+  "real_cm": {
+    "width": 200.0,
+    "depth": 140.0,
+    "height": 1.0
+  },
+  "tolerance": 0.07,
+  "measured_cm": {
+    "length": 190.818303,
+    "width": 138.555371
+  },
+  "errors_pct": {
+    "length": -4.590849,
+    "width": -1.031878
+  },
+  "primary": "footprint (worst of length / width)",
+  "primary_error_pct": -4.590849,
+  "measurement_rel_sigma_pct": 5.310673,
+  "pass": true,
+  "status": "pass",
+  "seconds": 38.204218,
+  "usage": {
+    "input_tokens": 53229,
+    "cached_input_tokens": 40448,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 407,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 12.89948
+}

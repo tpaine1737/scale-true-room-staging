@@ -1,0 +1,223 @@
+{
+  "room_id": "akron_living",
+  "request": {
+    "product_id": "rug_200x140",
+    "anchor_px": [
+      704.651085,
+      777.904764
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "rug_center"
+  },
+  "product": {
+    "id": "rug_200x140",
+    "name": "rug",
+    "dims_cm": {
+      "width": 200.0,
+      "depth": 140.0,
+      "height": 1.0
+    },
+    "placement": "flat"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [],
+  "pose": {
+    "center_cam_m": [
+      -0.300135,
+      1.259805,
+      2.999458
+    ],
+    "center_floor_st_m": [
+      -1.959638,
+      -2.291248
+    ],
+    "center_px": [
+      704.651085,
+      777.904764
+    ],
+    "x_axis": [
+      0.691513,
+      0.000385,
+      0.722364
+    ],
+    "z_axis_front": [
+      0.722364,
+      -0.00022,
+      -0.691513
+    ],
+    "distance_m": 3.014962,
+    "depth_z_m": 2.999458,
+    "front_vs_camera_deg": 40.539405
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -1.497303,
+        1.259574,
+        2.761153
+      ],
+      [
+        -0.114277,
+        1.260343,
+        4.205881
+      ],
+      [
+        0.897033,
+        1.260035,
+        3.237763
+      ],
+      [
+        -0.485993,
+        1.259266,
+        1.793035
+      ],
+      [
+        -1.497302,
+        1.249574,
+        2.761157
+      ],
+      [
+        -0.114276,
+        1.250343,
+        4.205885
+      ],
+      [
+        0.897034,
+        1.250035,
+        3.237767
+      ],
+      [
+        -0.485992,
+        1.249266,
+        1.793039
+      ]
+    ],
+    "corners_px": [
+      [
+        424.691327,
+        800.80115
+      ],
+      [
+        750.798501,
+        701.713207
+      ],
+      [
+        943.399813,
+        758.378804
+      ],
+      [
+        596.404145,
+        956.625559
+      ],
+      [
+        424.692107,
+        798.507856
+      ],
+      [
+        750.79868,
+        700.207764
+      ],
+      [
+        943.39979,
+        756.423147
+      ],
+      [
+        596.404934,
+        953.09367
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -0.959638,
+        -2.991248
+      ],
+      [
+        -2.959638,
+        -2.991248
+      ],
+      [
+        -2.959638,
+        -1.591248
+      ],
+      [
+        -0.959638,
+        -1.591248
+      ]
+    ],
+    "footprint_px": [
+      [
+        424.691327,
+        800.80115
+      ],
+      [
+        750.798501,
+        701.713207
+      ],
+      [
+        943.399813,
+        758.378804
+      ],
+      [
+        596.404145,
+        956.625559
+      ]
+    ],
+    "silhouette_bbox_px": [
+      424.691327,
+      700.207764,
+      943.399813,
+      956.625559
+    ],
+    "silhouette_area_px": 64273
+  },
+  "target": {
+    "base_px": [
+      704.651085,
+      777.904764
+    ],
+    "top_px": [
+      704.651402,
+      775.793703
+    ],
+    "height_px": 2.111061,
+    "footprint_extent_px": 518.708486,
+    "footprint_extent_px_sigma": 8.019413,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 6499,
+      "counts": {
+        "free floor": 6499,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "target_frac_of_image": 0.506551,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.060237,
+    "edit_margin_px": 16,
+    "shadow_assumption": "hard light: footprint swept 40 deg sun elevation (assumed)",
+    "expected": "accept"
+  },
+  "wall": null
+}

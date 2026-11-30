@@ -1,0 +1,30 @@
+{
+  "walls": [
+    {
+      "axis": "s",
+      "offset": -2.249975,
+      "lo": -2.893524,
+      "hi": -1.773524,
+      "room_side": 1,
+      "support_m": 1.12
+    },
+    {
+      "axis": "t",
+      "offset": -2.936336,
+      "lo": -2.209975,
+      "hi": -0.749975,
+      "room_side": 1,
+      "support_m": 1.28
+    },
+    {
+      "axis": "t",
+      "offset": -1.802095,
+      "lo": -3.089975,
+      "hi": -2.249975,
+      "room_side": 1,
+      "support_m": 0.84
+    }
+  ],
+  "cell_m": 0.02,
+  "free_area_m2": 4.2096
+}

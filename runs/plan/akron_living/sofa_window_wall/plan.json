@@ -1,0 +1,246 @@
+{
+  "room_id": "akron_living",
+  "request": {
+    "product_id": "sofa_3seat",
+    "anchor_px": [
+      380.0,
+      760.0
+    ],
+    "against_wall": true,
+    "axis": "auto",
+    "label": "sofa_window_wall"
+  },
+  "product": {
+    "id": "sofa_3seat",
+    "name": "three-seat sofa",
+    "dims_cm": {
+      "width": 210.0,
+      "depth": 90.0,
+      "height": 85.0
+    },
+    "placement": "against_wall"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [],
+  "pose": {
+    "center_cam_m": [
+      -2.676943,
+      1.259934,
+      3.891726
+    ],
+    "center_floor_st_m": [
+      -0.960586,
+      -4.625184
+    ],
+    "center_px": [
+      332.5257,
+      716.961052
+    ],
+    "x_axis": [
+      0.691513,
+      0.000385,
+      0.722364
+    ],
+    "z_axis_front": [
+      0.722364,
+      -0.00022,
+      -0.691513
+    ],
+    "distance_m": 4.72388,
+    "depth_z_m": 3.891726,
+    "front_vs_camera_deg": 11.732719
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -3.728095,
+        1.259629,
+        3.444424
+      ],
+      [
+        -2.275918,
+        1.260437,
+        4.961389
+      ],
+      [
+        -1.62579,
+        1.260239,
+        4.339027
+      ],
+      [
+        -3.077967,
+        1.259431,
+        2.822063
+      ],
+      [
+        -3.728004,
+        0.409629,
+        3.44479
+      ],
+      [
+        -2.275827,
+        0.410437,
+        4.961754
+      ],
+      [
+        -1.625699,
+        0.410239,
+        4.339393
+      ],
+      [
+        -3.077876,
+        0.409431,
+        2.822428
+      ]
+    ],
+    "corners_px": [
+      [
+        82.770568,
+        743.521765
+      ],
+      [
+        477.585011,
+        672.836129
+      ],
+      [
+        530.787354,
+        695.876516
+      ],
+      [
+        77.501026,
+        794.535829
+      ],
+      [
+        82.859987,
+        587.282512
+      ],
+      [
+        477.618009,
+        564.369336
+      ],
+      [
+        530.820604,
+        571.851324
+      ],
+      [
+        77.610845,
+        603.838316
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        0.089414,
+        -5.075184
+      ],
+      [
+        -2.010586,
+        -5.075184
+      ],
+      [
+        -2.010586,
+        -4.175183
+      ],
+      [
+        0.089414,
+        -4.175183
+      ]
+    ],
+    "footprint_px": [
+      [
+        82.770568,
+        743.521765
+      ],
+      [
+        477.585011,
+        672.836129
+      ],
+      [
+        530.787354,
+        695.876516
+      ],
+      [
+        77.501026,
+        794.535829
+      ]
+    ],
+    "silhouette_bbox_px": [
+      77.501026,
+      564.369336,
+      530.820604,
+      794.535829
+    ],
+    "silhouette_area_px": 77925
+  },
+  "target": {
+    "base_px": [
+      332.5257,
+      716.961052
+    ],
+    "top_px": [
+      332.581388,
+      578.680198
+    ],
+    "height_px": 138.280864,
+    "height_px_sigma": 2.219447,
+    "height_px_mc_mean": 139.18705,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 4284,
+      "counts": {
+        "free floor": 4284,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 4.290707
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.0,
+        "clearance_m": 1.181824
+      }
+    ],
+    "target_frac_of_image": 0.13504,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.086174,
+    "edit_margin_px": 6,
+    "shadow_assumption": "hard light: footprint swept 40 deg sun elevation (assumed)",
+    "expected": "accept"
+  },
+  "wall": {
+    "axis": "t",
+    "offset_m": -5.095183,
+    "extent_m": [
+      -3.196953,
+      0.323047
+    ],
+    "room_side": 1,
+    "anchor_distance_m": 1.447473,
+    "gap_m": 0.02,
+    "shift_along_m": 0.0
+  }
+}

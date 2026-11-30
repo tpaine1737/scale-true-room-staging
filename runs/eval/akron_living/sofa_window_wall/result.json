@@ -1,0 +1,304 @@
+{
+  "room": "akron_living",
+  "case": "sofa_window_wall",
+  "product": "sofa_3seat",
+  "real_cm": {
+    "width": 210.0,
+    "depth": 90.0,
+    "height": 85.0
+  },
+  "A": {
+    "locate": {
+      "found": true,
+      "how": "new pixels of the product class (Mask2Former) + SAM 2",
+      "sam_score": 0.968086,
+      "box": [
+        54.2,
+        487.2,
+        696.8,
+        849.8
+      ],
+      "changed_px": 149950,
+      "mask_px": 52440
+    },
+    "product": "sofa_3seat",
+    "real_cm": {
+      "width": 210.0,
+      "depth": 90.0,
+      "height": 85.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 148,
+    "measured_cm": {
+      "height": 73.67648,
+      "base_width_along_axis": 234.360618
+    },
+    "height_methods_cm": {
+      "vertical_lines": 66.584984,
+      "depth_top": 73.67648,
+      "used": "depth_top"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.05378,
+      "n_px": 48325,
+      "p90": 0.67166
+    },
+    "errors_pct": {
+      "height": -13.321788
+    },
+    "primary": "height",
+    "n_lines": 30,
+    "line_spread_pct": 21.107515,
+    "primary_error_pct": -13.321788,
+    "measurement_rel_sigma_pct": 1.605028,
+    "pass": false,
+    "status": "fail",
+    "reason": "height too small by 13%",
+    "seconds": 35.976532,
+    "usage": {
+      "input_tokens": 46928,
+      "cached_input_tokens": 43264,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 323,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 11.028971
+  },
+  "B": {
+    "locate": {
+      "found": true,
+      "how": "planned box",
+      "sam_score": 0.919437,
+      "box": [
+        0,
+        473.70542,
+        621.48452,
+        885.199745
+      ],
+      "changed_px": 124944,
+      "mask_px": 67996
+    },
+    "product": "sofa_3seat",
+    "real_cm": {
+      "width": 210.0,
+      "depth": 90.0,
+      "height": 85.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 164,
+    "measured_cm": {
+      "height": 78.59433,
+      "base_width_along_axis": 228.372807
+    },
+    "height_methods_cm": {
+      "vertical_lines": 65.539526,
+      "depth_top": 78.59433,
+      "used": "depth_top"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.055953,
+      "n_px": 63118,
+      "p90": 0.712968
+    },
+    "errors_pct": {
+      "height": -7.536082
+    },
+    "primary": "height",
+    "n_lines": 34,
+    "line_spread_pct": 17.371788,
+    "primary_error_pct": -7.536082,
+    "measurement_rel_sigma_pct": 1.605028,
+    "pass": false,
+    "status": "fail",
+    "reason": "height too small by 8%",
+    "seconds": 39.295762,
+    "usage": {
+      "input_tokens": 53028,
+      "cached_input_tokens": 40448,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 401,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 7.880153
+  },
+  "C": {
+    "attempt": 2,
+    "dir": "runs/gen/akron_living/sofa_window_wall/C/attempt_2",
+    "locate": {
+      "found": true,
+      "how": "planned box",
+      "sam_score": 0.969657,
+      "box": [
+        0,
+        473.70542,
+        621.48452,
+        885.199745
+      ],
+      "changed_px": 132093,
+      "mask_px": 73777
+    },
+    "product": "sofa_3seat",
+    "real_cm": {
+      "width": 210.0,
+      "depth": 90.0,
+      "height": 85.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 165,
+    "measured_cm": {
+      "height": 81.790264,
+      "base_width_along_axis": 227.948077
+    },
+    "height_methods_cm": {
+      "vertical_lines": 73.088017,
+      "depth_top": 81.790264,
+      "used": "depth_top"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.064246,
+      "n_px": 68941,
+      "p90": 0.747424
+    },
+    "errors_pct": {
+      "height": -3.77616
+    },
+    "primary": "height",
+    "n_lines": 34,
+    "line_spread_pct": 9.681101,
+    "primary_error_pct": -3.77616,
+    "measurement_rel_sigma_pct": 1.605028,
+    "pass": true,
+    "status": "pass",
+    "seconds": 38.299746,
+    "usage": {
+      "input_tokens": 53330,
+      "cached_input_tokens": 45312,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 562,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 8.185267,
+    "attempts_used": 2,
+    "accepted": true
+  },
+  "C_attempts": [
+    {
+      "attempt": 1,
+      "dir": "runs/gen/akron_living/sofa_window_wall/B/attempt_1",
+      "locate": {
+        "found": true,
+        "how": "planned box",
+        "sam_score": 0.919437,
+        "box": [
+          0,
+          473.70542,
+          621.48452,
+          885.199745
+        ],
+        "changed_px": 124944,
+        "mask_px": 67996
+      },
+      "product": "sofa_3seat",
+      "real_cm": {
+        "width": 210.0,
+        "depth": 90.0,
+        "height": 85.0
+      },
+      "tolerance": 0.07,
+      "floor_contact_lines": 164,
+      "measured_cm": {
+        "height": 78.59433,
+        "base_width_along_axis": 228.372807
+      },
+      "height_methods_cm": {
+        "vertical_lines": 65.539526,
+        "depth_top": 78.59433,
+        "used": "depth_top"
+      },
+      "depth_info": {
+        "depth_scale_ratio": 1.055953,
+        "n_px": 63118,
+        "p90": 0.712968
+      },
+      "errors_pct": {
+        "height": -7.536082
+      },
+      "primary": "height",
+      "n_lines": 34,
+      "line_spread_pct": 17.371788,
+      "primary_error_pct": -7.536082,
+      "measurement_rel_sigma_pct": 1.605028,
+      "pass": false,
+      "status": "fail",
+      "reason": "height too small by 8%",
+      "seconds": 39.295762,
+      "usage": {
+        "input_tokens": 53028,
+        "cached_input_tokens": 40448,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 401,
+        "reasoning_output_tokens": 0
+      },
+      "drift_raw": 7.880153
+    },
+    {
+      "attempt": 2,
+      "dir": "runs/gen/akron_living/sofa_window_wall/C/attempt_2",
+      "locate": {
+        "found": true,
+        "how": "planned box",
+        "sam_score": 0.969657,
+        "box": [
+          0,
+          473.70542,
+          621.48452,
+          885.199745
+        ],
+        "changed_px": 132093,
+        "mask_px": 73777
+      },
+      "product": "sofa_3seat",
+      "real_cm": {
+        "width": 210.0,
+        "depth": 90.0,
+        "height": 85.0
+      },
+      "tolerance": 0.07,
+      "floor_contact_lines": 165,
+      "measured_cm": {
+        "height": 81.790264,
+        "base_width_along_axis": 227.948077
+      },
+      "height_methods_cm": {
+        "vertical_lines": 73.088017,
+        "depth_top": 81.790264,
+        "used": "depth_top"
+      },
+      "depth_info": {
+        "depth_scale_ratio": 1.064246,
+        "n_px": 68941,
+        "p90": 0.747424
+      },
+      "errors_pct": {
+        "height": -3.77616
+      },
+      "primary": "height",
+      "n_lines": 34,
+      "line_spread_pct": 9.681101,
+      "primary_error_pct": -3.77616,
+      "measurement_rel_sigma_pct": 1.605028,
+      "pass": true,
+      "status": "pass",
+      "seconds": 38.299746,
+      "usage": {
+        "input_tokens": 53330,
+        "cached_input_tokens": 45312,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 562,
+        "reasoning_output_tokens": 0
+      },
+      "drift_raw": 8.185267
+    }
+  ],
+  "wall_seconds": 2.233426
+}

@@ -1,0 +1,57 @@
+{
+  "locate": {
+    "found": true,
+    "how": "planned box",
+    "sam_score": 0.953429,
+    "box": [
+      620.996665,
+      442.479241,
+      990.763789,
+      1023
+    ],
+    "changed_px": 137738,
+    "mask_px": 49187
+  },
+  "product": "potted_plant",
+  "real_cm": {
+    "width": 60.0,
+    "depth": 60.0,
+    "height": 120.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 68,
+  "measured_cm": {
+    "height": 114.924687,
+    "base_width_along_axis": 157.241061
+  },
+  "height_methods_cm": {
+    "vertical_lines": 113.144579,
+    "depth_top": 114.924687,
+    "used": "depth_top"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.073418,
+    "n_px": 42076,
+    "p90": 1.038288
+  },
+  "height_methods_disagreement_pct": 1.548935,
+  "errors_pct": {
+    "height": -4.229427
+  },
+  "primary": "height",
+  "n_lines": 68,
+  "line_spread_pct": 14.481832,
+  "primary_error_pct": -4.229427,
+  "measurement_rel_sigma_pct": 1.553991,
+  "pass": true,
+  "status": "pass",
+  "seconds": 36.925182,
+  "usage": {
+    "input_tokens": 51155,
+    "cached_input_tokens": 40192,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 415,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 8.025126
+}

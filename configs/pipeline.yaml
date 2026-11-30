@@ -1,0 +1,13 @@
+# Pipeline configuration. Every threshold and prior lives here, not in code.
+
+scene:
+  lsd_min_len_frac: 0.015        # minimum segment length as a fraction of the image diagonal
+  vp_sigma_deg: 1.0              # angular tolerance of the Manhattan score
+  vp_bootstrap: 30               # bootstrap resamples for the focal-length uncertainty
+  fov_prior_deg: {mean: 70.0, sigma: 15.0}   # used only when vanishing points are weak
+  vp_f_sigma_floor_rel: 0.03     # systematic floor on focal sigma (bootstrap only sees sampling noise)
+  level_pitch_deg: 1.5           # below this the image is treated as level / upright-corrected:
+                                 # the principal-point row is estimated instead of assumed
+  metric_depth_rel_sigma: 0.15   # assumed 1-sigma relative error of monocular metric depth
+  metric_depth_canonical_hfov_deg: 60.0   # Hypersim training camera of DA-V2 metric-indoor
+  door_refine_sam: true          # refine semantic door masks with a SAM 2 box prompt

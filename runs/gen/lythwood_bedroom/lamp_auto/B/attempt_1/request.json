@@ -1,0 +1,86 @@
+{
+  "room_id": "lythwood_bedroom",
+  "case": "lamp_auto",
+  "variant": "B",
+  "attempt": 1,
+  "product": {
+    "id": "floor_lamp",
+    "name": "floor lamp",
+    "dims_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "placement": "free"
+  },
+  "plan": "runs/plan/lythwood_bedroom/lamp_auto",
+  "backend": "codex_image_gen",
+  "model": "gpt-image-2 (Codex built-in image_gen)",
+  "template_version": "v1",
+  "cache_key": "4366f2766a0f7e4521baa93e",
+  "cache_hit": true,
+  "seconds": 42.840226,
+  "usage": {
+    "input_tokens": 51254,
+    "cached_input_tokens": 40192,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 527,
+    "reasoning_output_tokens": 0
+  },
+  "backend_meta": {
+    "thread_id": "01a22ce4-8a3c-7830-b5cf-b4e50e97c03f",
+    "codex_output": "$CODEX_HOME/generated_images/01a22ce4-8a3c-7830-b5cf-b4e50e97c03f/exec-e709c113-a9f4-4008-992a-82d53c9ba5a0.png",
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "orchestrator_reasoning_effort": "low",
+    "n_inputs": 2
+  },
+  "raw_size": [
+    1536,
+    1024
+  ],
+  "composite": {
+    "mode": "planned_mask_union_changed",
+    "alignment": {
+      "aligned": true,
+      "ecc": 0.992719,
+      "shift_px": 0.908414,
+      "linear_dev": 0.001822,
+      "warp": [
+        [
+          1.000065,
+          0.000514,
+          -0.239042
+        ],
+        [
+          -2.9e-05,
+          0.998178,
+          0.876398
+        ]
+      ]
+    },
+    "color_fit_gain_offset": [
+      [
+        0.895362,
+        7.123791
+      ],
+      [
+        0.911227,
+        5.545085
+      ],
+      [
+        0.907863,
+        3.171876
+      ]
+    ],
+    "drift_outside_zone_mean_abs_raw": 12.778943,
+    "drift_outside_zone_mean_abs_after_align_color": 6.941584,
+    "changed_outside_zone_frac": 0.000225,
+    "edit_mask_px": 35102,
+    "composite_mask_px": 36586,
+    "composite_beyond_plan_px": 1484,
+    "zone_radius_px": 54
+  },
+  "cost_usd": null,
+  "cost_note": "Codex sign-in (subscription); no per-call price is returned",
+  "timestamp": "2026-11-30T15:04:17+00:00"
+}

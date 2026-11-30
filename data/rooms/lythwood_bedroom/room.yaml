@@ -1,0 +1,37 @@
+room_id: lythwood_bedroom
+source:
+  name: Lythwood Room (Poly Haven HDRI)
+  url: https://polyhaven.com/a/lythwood_room
+  file_url: https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/lythwood_room.jpg
+  md5: 004ed677597376a17b4642f4d6e61883
+  author: Greg Zaal
+  license: CC0 1.0
+room_type: bedroom
+region: ZA
+priors:
+  door_height_cm:
+    mean: 203.2
+    sigma: 5.0
+    note: South African standard leaf 813 x 2032 mm; sigma covers what the mask includes
+      (frame, sill, hidden track)
+  ceiling_height_cm:
+    mean: 255.0
+    sigma: 15.0
+    note: generic residential prior
+image_size:
+- 1536
+- 1024
+render:
+  hfov_deg: 95.0
+  yaw_deg: 250.0
+  pitch_deg: -14.0
+  roll_deg: 0.5
+ground_truth:
+  f_px: 703.7423
+  cx: 768.0
+  cy: 512.0
+  hfov_deg: 95.0
+  pitch_deg: -14.0
+  roll_deg: 0.5
+  note: exact by construction (pinhole view rendered from a levelled panorama)
+image_sha256: bfbe0c06966bb3eaed241adca03fb3b1f08e06c4ca50a340af34d199c88106c2

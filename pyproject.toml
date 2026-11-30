@@ -1,0 +1,47 @@
+[project]
+name = "scaletrue"
+version = "0.1.0"
+description = "Scale-true room staging: place products in room photos at measured physical scale, with a closed verification loop."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "opencv-python>=4.10",
+    "pillow>=10.4",
+    "pyyaml>=6.0",
+    "pydantic>=2.8",
+    "typer>=0.12",
+    "rich>=13.7",
+    "matplotlib>=3.9",
+    "torch>=2.5",
+    "transformers>=4.56",
+    "safetensors>=0.4",
+    "torchvision>=0.20",
+]
+
+[project.scripts]
+scaletrue = "scaletrue.cli:app"
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.6"]
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "RUF059"]
+ignore = ["B008", "E731", "E741"]  # typer option defaults; short lambdas; K / l math names
+
+[tool.ruff.lint.per-file-ignores]
+"src/scaletrue/generation/prompts.py" = ["E501"]  # prompt templates are kept verbatim
+"src/scaletrue/eval/*.py" = ["E501"]  # HTML / caption text
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: runs real perception models (deselect with -m 'not slow')"]
+addopts = "-m 'not slow'"

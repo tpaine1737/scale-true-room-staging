@@ -1,0 +1,251 @@
+{
+  "room_id": "lythwood_bedroom",
+  "request": {
+    "product_id": "bookshelf",
+    "anchor_px": [
+      730.0,
+      760.0
+    ],
+    "against_wall": true,
+    "axis": "auto",
+    "label": "x_bookshelf_closed_door"
+  },
+  "product": {
+    "id": "bookshelf",
+    "name": "bookshelf",
+    "dims_cm": {
+      "width": 80.0,
+      "depth": 30.0,
+      "height": 180.0
+    },
+    "placement": "against_wall"
+  },
+  "accepted": false,
+  "reasons": [
+    "collides with existing furniture/object (12% of footprint)",
+    "blocks a door (2 cm from it, 62% covered)"
+  ],
+  "warnings": [
+    "shifted 22 cm along the wall to fit its visible extent"
+  ],
+  "pose": {
+    "center_cam_m": [
+      -0.468952,
+      0.550492,
+      3.170041
+    ],
+    "center_floor_st_m": [
+      -1.149975,
+      -2.766338
+    ],
+    "center_px": [
+      663.893636,
+      634.208024
+    ],
+    "x_axis": [
+      0.850438,
+      -0.126741,
+      0.51058
+    ],
+    "z_axis_front": [
+      0.526035,
+      0.192819,
+      -0.828317
+    ],
+    "distance_m": 2.995841,
+    "depth_z_m": 3.170041,
+    "front_vs_camera_deg": 22.57276
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -0.888033,
+        0.572265,
+        3.090057
+      ],
+      [
+        -0.207682,
+        0.470873,
+        3.498521
+      ],
+      [
+        -0.049872,
+        0.528718,
+        3.250026
+      ],
+      [
+        -0.730222,
+        0.630111,
+        2.841562
+      ],
+      [
+        -0.89979,
+        -1.179162,
+        2.674885
+      ],
+      [
+        -0.21944,
+        -1.280554,
+        3.083349
+      ],
+      [
+        -0.061629,
+        -1.222709,
+        2.834854
+      ],
+      [
+        -0.74198,
+        -1.121316,
+        2.42639
+      ]
+    ],
+    "corners_px": [
+      [
+        565.755784,
+        642.330099
+      ],
+      [
+        726.223845,
+        606.718039
+      ],
+      [
+        757.201061,
+        626.485724
+      ],
+      [
+        587.152902,
+        668.053596
+      ],
+      [
+        531.271904,
+        201.771376
+      ],
+      [
+        717.915152,
+        219.726802
+      ],
+      [
+        752.700746,
+        208.466992
+      ],
+      [
+        552.7986,
+        186.777187
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -0.749975,
+        -2.916338
+      ],
+      [
+        -1.549975,
+        -2.916338
+      ],
+      [
+        -1.549975,
+        -2.616338
+      ],
+      [
+        -0.749975,
+        -2.616338
+      ]
+    ],
+    "footprint_px": [
+      [
+        565.755784,
+        642.330099
+      ],
+      [
+        726.223845,
+        606.718039
+      ],
+      [
+        757.201061,
+        626.485724
+      ],
+      [
+        587.152902,
+        668.053596
+      ]
+    ],
+    "silhouette_bbox_px": [
+      531.271904,
+      186.777187,
+      757.201061,
+      668.053596
+    ],
+    "silhouette_area_px": 93710
+  },
+  "target": {
+    "base_px": [
+      663.893636,
+      634.208024
+    ],
+    "top_px": [
+      645.200791,
+      205.216384
+    ],
+    "height_px": 429.398707,
+    "height_px_sigma": 28.171515,
+    "height_px_mc_mean": 432.407392,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 444,
+      "counts": {
+        "free floor": 392,
+        "furniture/object": 52,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.117117,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 1.004898
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.62481,
+        "clearance_m": 0.020121
+      }
+    ],
+    "target_frac_of_image": 0.419335,
+    "occluded_frac": 0.003383,
+    "edit_mask_frac_of_image": 0.070862,
+    "edit_margin_px": 13,
+    "shadow_assumption": "soft light: contact-shadow band only",
+    "expected": "reject"
+  },
+  "wall": {
+    "axis": "t",
+    "offset_m": -2.936336,
+    "extent_m": [
+      -2.209975,
+      -0.749975
+    ],
+    "room_side": 1,
+    "anchor_distance_m": 1.197287,
+    "gap_m": 0.02,
+    "shift_along_m": -0.223988
+  }
+}

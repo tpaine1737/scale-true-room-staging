@@ -1,0 +1,289 @@
+[
+  {
+    "room": "akron_living",
+    "label": "sofa_window_wall",
+    "product": "sofa_3seat",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [],
+    "target_px": 138.280864,
+    "target_sigma_px": 2.219447,
+    "distance_m": 4.72388
+  },
+  {
+    "room": "akron_living",
+    "label": "lamp_by_window",
+    "product": "floor_lamp",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [],
+    "target_px": 264.104072,
+    "target_sigma_px": 4.161953,
+    "distance_m": 4.037417
+  },
+  {
+    "room": "akron_living",
+    "label": "rug_center",
+    "product": "rug_200x140",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [],
+    "target_px": 518.708486,
+    "target_sigma_px": 8.019413,
+    "distance_m": 3.014962
+  },
+  {
+    "room": "akron_living",
+    "label": "bookshelf_right_wall",
+    "product": "bookshelf",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [],
+    "target_px": 370.87966,
+    "target_sigma_px": 5.693552,
+    "distance_m": 3.315939
+  },
+  {
+    "room": "akron_living",
+    "label": "plant_auto",
+    "product": "potted_plant",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [],
+    "target_px": 389.777919,
+    "target_sigma_px": 6.057115,
+    "distance_m": 1.952957
+  },
+  {
+    "room": "akron_living",
+    "label": "armchair_auto",
+    "product": "armchair",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [],
+    "target_px": 277.712002,
+    "target_sigma_px": 4.314171,
+    "distance_m": 2.190026
+  },
+  {
+    "room": "akron_living",
+    "label": "x_bookshelf_front_door",
+    "product": "bookshelf",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "goes through a wall (off the floor plane) (6% of footprint)",
+      "collides with existing furniture/object (1% of footprint)",
+      "blocks a door (15 cm from it, 32% covered)"
+    ],
+    "warnings": [],
+    "target_px": 245.931839,
+    "target_sigma_px": 3.876848,
+    "distance_m": 4.649897
+  },
+  {
+    "room": "akron_living",
+    "label": "x_armchair_too_close",
+    "product": "armchair",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "cut by the image border (bottom)",
+      "extends beyond the visible floor (43% of footprint)"
+    ],
+    "warnings": [
+      "hides 17% of a door in the photo (3.0 m in front of it)"
+    ],
+    "target_px": 375.735393,
+    "target_sigma_px": 5.868805,
+    "distance_m": 1.601364
+  },
+  {
+    "room": "akron_living",
+    "label": "x_lamp_on_wall",
+    "product": "floor_lamp",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "anchor pixel is on wall, not on the floor"
+    ],
+    "warnings": [],
+    "target_px": null,
+    "target_sigma_px": null,
+    "distance_m": null
+  },
+  {
+    "room": "lebombo_door",
+    "label": "lamp_between_door_window",
+    "product": "floor_lamp",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [
+      "nudged 2 cm away from a wall"
+    ],
+    "target_px": 664.073317,
+    "target_sigma_px": 24.063046,
+    "distance_m": 1.645578
+  },
+  {
+    "room": "lebombo_door",
+    "label": "x_plant_auto",
+    "product": "potted_plant",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "auto placement found no valid position"
+    ],
+    "auto_log": {
+      "n_candidates": 226,
+      "n_accepted": 0,
+      "rejection_reasons": {
+        "extends beyond the visible floor": 183,
+        "cut by the image border": 162,
+        "blocks a door": 91
+      }
+    }
+  },
+  {
+    "room": "lebombo_door",
+    "label": "bookshelf_wall",
+    "product": "bookshelf",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [],
+    "target_px": 734.009958,
+    "target_sigma_px": 27.251114,
+    "distance_m": 1.717128
+  },
+  {
+    "room": "lebombo_door",
+    "label": "x_armchair_auto",
+    "product": "armchair",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "auto placement found no valid position"
+    ],
+    "auto_log": {
+      "n_candidates": 226,
+      "n_accepted": 0,
+      "rejection_reasons": {
+        "cut by the image border": 215,
+        "extends beyond the visible floor": 209,
+        "blocks a door": 127,
+        "goes through a wall": 30
+      }
+    }
+  },
+  {
+    "room": "lebombo_door",
+    "label": "x_bookshelf_door",
+    "product": "bookshelf",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "blocks a door (10 cm from it, 92% covered)"
+    ],
+    "warnings": [],
+    "target_px": 678.74348,
+    "target_sigma_px": 24.794451,
+    "distance_m": 2.257321
+  },
+  {
+    "room": "lythwood_bedroom",
+    "label": "armchair_auto",
+    "product": "armchair",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [
+      "hides 32% of a door in the photo (1.0 m in front of it)"
+    ],
+    "target_px": 310.569087,
+    "target_sigma_px": 16.500084,
+    "distance_m": 1.898979
+  },
+  {
+    "room": "lythwood_bedroom",
+    "label": "rug_auto",
+    "product": "rug_200x140",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [
+      "nudged 33 cm away from a wall",
+      "2% of the rug lies under existing furniture"
+    ],
+    "target_px": 673.919288,
+    "target_sigma_px": 35.789652,
+    "distance_m": 2.365062
+  },
+  {
+    "room": "lythwood_bedroom",
+    "label": "lamp_auto",
+    "product": "floor_lamp",
+    "accepted": true,
+    "expected": "accept",
+    "reasons": [],
+    "warnings": [],
+    "target_px": 384.229139,
+    "target_sigma_px": 24.539423,
+    "distance_m": 2.898918
+  },
+  {
+    "room": "lythwood_bedroom",
+    "label": "x_armchair_against_bed",
+    "product": "armchair",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "collides with existing furniture/object (31% of footprint)"
+    ],
+    "warnings": [
+      "hides 35% of a door in the photo (0.7 m in front of it)"
+    ],
+    "target_px": 296.181769,
+    "target_sigma_px": 15.947803,
+    "distance_m": 2.015564
+  },
+  {
+    "room": "lythwood_bedroom",
+    "label": "x_plant_against_desk",
+    "product": "potted_plant",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "collides with existing furniture/object (14% of footprint)",
+      "blocks a door (40 cm from it, 34% covered)"
+    ],
+    "warnings": [],
+    "target_px": 405.263413,
+    "target_sigma_px": 22.238851,
+    "distance_m": 2.14709
+  },
+  {
+    "room": "lythwood_bedroom",
+    "label": "x_bookshelf_closed_door",
+    "product": "bookshelf",
+    "accepted": false,
+    "expected": "reject",
+    "reasons": [
+      "collides with existing furniture/object (12% of footprint)",
+      "blocks a door (2 cm from it, 62% covered)"
+    ],
+    "warnings": [
+      "shifted 22 cm along the wall to fit its visible extent"
+    ],
+    "target_px": 429.398707,
+    "target_sigma_px": 28.171515,
+    "distance_m": 2.995841
+  }
+]

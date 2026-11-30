@@ -1,0 +1,22 @@
+{
+  "walls": [
+    {
+      "axis": "s",
+      "offset": -1.785617,
+      "lo": -2.840831,
+      "hi": 1.499169,
+      "room_side": 1,
+      "support_m": 3.5
+    },
+    {
+      "axis": "s",
+      "offset": -1.882989,
+      "lo": -2.120831,
+      "hi": -1.340831,
+      "room_side": 1,
+      "support_m": 0.78
+    }
+  ],
+  "cell_m": 0.02,
+  "free_area_m2": 2.174
+}

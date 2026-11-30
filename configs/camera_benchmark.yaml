@@ -1,0 +1,23 @@
+# Camera-estimation benchmark: random pinhole views of CC0 Poly Haven interiors with
+# exactly known focal length, pitch and roll. Panoramas are downloaded to
+# data/_downloads/polyhaven/<id>.jpg (tonemapped JPG, see ATTRIBUTION.md).
+seed: 7
+size: [1536, 1024]
+views_per_panorama: 4
+n_boot: 15
+ranges:
+  pitch: [-15.0, 3.0]
+  roll: [-2.0, 2.0]
+  hfov: [60.0, 100.0]
+panoramas:
+  - lebombo
+  - small_empty_room_1
+  - lythwood_room
+  - reading_room
+  - relax_inn_seaview_suite
+  - small_empty_house
+  - brown_photostudio_05
+# The line-filter ablation (all / no_window_interior / no_curtain_no_window) is stored in
+# runs/camera_benchmark/ablation_line_filter_*. "all" won and is what the pipeline uses.
+variants:
+  - all

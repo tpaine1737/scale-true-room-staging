@@ -1,0 +1,57 @@
+{
+  "locate": {
+    "found": true,
+    "how": "new pixels of the product class (Mask2Former) + SAM 2",
+    "sam_score": 0.968086,
+    "box": [
+      54.2,
+      487.2,
+      696.8,
+      849.8
+    ],
+    "changed_px": 149950,
+    "mask_px": 52440
+  },
+  "product": "sofa_3seat",
+  "real_cm": {
+    "width": 210.0,
+    "depth": 90.0,
+    "height": 85.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 148,
+  "measured_cm": {
+    "height": 73.67648,
+    "base_width_along_axis": 234.360618
+  },
+  "height_methods_cm": {
+    "vertical_lines": 66.584984,
+    "depth_top": 73.67648,
+    "used": "depth_top"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.05378,
+    "n_px": 48325,
+    "p90": 0.67166
+  },
+  "errors_pct": {
+    "height": -13.321788
+  },
+  "primary": "height",
+  "n_lines": 30,
+  "line_spread_pct": 21.107515,
+  "primary_error_pct": -13.321788,
+  "measurement_rel_sigma_pct": 1.605028,
+  "pass": false,
+  "status": "fail",
+  "reason": "height too small by 13%",
+  "seconds": 35.976532,
+  "usage": {
+    "input_tokens": 46928,
+    "cached_input_tokens": 43264,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 323,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 11.028971
+}

@@ -1,0 +1,6 @@
+Use case: precise-object-edit
+Input images: Image 1 = edit target (photo of a living room).
+Primary request: Add a fiddle-leaf fig plant in a round ceramic pot on the floor in the foreground, slightly right of centre in this room photo. Real size 60 cm wide, 60 cm deep, 120 cm high.
+Materials/textures: matte white ceramic pot; broad glossy dark-green leaves.
+Constraints: photorealistic; keep the rest of the room unchanged; output the full room photo with the same framing.
+Avoid: labels or text; extra objects.

@@ -1,0 +1,9 @@
+Use case: precise-object-edit
+Input images: Image 1 = edit target (photo of a bedroom). Image 2 = placement guide: the same photo with a magenta wireframe box drawn in it.
+Primary request: Edit Image 1 by adding a rectangular low-pile wool rug with a subtle abstract pattern. The rug must lie flat on the floor and exactly cover the magenta rectangle drawn on the floor in Image 2. Real size 200 cm wide, 140 cm deep, 1 cm high.
+Materials/textures: matte wool in muted beige and warm grey, no sheen, flat on the floor.
+Camera: keep the existing camera exactly (lens height about 1.3 m above the floor, tilted 13 degrees down); the object must follow the room's perspective exactly like the wireframe.
+Lighting/mood: The main light coming from behind the camera (as seen from the camera). Add a soft contact shadow where it touches the floor.
+Constraints: keep the camera, framing, perspective and every other part of Image 1 unchanged; output the full room photo with the same 3:2 framing. Photorealistic, matching the photo's grain, sharpness and colour.
+Avoid: drawing the wireframe, any lines, labels or text; extra objects; changing walls, floor, windows or doors.
+Correction from the measurement of the previous attempt: the rug came out 39% too small (123 x 103 cm instead of 200 x 140 cm). Make it exactly fill the magenta box: its bottom on the floor at the box's bottom face and its top exactly at the box's top face. Do not make it smaller than the box.

@@ -1,0 +1,240 @@
+{
+  "room_id": "akron_living",
+  "request": {
+    "product_id": "armchair",
+    "anchor_px": [
+      768.0,
+      1010.0
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "x_armchair_too_close"
+  },
+  "product": {
+    "id": "armchair",
+    "name": "armchair",
+    "dims_cm": {
+      "width": 80.0,
+      "depth": 85.0,
+      "height": 95.0
+    },
+    "placement": "free"
+  },
+  "accepted": false,
+  "reasons": [
+    "cut by the image border (bottom)",
+    "extends beyond the visible floor (43% of footprint)"
+  ],
+  "warnings": [
+    "hides 17% of a door in the photo (3.0 m in front of it)"
+  ],
+  "pose": {
+    "center_cam_m": [
+      0.0,
+      1.259235,
+      1.600823
+    ],
+    "center_floor_st_m": [
+      -1.156861,
+      -1.107267
+    ],
+    "center_px": [
+      768.0,
+      1010.0
+    ],
+    "x_axis": [
+      0.722364,
+      -0.00022,
+      -0.691513
+    ],
+    "z_axis_front": [
+      -0.691513,
+      -0.000385,
+      -0.722364
+    ],
+    "distance_m": 1.601364,
+    "depth_z_m": 1.600823,
+    "front_vs_camera_deg": 43.745174
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        0.004947,
+        1.259487,
+        2.184433
+      ],
+      [
+        0.582839,
+        1.259311,
+        1.631222
+      ],
+      [
+        -0.004947,
+        1.258984,
+        1.017213
+      ],
+      [
+        -0.582839,
+        1.25916,
+        1.570423
+      ],
+      [
+        0.005049,
+        0.309487,
+        2.184841
+      ],
+      [
+        0.58294,
+        0.309311,
+        1.631631
+      ],
+      [
+        -0.004846,
+        0.308984,
+        1.017621
+      ],
+      [
+        -0.582737,
+        0.30916,
+        1.570832
+      ]
+    ],
+    "corners_px": [
+      [
+        769.433847,
+        877.023367
+      ],
+      [
+        994.204307,
+        1000.748534
+      ],
+      [
+        764.920858,
+        1295.563119
+      ],
+      [
+        533.038182,
+        1019.609637
+      ],
+      [
+        769.463034,
+        601.678432
+      ],
+      [
+        994.187115,
+        632.015922
+      ],
+      [
+        764.985334,
+        704.227385
+      ],
+      [
+        533.140252,
+        636.600331
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -1.581861,
+        -1.507267
+      ],
+      [
+        -1.581861,
+        -0.707267
+      ],
+      [
+        -0.731861,
+        -0.707267
+      ],
+      [
+        -0.731861,
+        -1.507267
+      ]
+    ],
+    "footprint_px": [
+      [
+        769.433847,
+        877.023367
+      ],
+      [
+        994.204307,
+        1000.748534
+      ],
+      [
+        764.920858,
+        1295.563119
+      ],
+      [
+        533.038182,
+        1019.609637
+      ]
+    ],
+    "silhouette_bbox_px": [
+      533.038182,
+      601.678432,
+      994.204307,
+      1295.563119
+    ],
+    "silhouette_area_px": 187223
+  },
+  "target": {
+    "base_px": [
+      768.0,
+      1010.0
+    ],
+    "top_px": [
+      768.04019,
+      634.264609
+    ],
+    "height_px": 375.735393,
+    "height_px_sigma": 5.868805,
+    "height_px_mc_mean": 377.274487,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 1480,
+      "counts": {
+        "free floor": 840,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 640
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.432432,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 2.680084
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.173196,
+        "clearance_m": 3.010409
+      }
+    ],
+    "target_frac_of_image": 0.366929,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.130209,
+    "edit_margin_px": 11,
+    "shadow_assumption": "hard light: footprint swept 40 deg sun elevation (assumed)",
+    "expected": "reject"
+  },
+  "wall": null
+}

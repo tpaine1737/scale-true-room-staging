@@ -1,0 +1,224 @@
+{
+  "room": "akron_living",
+  "case": "lamp_by_window",
+  "product": "floor_lamp",
+  "real_cm": {
+    "width": 45.0,
+    "depth": 45.0,
+    "height": 160.0
+  },
+  "A": {
+    "locate": {
+      "found": true,
+      "how": "new pixels of the product class (Mask2Former) + SAM 2",
+      "sam_score": 0.956839,
+      "box": [
+        528.4,
+        458.4,
+        623.6,
+        538.6
+      ],
+      "changed_px": 12151,
+      "mask_px": 2277
+    },
+    "product": "floor_lamp",
+    "real_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "tolerance": 0.07,
+    "status": "no_contact",
+    "pass": false,
+    "reason": "no floor contact found",
+    "seconds": 33.977747,
+    "usage": {
+      "input_tokens": 46962,
+      "cached_input_tokens": 38400,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 345,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 8.211039
+  },
+  "B": {
+    "locate": {
+      "found": true,
+      "how": "planned box",
+      "sam_score": 0.946586,
+      "box": [
+        464.994463,
+        397.170278,
+        653.685744,
+        783.666858
+      ],
+      "changed_px": 16847,
+      "mask_px": 9605
+    },
+    "product": "floor_lamp",
+    "real_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 22,
+    "measured_cm": {
+      "height": 160.338258,
+      "base_width_along_axis": 25.155745
+    },
+    "height_methods_cm": {
+      "vertical_lines": 160.338258,
+      "depth_top": 156.513505,
+      "used": "vertical_lines"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.074822,
+      "n_px": 6897,
+      "p90": 1.526251
+    },
+    "height_methods_disagreement_pct": 2.385428,
+    "errors_pct": {
+      "height": 0.211411
+    },
+    "primary": "height",
+    "n_lines": 22,
+    "line_spread_pct": 0.179205,
+    "primary_error_pct": 0.211411,
+    "measurement_rel_sigma_pct": 1.575876,
+    "pass": true,
+    "status": "pass",
+    "seconds": 41.032159,
+    "usage": {
+      "input_tokens": 53178,
+      "cached_input_tokens": 40192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 563,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 6.80592
+  },
+  "C": {
+    "attempt": 1,
+    "dir": "runs/gen/akron_living/lamp_by_window/B/attempt_1",
+    "locate": {
+      "found": true,
+      "how": "planned box",
+      "sam_score": 0.946586,
+      "box": [
+        464.994463,
+        397.170278,
+        653.685744,
+        783.666858
+      ],
+      "changed_px": 16847,
+      "mask_px": 9605
+    },
+    "product": "floor_lamp",
+    "real_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 22,
+    "measured_cm": {
+      "height": 160.338258,
+      "base_width_along_axis": 25.155745
+    },
+    "height_methods_cm": {
+      "vertical_lines": 160.338258,
+      "depth_top": 156.513505,
+      "used": "vertical_lines"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.074822,
+      "n_px": 6897,
+      "p90": 1.526251
+    },
+    "height_methods_disagreement_pct": 2.385428,
+    "errors_pct": {
+      "height": 0.211411
+    },
+    "primary": "height",
+    "n_lines": 22,
+    "line_spread_pct": 0.179205,
+    "primary_error_pct": 0.211411,
+    "measurement_rel_sigma_pct": 1.575876,
+    "pass": true,
+    "status": "pass",
+    "seconds": 41.032159,
+    "usage": {
+      "input_tokens": 53178,
+      "cached_input_tokens": 40192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 563,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 6.80592,
+    "attempts_used": 1,
+    "accepted": true
+  },
+  "C_attempts": [
+    {
+      "attempt": 1,
+      "dir": "runs/gen/akron_living/lamp_by_window/B/attempt_1",
+      "locate": {
+        "found": true,
+        "how": "planned box",
+        "sam_score": 0.946586,
+        "box": [
+          464.994463,
+          397.170278,
+          653.685744,
+          783.666858
+        ],
+        "changed_px": 16847,
+        "mask_px": 9605
+      },
+      "product": "floor_lamp",
+      "real_cm": {
+        "width": 45.0,
+        "depth": 45.0,
+        "height": 160.0
+      },
+      "tolerance": 0.07,
+      "floor_contact_lines": 22,
+      "measured_cm": {
+        "height": 160.338258,
+        "base_width_along_axis": 25.155745
+      },
+      "height_methods_cm": {
+        "vertical_lines": 160.338258,
+        "depth_top": 156.513505,
+        "used": "vertical_lines"
+      },
+      "depth_info": {
+        "depth_scale_ratio": 1.074822,
+        "n_px": 6897,
+        "p90": 1.526251
+      },
+      "height_methods_disagreement_pct": 2.385428,
+      "errors_pct": {
+        "height": 0.211411
+      },
+      "primary": "height",
+      "n_lines": 22,
+      "line_spread_pct": 0.179205,
+      "primary_error_pct": 0.211411,
+      "measurement_rel_sigma_pct": 1.575876,
+      "pass": true,
+      "status": "pass",
+      "seconds": 41.032159,
+      "usage": {
+        "input_tokens": 53178,
+        "cached_input_tokens": 40192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 563,
+        "reasoning_output_tokens": 0
+      },
+      "drift_raw": 6.80592
+    }
+  ],
+  "wall_seconds": 0.721203
+}

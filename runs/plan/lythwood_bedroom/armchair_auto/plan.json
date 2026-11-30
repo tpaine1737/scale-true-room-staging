@@ -1,0 +1,248 @@
+{
+  "room_id": "lythwood_bedroom",
+  "request": {
+    "product_id": "armchair",
+    "anchor_px": [
+      835.373653,
+      774.016794
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "armchair_auto"
+  },
+  "product": {
+    "id": "armchair",
+    "name": "armchair",
+    "dims_cm": {
+      "width": 80.0,
+      "depth": 85.0,
+      "height": 95.0
+    },
+    "placement": "free"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [
+    "hides 32% of a door in the photo (1.0 m in front of it)"
+  ],
+  "pose": {
+    "center_cam_m": [
+      0.203836,
+      0.792719,
+      2.129137
+    ],
+    "center_floor_st_m": [
+      -1.159974,
+      -1.503524
+    ],
+    "center_px": [
+      835.373653,
+      774.016794
+    ],
+    "x_axis": [
+      0.850438,
+      -0.126741,
+      0.51058
+    ],
+    "z_axis_front": [
+      0.526035,
+      0.192819,
+      -0.828317
+    ],
+    "distance_m": 1.898979,
+    "depth_z_m": 2.129137,
+    "front_vs_camera_deg": 37.650306
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -0.359904,
+        0.761467,
+        2.276939
+      ],
+      [
+        0.320446,
+        0.660074,
+        2.685403
+      ],
+      [
+        0.767576,
+        0.82397,
+        1.981334
+      ],
+      [
+        0.087225,
+        0.925363,
+        1.57287
+      ],
+      [
+        -0.36611,
+        -0.162898,
+        2.057821
+      ],
+      [
+        0.314241,
+        -0.26429,
+        2.466285
+      ],
+      [
+        0.76137,
+        -0.100394,
+        1.762216
+      ],
+      [
+        0.08102,
+        0.000999,
+        1.353752
+      ]
+    ],
+    "corners_px": [
+      [
+        656.762953,
+        747.349421
+      ],
+      [
+        851.976718,
+        684.980338
+      ],
+      [
+        1040.632188,
+        804.662807
+      ],
+      [
+        807.026796,
+        926.031125
+      ],
+      [
+        642.796193,
+        456.291612
+      ],
+      [
+        857.666995,
+        436.586059
+      ],
+      [
+        1072.053847,
+        471.907604
+      ],
+      [
+        810.117827,
+        512.519247
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -0.759974,
+        -1.928524
+      ],
+      [
+        -1.559974,
+        -1.928524
+      ],
+      [
+        -1.559974,
+        -1.078523
+      ],
+      [
+        -0.759974,
+        -1.078523
+      ]
+    ],
+    "footprint_px": [
+      [
+        656.762953,
+        747.349421
+      ],
+      [
+        851.976718,
+        684.980338
+      ],
+      [
+        1040.632188,
+        804.662807
+      ],
+      [
+        807.026796,
+        926.031125
+      ]
+    ],
+    "silhouette_bbox_px": [
+      642.796193,
+      436.586059,
+      1072.053847,
+      926.031125
+    ],
+    "silhouette_area_px": 163692
+  },
+  "target": {
+    "base_px": [
+      835.373653,
+      774.016794
+    ],
+    "top_px": [
+      840.816432,
+      463.495403
+    ],
+    "height_px": 310.569087,
+    "height_px_sigma": 16.500084,
+    "height_px_mc_mean": 312.747124,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 1443,
+      "counts": {
+        "free floor": 1443,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.144956,
+        "clearance_m": 0.686149
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.319045,
+        "clearance_m": 1.005925
+      }
+    ],
+    "target_frac_of_image": 0.30329,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.125961,
+    "edit_margin_px": 9,
+    "shadow_assumption": "soft light: contact-shadow band only",
+    "auto_search": {
+      "n_candidates": 422,
+      "n_accepted": 13,
+      "rejection_reasons": {
+        "blocks a door": 325,
+        "collides with existing furniture/object": 230,
+        "goes through a wall": 88,
+        "cut by the image border": 80,
+        "extends beyond the visible floor": 63
+      }
+    },
+    "expected": "accept"
+  },
+  "wall": null
+}

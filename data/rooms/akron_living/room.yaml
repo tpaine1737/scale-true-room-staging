@@ -1,0 +1,28 @@
+room_id: akron_living
+source:
+  name: Empty room with grey walls (Unsplash 6u-OwLmA510)
+  url: https://unsplash.com/photos/empty-room-with-grey-walls-6u-OwLmA510
+  file_url: https://unsplash.com/photos/6u-OwLmA510/download?force=true
+  author: Josh Lemmon
+  license: Unsplash License
+  camera: Nikon Z6III (lens/focal length not published; EXIF stripped)
+room_type: living_room
+region: US
+priors:
+  door_height_cm:
+    mean: 203.2
+    sigma: 5.0
+    note: US standard leaf 80 in; sigma covers what the mask includes (frame, sill,
+      hidden track)
+  ceiling_height_cm:
+    mean: 244.0
+    sigma: 10.0
+    note: US ranch house, 8 ft standard ceiling
+image_size:
+- 1536
+- 1024
+original_size:
+- 6060
+- 4042
+ground_truth: null
+image_sha256: a2221ac7fb9738c9f45718aad78c7f7a9a5d070d67d15e9db1c3e9b4211d3b14

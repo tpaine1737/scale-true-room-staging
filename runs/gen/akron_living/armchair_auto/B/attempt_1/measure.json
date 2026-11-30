@@ -1,0 +1,56 @@
+{
+  "locate": {
+    "found": true,
+    "how": "planned box",
+    "sam_score": 0.992627,
+    "box": [
+      603.855422,
+      496.80583,
+      1115.049302,
+      1023
+    ],
+    "changed_px": 359954,
+    "mask_px": 93928
+  },
+  "product": "armchair",
+  "real_cm": {
+    "width": 80.0,
+    "depth": 85.0,
+    "height": 95.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 123,
+  "measured_cm": {
+    "height": 97.857168,
+    "base_width_along_axis": 111.829893
+  },
+  "height_methods_cm": {
+    "vertical_lines": 81.01525,
+    "depth_top": 97.857168,
+    "used": "depth_top"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.126023,
+    "n_px": 88086,
+    "p90": 0.83463
+  },
+  "errors_pct": {
+    "height": 3.007545
+  },
+  "primary": "height",
+  "n_lines": 26,
+  "line_spread_pct": 21.541851,
+  "primary_error_pct": 3.007545,
+  "measurement_rel_sigma_pct": 1.553469,
+  "pass": true,
+  "status": "pass",
+  "seconds": 36.21419,
+  "usage": {
+    "input_tokens": 51240,
+    "cached_input_tokens": 40192,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 478,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 9.114666
+}

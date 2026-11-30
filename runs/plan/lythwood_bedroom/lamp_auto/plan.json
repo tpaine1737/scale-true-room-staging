@@ -1,0 +1,246 @@
+{
+  "room_id": "lythwood_bedroom",
+  "request": {
+    "product_id": "floor_lamp",
+    "anchor_px": [
+      834.6164,
+      639.753484
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "lamp_auto"
+  },
+  "product": {
+    "id": "floor_lamp",
+    "name": "floor lamp",
+    "dims_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "placement": "free"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [],
+  "pose": {
+    "center_cam_m": [
+      0.29327,
+      0.562419,
+      3.098138
+    ],
+    "center_floor_st_m": [
+      -1.759974,
+      -2.303524
+    ],
+    "center_px": [
+      834.6164,
+      639.753484
+    ],
+    "x_axis": [
+      0.850438,
+      -0.126741,
+      0.51058
+    ],
+    "z_axis_front": [
+      0.526035,
+      0.192819,
+      -0.828317
+    ],
+    "distance_m": 2.898918,
+    "depth_z_m": 3.098138,
+    "front_vs_camera_deg": 37.381093
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -0.016436,
+        0.547551,
+        3.169628
+      ],
+      [
+        0.366261,
+        0.490518,
+        3.399389
+      ],
+      [
+        0.602977,
+        0.577286,
+        3.026647
+      ],
+      [
+        0.22028,
+        0.63432,
+        2.796886
+      ],
+      [
+        -0.026887,
+        -1.009273,
+        2.800587
+      ],
+      [
+        0.35581,
+        -1.066306,
+        3.030348
+      ],
+      [
+        0.592526,
+        -0.979538,
+        2.657605
+      ],
+      [
+        0.209828,
+        -0.922504,
+        2.427844
+      ]
+    ],
+    "corners_px": [
+      [
+        764.350756,
+        633.571002
+      ],
+      [
+        843.823445,
+        613.547078
+      ],
+      [
+        908.201457,
+        646.228032
+      ],
+      [
+        823.425979,
+        671.60526
+      ],
+      [
+        761.243666,
+        258.385969
+      ],
+      [
+        850.630272,
+        264.370026
+      ],
+      [
+        924.902666,
+        252.615291
+      ],
+      [
+        828.821523,
+        244.600093
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -1.534974,
+        -2.528524
+      ],
+      [
+        -1.984974,
+        -2.528524
+      ],
+      [
+        -1.984974,
+        -2.078524
+      ],
+      [
+        -1.534974,
+        -2.078524
+      ]
+    ],
+    "footprint_px": [
+      [
+        764.350756,
+        633.571002
+      ],
+      [
+        843.823445,
+        613.547078
+      ],
+      [
+        908.201457,
+        646.228032
+      ],
+      [
+        823.425979,
+        671.60526
+      ]
+    ],
+    "silhouette_bbox_px": [
+      782.902789,
+      247.781696,
+      899.843339,
+      654.315348
+    ],
+    "silhouette_area_px": 15436
+  },
+  "target": {
+    "base_px": [
+      834.6164,
+      639.753484
+    ],
+    "top_px": [
+      840.929579,
+      255.576214
+    ],
+    "height_px": 384.229139,
+    "height_px_sigma": 24.539423,
+    "height_px_mc_mean": 386.865089,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 361,
+      "counts": {
+        "free floor": 361,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 0.325146
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.039109,
+        "clearance_m": 0.405401
+      }
+    ],
+    "target_frac_of_image": 0.375224,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.022317,
+    "edit_margin_px": 12,
+    "shadow_assumption": "soft light: contact-shadow band only",
+    "auto_search": {
+      "n_candidates": 422,
+      "n_accepted": 158,
+      "rejection_reasons": {
+        "blocks a door": 144,
+        "collides with existing furniture/object": 137,
+        "goes through a wall": 36,
+        "extends beyond the visible floor": 30,
+        "cut by the image border": 23
+      }
+    },
+    "expected": "accept"
+  },
+  "wall": null
+}

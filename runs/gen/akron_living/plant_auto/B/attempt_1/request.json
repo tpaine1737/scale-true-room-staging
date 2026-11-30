@@ -1,0 +1,86 @@
+{
+  "room_id": "akron_living",
+  "case": "plant_auto",
+  "variant": "B",
+  "attempt": 1,
+  "product": {
+    "id": "potted_plant",
+    "name": "potted plant",
+    "dims_cm": {
+      "width": 60.0,
+      "depth": 60.0,
+      "height": 120.0
+    },
+    "placement": "free"
+  },
+  "plan": "runs/plan/akron_living/plant_auto",
+  "backend": "codex_image_gen",
+  "model": "gpt-image-2 (Codex built-in image_gen)",
+  "template_version": "v1",
+  "cache_key": "412c1d73478c788a61d469da",
+  "cache_hit": true,
+  "seconds": 36.925182,
+  "usage": {
+    "input_tokens": 51155,
+    "cached_input_tokens": 40192,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 415,
+    "reasoning_output_tokens": 0
+  },
+  "backend_meta": {
+    "thread_id": "01a22ce3-58f1-75f0-868b-6de2e952a7f5",
+    "codex_output": "$CODEX_HOME/generated_images/01a22ce3-58f1-75f0-868b-6de2e952a7f5/exec-7a786ecd-62c2-4490-beae-28ecd2a295a1.png",
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "orchestrator_reasoning_effort": "low",
+    "n_inputs": 2
+  },
+  "raw_size": [
+    1536,
+    1024
+  ],
+  "composite": {
+    "mode": "planned_mask_union_changed",
+    "alignment": {
+      "aligned": true,
+      "ecc": 0.984229,
+      "shift_px": 1.636561,
+      "linear_dev": 0.002372,
+      "warp": [
+        [
+          0.999697,
+          0.002372,
+          -1.551235
+        ],
+        [
+          -0.000433,
+          1.000051,
+          -0.521537
+        ]
+      ]
+    },
+    "color_fit_gain_offset": [
+      [
+        0.963594,
+        3.117504
+      ],
+      [
+        0.978256,
+        1.307965
+      ],
+      [
+        0.977323,
+        0.729863
+      ]
+    ],
+    "drift_outside_zone_mean_abs_raw": 8.025126,
+    "drift_outside_zone_mean_abs_after_align_color": 6.605257,
+    "changed_outside_zone_frac": 0.006472,
+    "edit_mask_px": 134917,
+    "composite_mask_px": 147961,
+    "composite_beyond_plan_px": 13044,
+    "zone_radius_px": 66
+  },
+  "cost_usd": null,
+  "cost_note": "Codex sign-in (subscription); no per-call price is returned",
+  "timestamp": "2026-11-30T15:04:15+00:00"
+}

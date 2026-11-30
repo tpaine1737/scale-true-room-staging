@@ -1,0 +1,35 @@
+# Placement-planning demo: valid placements, deliberately invalid ones (expect: reject)
+# and automatic searches. Anchors:
+#   at:       [u, v] floor pixel in the 1536 x 1024 room image
+#   at_floor: [right_m, forward_m] floor point relative to the spot below the camera
+#   at: auto  search the free floor (or the walls) for the best valid position
+# The anchor is the footprint centre (free / flat products) or a point near the wall
+# (against-wall products, which are snapped to the nearest wall).
+rooms:
+  akron_living:
+    - {label: sofa_window_wall, product: sofa_3seat, at: [380, 760]}
+    - {label: lamp_by_window, product: floor_lamp, at: [560, 720]}
+    - {label: rug_center, product: rug_200x140, at_floor: [-0.3, 3.0]}
+    - {label: bookshelf_right_wall, product: bookshelf, at: [1000, 790]}
+    - {label: plant_auto, product: potted_plant, at: auto}
+    - {label: armchair_auto, product: armchair, at: auto}
+    - {label: x_bookshelf_front_door, product: bookshelf, at: [655, 700], expect: reject}
+    - {label: x_armchair_too_close, product: armchair, at: [768, 1010], expect: reject}
+    - {label: x_lamp_on_wall, product: floor_lamp, at: [900, 600], expect: reject}
+
+  lebombo_door:
+    - {label: lamp_between_door_window, product: floor_lamp, at: [650, 905]}
+    # the visible floor is a 0.5-0.9 m strip along the wall: of 226 candidate positions
+    # none fits a 60 x 60 cm plant (cut by the frame / off the visible floor / at the door)
+    - {label: x_plant_auto, product: potted_plant, at: auto, expect: reject}
+    - {label: bookshelf_wall, product: bookshelf, at: [660, 880]}
+    - {label: x_armchair_auto, product: armchair, at: auto, expect: reject}
+    - {label: x_bookshelf_door, product: bookshelf, at: [290, 880], expect: reject}
+
+  lythwood_bedroom:
+    - {label: armchair_auto, product: armchair, at: auto}
+    - {label: rug_auto, product: rug_200x140, at: auto}
+    - {label: lamp_auto, product: floor_lamp, at: auto}
+    - {label: x_armchair_against_bed, product: armchair, at_floor: [-0.25, 2.0], expect: reject}
+    - {label: x_plant_against_desk, product: potted_plant, at_floor: [1.0, 1.9], expect: reject}
+    - {label: x_bookshelf_closed_door, product: bookshelf, at: [730, 760], expect: reject}

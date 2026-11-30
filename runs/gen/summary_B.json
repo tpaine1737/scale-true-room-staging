@@ -1,0 +1,141 @@
+{
+  "variant": "B",
+  "attempt": 1,
+  "n": 11,
+  "seconds_mean": 39.181818,
+  "seconds_total": 431.0,
+  "rows": [
+    {
+      "room": "akron_living",
+      "case": "armchair_auto",
+      "product": "armchair",
+      "seconds": 36.2,
+      "input_tokens": 51240,
+      "output_tokens": 478,
+      "drift_raw": 9.11,
+      "drift_aligned": 7.5,
+      "composite_beyond_plan_px": 34567,
+      "edit_mask_px": 183914
+    },
+    {
+      "room": "akron_living",
+      "case": "bookshelf_right_wall",
+      "product": "bookshelf",
+      "seconds": 42.0,
+      "input_tokens": 51272,
+      "output_tokens": 473,
+      "drift_raw": 8.9,
+      "drift_aligned": 6.39,
+      "composite_beyond_plan_px": 26491,
+      "edit_mask_px": 134025
+    },
+    {
+      "room": "akron_living",
+      "case": "lamp_by_window",
+      "product": "floor_lamp",
+      "seconds": 41.0,
+      "input_tokens": 53178,
+      "output_tokens": 563,
+      "drift_raw": 6.81,
+      "drift_aligned": 5.76,
+      "composite_beyond_plan_px": 2189,
+      "edit_mask_px": 59310
+    },
+    {
+      "room": "akron_living",
+      "case": "plant_auto",
+      "product": "potted_plant",
+      "seconds": 36.9,
+      "input_tokens": 51155,
+      "output_tokens": 415,
+      "drift_raw": 8.03,
+      "drift_aligned": 6.61,
+      "composite_beyond_plan_px": 13044,
+      "edit_mask_px": 134917
+    },
+    {
+      "room": "akron_living",
+      "case": "rug_center",
+      "product": "rug_200x140",
+      "seconds": 36.8,
+      "input_tokens": 51107,
+      "output_tokens": 384,
+      "drift_raw": 7.7,
+      "drift_aligned": 5.6,
+      "composite_beyond_plan_px": 0,
+      "edit_mask_px": 94745
+    },
+    {
+      "room": "akron_living",
+      "case": "sofa_window_wall",
+      "product": "sofa_3seat",
+      "seconds": 39.3,
+      "input_tokens": 53028,
+      "output_tokens": 401,
+      "drift_raw": 7.88,
+      "drift_aligned": 6.13,
+      "composite_beyond_plan_px": 14805,
+      "edit_mask_px": 135540
+    },
+    {
+      "room": "lebombo_door",
+      "case": "bookshelf_wall",
+      "product": "bookshelf",
+      "seconds": 39.4,
+      "input_tokens": 53122,
+      "output_tokens": 497,
+      "drift_raw": 10.56,
+      "drift_aligned": 8.58,
+      "composite_beyond_plan_px": 2064,
+      "edit_mask_px": 396981
+    },
+    {
+      "room": "lebombo_door",
+      "case": "lamp_between_door_window",
+      "product": "floor_lamp",
+      "seconds": 43.7,
+      "input_tokens": 51254,
+      "output_tokens": 487,
+      "drift_raw": 12.21,
+      "drift_aligned": 9.55,
+      "composite_beyond_plan_px": 48835,
+      "edit_mask_px": 143998
+    },
+    {
+      "room": "lythwood_bedroom",
+      "case": "armchair_auto",
+      "product": "armchair",
+      "seconds": 36.2,
+      "input_tokens": 51166,
+      "output_tokens": 468,
+      "drift_raw": 15.95,
+      "drift_aligned": 6.1,
+      "composite_beyond_plan_px": 1144,
+      "edit_mask_px": 198119
+    },
+    {
+      "room": "lythwood_bedroom",
+      "case": "lamp_auto",
+      "product": "floor_lamp",
+      "seconds": 42.8,
+      "input_tokens": 51254,
+      "output_tokens": 527,
+      "drift_raw": 12.78,
+      "drift_aligned": 6.94,
+      "composite_beyond_plan_px": 1484,
+      "edit_mask_px": 35102
+    },
+    {
+      "room": "lythwood_bedroom",
+      "case": "rug_auto",
+      "product": "rug_200x140",
+      "seconds": 36.7,
+      "input_tokens": 52812,
+      "output_tokens": 294,
+      "drift_raw": 11.73,
+      "drift_aligned": 6.19,
+      "composite_beyond_plan_px": 256,
+      "edit_mask_px": 193994
+    }
+  ]
+}

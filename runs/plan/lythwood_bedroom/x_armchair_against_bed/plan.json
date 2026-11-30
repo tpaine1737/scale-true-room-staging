@@ -1,0 +1,239 @@
+{
+  "room_id": "lythwood_bedroom",
+  "request": {
+    "product_id": "armchair",
+    "anchor_px": [
+      690.995639,
+      754.185044
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "x_armchair_against_bed"
+  },
+  "product": {
+    "id": "armchair",
+    "name": "armchair",
+    "dims_cm": {
+      "width": 80.0,
+      "depth": 85.0,
+      "height": 95.0
+    },
+    "placement": "free"
+  },
+  "accepted": false,
+  "reasons": [
+    "collides with existing furniture/object (31% of footprint)"
+  ],
+  "warnings": [
+    "hides 35% of a door in the photo (0.7 m in front of it)"
+  ],
+  "pose": {
+    "center_cam_m": [
+      -0.244836,
+      0.77003,
+      2.237556
+    ],
+    "center_floor_st_m": [
+      -0.836639,
+      -1.833721
+    ],
+    "center_px": [
+      690.995639,
+      754.185044
+    ],
+    "x_axis": [
+      0.850438,
+      -0.126741,
+      0.51058
+    ],
+    "z_axis_front": [
+      0.526035,
+      0.192819,
+      -0.828317
+    ],
+    "distance_m": 2.015564,
+    "depth_z_m": 2.237556,
+    "front_vs_camera_deg": 24.524904
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -0.808576,
+        0.738778,
+        2.385359
+      ],
+      [
+        -0.128226,
+        0.637385,
+        2.793823
+      ],
+      [
+        0.318904,
+        0.801282,
+        2.089754
+      ],
+      [
+        -0.361447,
+        0.902675,
+        1.68129
+      ],
+      [
+        -0.814782,
+        -0.185586,
+        2.16624
+      ],
+      [
+        -0.134431,
+        -0.286979,
+        2.574704
+      ],
+      [
+        0.312698,
+        -0.123083,
+        1.870635
+      ],
+      [
+        -0.367652,
+        -0.02169,
+        1.462171
+      ]
+    ],
+    "corners_px": [
+      [
+        529.449178,
+        729.958582
+      ],
+      [
+        735.700906,
+        672.552433
+      ],
+      [
+        875.393591,
+        781.83845
+      ],
+      [
+        616.708261,
+        889.835116
+      ],
+      [
+        503.303471,
+        451.708996
+      ],
+      [
+        731.255996,
+        433.560243
+      ],
+      [
+        885.638728,
+        465.695742
+      ],
+      [
+        591.049286,
+        501.560734
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -0.436639,
+        -2.258722
+      ],
+      [
+        -1.236639,
+        -2.258722
+      ],
+      [
+        -1.236639,
+        -1.408721
+      ],
+      [
+        -0.436639,
+        -1.408721
+      ]
+    ],
+    "footprint_px": [
+      [
+        529.449178,
+        729.958582
+      ],
+      [
+        735.700906,
+        672.552433
+      ],
+      [
+        875.393591,
+        781.83845
+      ],
+      [
+        616.708261,
+        889.835116
+      ]
+    ],
+    "silhouette_bbox_px": [
+      503.303471,
+      433.560243,
+      885.638728,
+      889.835116
+    ],
+    "silhouette_area_px": 139145
+  },
+  "target": {
+    "base_px": [
+      690.995639,
+      754.185044
+    ],
+    "top_px": [
+      680.472611,
+      458.19027
+    ],
+    "height_px": 296.181769,
+    "height_px_sigma": 15.947803,
+    "height_px_mc_mean": 298.237121,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 1480,
+      "counts": {
+        "free floor": 1022,
+        "furniture/object": 458,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.309459,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 1.009484
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.35429,
+        "clearance_m": 0.680469
+      }
+    ],
+    "target_frac_of_image": 0.28924,
+    "occluded_frac": 0.143354,
+    "edit_mask_frac_of_image": 0.091525,
+    "edit_margin_px": 9,
+    "shadow_assumption": "soft light: contact-shadow band only",
+    "expected": "reject"
+  },
+  "wall": null
+}

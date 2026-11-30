@@ -1,0 +1,2722 @@
+{
+  "summary": {
+    "A": {
+      "n_cases": 11,
+      "n_measured": 9,
+      "scale_error_abs_mean_pct": 13.519841,
+      "scale_error_abs_median_pct": 13.321788,
+      "scale_error_abs_max_pct": 37.52245,
+      "geometric_pass_rate": 0.363636,
+      "generation_calls": 11,
+      "seconds_total": 366.863147,
+      "seconds_per_accepted_image": 91.715787
+    },
+    "B": {
+      "n_cases": 11,
+      "n_measured": 11,
+      "scale_error_abs_mean_pct": 5.891314,
+      "scale_error_abs_median_pct": 3.007545,
+      "scale_error_abs_max_pct": 38.72063,
+      "geometric_pass_rate": 0.818182,
+      "generation_calls": 11,
+      "seconds_total": 431.096124,
+      "seconds_per_accepted_image": 47.899569
+    },
+    "C": {
+      "n_cases": 11,
+      "n_measured": 11,
+      "scale_error_abs_mean_pct": 2.446795,
+      "scale_error_abs_median_pct": 3.007545,
+      "scale_error_abs_max_pct": 5.124258,
+      "geometric_pass_rate": 1.0,
+      "generation_calls": 13,
+      "seconds_total": 507.600088,
+      "seconds_per_accepted_image": 46.145463
+    },
+    "tolerance_pct": 7.0
+  },
+  "cases": [
+    {
+      "room": "akron_living",
+      "case": "sofa_window_wall",
+      "product": "sofa_3seat",
+      "real_cm": {
+        "width": 210.0,
+        "depth": 90.0,
+        "height": 85.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.968086,
+          "box": [
+            54.2,
+            487.2,
+            696.8,
+            849.8
+          ],
+          "changed_px": 149950,
+          "mask_px": 52440
+        },
+        "product": "sofa_3seat",
+        "real_cm": {
+          "width": 210.0,
+          "depth": 90.0,
+          "height": 85.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 148,
+        "measured_cm": {
+          "height": 73.67648,
+          "base_width_along_axis": 234.360618
+        },
+        "height_methods_cm": {
+          "vertical_lines": 66.584984,
+          "depth_top": 73.67648,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.05378,
+          "n_px": 48325,
+          "p90": 0.67166
+        },
+        "errors_pct": {
+          "height": -13.321788
+        },
+        "primary": "height",
+        "n_lines": 30,
+        "line_spread_pct": 21.107515,
+        "primary_error_pct": -13.321788,
+        "measurement_rel_sigma_pct": 1.605028,
+        "pass": false,
+        "status": "fail",
+        "reason": "height too small by 13%",
+        "seconds": 35.976532,
+        "usage": {
+          "input_tokens": 46928,
+          "cached_input_tokens": 43264,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 323,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 11.028971
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.919437,
+          "box": [
+            0,
+            473.70542,
+            621.48452,
+            885.199745
+          ],
+          "changed_px": 124944,
+          "mask_px": 67996
+        },
+        "product": "sofa_3seat",
+        "real_cm": {
+          "width": 210.0,
+          "depth": 90.0,
+          "height": 85.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 164,
+        "measured_cm": {
+          "height": 78.59433,
+          "base_width_along_axis": 228.372807
+        },
+        "height_methods_cm": {
+          "vertical_lines": 65.539526,
+          "depth_top": 78.59433,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.055953,
+          "n_px": 63118,
+          "p90": 0.712968
+        },
+        "errors_pct": {
+          "height": -7.536082
+        },
+        "primary": "height",
+        "n_lines": 34,
+        "line_spread_pct": 17.371788,
+        "primary_error_pct": -7.536082,
+        "measurement_rel_sigma_pct": 1.605028,
+        "pass": false,
+        "status": "fail",
+        "reason": "height too small by 8%",
+        "seconds": 39.295762,
+        "usage": {
+          "input_tokens": 53028,
+          "cached_input_tokens": 40448,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 401,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 7.880153
+      },
+      "C": {
+        "attempt": 2,
+        "dir": "runs/gen/akron_living/sofa_window_wall/C/attempt_2",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.969657,
+          "box": [
+            0,
+            473.70542,
+            621.48452,
+            885.199745
+          ],
+          "changed_px": 132093,
+          "mask_px": 73777
+        },
+        "product": "sofa_3seat",
+        "real_cm": {
+          "width": 210.0,
+          "depth": 90.0,
+          "height": 85.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 165,
+        "measured_cm": {
+          "height": 81.790264,
+          "base_width_along_axis": 227.948077
+        },
+        "height_methods_cm": {
+          "vertical_lines": 73.088017,
+          "depth_top": 81.790264,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.064246,
+          "n_px": 68941,
+          "p90": 0.747424
+        },
+        "errors_pct": {
+          "height": -3.77616
+        },
+        "primary": "height",
+        "n_lines": 34,
+        "line_spread_pct": 9.681101,
+        "primary_error_pct": -3.77616,
+        "measurement_rel_sigma_pct": 1.605028,
+        "pass": true,
+        "status": "pass",
+        "seconds": 38.299746,
+        "usage": {
+          "input_tokens": 53330,
+          "cached_input_tokens": 45312,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 562,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 8.185267,
+        "attempts_used": 2,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/akron_living/sofa_window_wall/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.919437,
+            "box": [
+              0,
+              473.70542,
+              621.48452,
+              885.199745
+            ],
+            "changed_px": 124944,
+            "mask_px": 67996
+          },
+          "product": "sofa_3seat",
+          "real_cm": {
+            "width": 210.0,
+            "depth": 90.0,
+            "height": 85.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 164,
+          "measured_cm": {
+            "height": 78.59433,
+            "base_width_along_axis": 228.372807
+          },
+          "height_methods_cm": {
+            "vertical_lines": 65.539526,
+            "depth_top": 78.59433,
+            "used": "depth_top"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.055953,
+            "n_px": 63118,
+            "p90": 0.712968
+          },
+          "errors_pct": {
+            "height": -7.536082
+          },
+          "primary": "height",
+          "n_lines": 34,
+          "line_spread_pct": 17.371788,
+          "primary_error_pct": -7.536082,
+          "measurement_rel_sigma_pct": 1.605028,
+          "pass": false,
+          "status": "fail",
+          "reason": "height too small by 8%",
+          "seconds": 39.295762,
+          "usage": {
+            "input_tokens": 53028,
+            "cached_input_tokens": 40448,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 401,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 7.880153
+        },
+        {
+          "attempt": 2,
+          "dir": "runs/gen/akron_living/sofa_window_wall/C/attempt_2",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.969657,
+            "box": [
+              0,
+              473.70542,
+              621.48452,
+              885.199745
+            ],
+            "changed_px": 132093,
+            "mask_px": 73777
+          },
+          "product": "sofa_3seat",
+          "real_cm": {
+            "width": 210.0,
+            "depth": 90.0,
+            "height": 85.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 165,
+          "measured_cm": {
+            "height": 81.790264,
+            "base_width_along_axis": 227.948077
+          },
+          "height_methods_cm": {
+            "vertical_lines": 73.088017,
+            "depth_top": 81.790264,
+            "used": "depth_top"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.064246,
+            "n_px": 68941,
+            "p90": 0.747424
+          },
+          "errors_pct": {
+            "height": -3.77616
+          },
+          "primary": "height",
+          "n_lines": 34,
+          "line_spread_pct": 9.681101,
+          "primary_error_pct": -3.77616,
+          "measurement_rel_sigma_pct": 1.605028,
+          "pass": true,
+          "status": "pass",
+          "seconds": 38.299746,
+          "usage": {
+            "input_tokens": 53330,
+            "cached_input_tokens": 45312,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 562,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 8.185267
+        }
+      ],
+      "wall_seconds": 2.233426
+    },
+    {
+      "room": "akron_living",
+      "case": "lamp_by_window",
+      "product": "floor_lamp",
+      "real_cm": {
+        "width": 45.0,
+        "depth": 45.0,
+        "height": 160.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.956839,
+          "box": [
+            528.4,
+            458.4,
+            623.6,
+            538.6
+          ],
+          "changed_px": 12151,
+          "mask_px": 2277
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "status": "no_contact",
+        "pass": false,
+        "reason": "no floor contact found",
+        "seconds": 33.977747,
+        "usage": {
+          "input_tokens": 46962,
+          "cached_input_tokens": 38400,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 345,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 8.211039
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.946586,
+          "box": [
+            464.994463,
+            397.170278,
+            653.685744,
+            783.666858
+          ],
+          "changed_px": 16847,
+          "mask_px": 9605
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 22,
+        "measured_cm": {
+          "height": 160.338258,
+          "base_width_along_axis": 25.155745
+        },
+        "height_methods_cm": {
+          "vertical_lines": 160.338258,
+          "depth_top": 156.513505,
+          "used": "vertical_lines"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.074822,
+          "n_px": 6897,
+          "p90": 1.526251
+        },
+        "height_methods_disagreement_pct": 2.385428,
+        "errors_pct": {
+          "height": 0.211411
+        },
+        "primary": "height",
+        "n_lines": 22,
+        "line_spread_pct": 0.179205,
+        "primary_error_pct": 0.211411,
+        "measurement_rel_sigma_pct": 1.575876,
+        "pass": true,
+        "status": "pass",
+        "seconds": 41.032159,
+        "usage": {
+          "input_tokens": 53178,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 563,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 6.80592
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/akron_living/lamp_by_window/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.946586,
+          "box": [
+            464.994463,
+            397.170278,
+            653.685744,
+            783.666858
+          ],
+          "changed_px": 16847,
+          "mask_px": 9605
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 22,
+        "measured_cm": {
+          "height": 160.338258,
+          "base_width_along_axis": 25.155745
+        },
+        "height_methods_cm": {
+          "vertical_lines": 160.338258,
+          "depth_top": 156.513505,
+          "used": "vertical_lines"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.074822,
+          "n_px": 6897,
+          "p90": 1.526251
+        },
+        "height_methods_disagreement_pct": 2.385428,
+        "errors_pct": {
+          "height": 0.211411
+        },
+        "primary": "height",
+        "n_lines": 22,
+        "line_spread_pct": 0.179205,
+        "primary_error_pct": 0.211411,
+        "measurement_rel_sigma_pct": 1.575876,
+        "pass": true,
+        "status": "pass",
+        "seconds": 41.032159,
+        "usage": {
+          "input_tokens": 53178,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 563,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 6.80592,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/akron_living/lamp_by_window/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.946586,
+            "box": [
+              464.994463,
+              397.170278,
+              653.685744,
+              783.666858
+            ],
+            "changed_px": 16847,
+            "mask_px": 9605
+          },
+          "product": "floor_lamp",
+          "real_cm": {
+            "width": 45.0,
+            "depth": 45.0,
+            "height": 160.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 22,
+          "measured_cm": {
+            "height": 160.338258,
+            "base_width_along_axis": 25.155745
+          },
+          "height_methods_cm": {
+            "vertical_lines": 160.338258,
+            "depth_top": 156.513505,
+            "used": "vertical_lines"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.074822,
+            "n_px": 6897,
+            "p90": 1.526251
+          },
+          "height_methods_disagreement_pct": 2.385428,
+          "errors_pct": {
+            "height": 0.211411
+          },
+          "primary": "height",
+          "n_lines": 22,
+          "line_spread_pct": 0.179205,
+          "primary_error_pct": 0.211411,
+          "measurement_rel_sigma_pct": 1.575876,
+          "pass": true,
+          "status": "pass",
+          "seconds": 41.032159,
+          "usage": {
+            "input_tokens": 53178,
+            "cached_input_tokens": 40192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 563,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 6.80592
+        }
+      ],
+      "wall_seconds": 0.721203
+    },
+    {
+      "room": "akron_living",
+      "case": "rug_center",
+      "product": "rug_200x140",
+      "real_cm": {
+        "width": 200.0,
+        "depth": 140.0,
+        "height": 1.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.981047,
+          "box": [
+            149.2,
+            554.2,
+            1064.8,
+            1023
+          ],
+          "changed_px": 135789,
+          "mask_px": 112307
+        },
+        "product": "rug_200x140",
+        "real_cm": {
+          "width": 200.0,
+          "depth": 140.0,
+          "height": 1.0
+        },
+        "tolerance": 0.07,
+        "measured_cm": {
+          "length": 258.105783,
+          "width": 192.531429
+        },
+        "errors_pct": {
+          "length": 29.052891,
+          "width": 37.52245
+        },
+        "primary": "footprint (worst of length / width)",
+        "primary_error_pct": 37.52245,
+        "measurement_rel_sigma_pct": 1.546035,
+        "pass": false,
+        "status": "fail",
+        "reason": "footprint (worst of length / width) too large by 38%",
+        "seconds": 35.292329,
+        "usage": {
+          "input_tokens": 48711,
+          "cached_input_tokens": 30464,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 288,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 9.857707
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.940221,
+          "box": [
+            320.94963,
+            596.466067,
+            1047.14151,
+            1023
+          ],
+          "changed_px": 58127,
+          "mask_px": 61891
+        },
+        "product": "rug_200x140",
+        "real_cm": {
+          "width": 200.0,
+          "depth": 140.0,
+          "height": 1.0
+        },
+        "tolerance": 0.07,
+        "measured_cm": {
+          "length": 197.146055,
+          "width": 145.036706
+        },
+        "errors_pct": {
+          "length": -1.426973,
+          "width": 3.597647
+        },
+        "primary": "footprint (worst of length / width)",
+        "primary_error_pct": 3.597647,
+        "measurement_rel_sigma_pct": 1.546035,
+        "pass": true,
+        "status": "pass",
+        "seconds": 36.831265,
+        "usage": {
+          "input_tokens": 51107,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 384,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 7.703807
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/akron_living/rug_center/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.940221,
+          "box": [
+            320.94963,
+            596.466067,
+            1047.14151,
+            1023
+          ],
+          "changed_px": 58127,
+          "mask_px": 61891
+        },
+        "product": "rug_200x140",
+        "real_cm": {
+          "width": 200.0,
+          "depth": 140.0,
+          "height": 1.0
+        },
+        "tolerance": 0.07,
+        "measured_cm": {
+          "length": 197.146055,
+          "width": 145.036706
+        },
+        "errors_pct": {
+          "length": -1.426973,
+          "width": 3.597647
+        },
+        "primary": "footprint (worst of length / width)",
+        "primary_error_pct": 3.597647,
+        "measurement_rel_sigma_pct": 1.546035,
+        "pass": true,
+        "status": "pass",
+        "seconds": 36.831265,
+        "usage": {
+          "input_tokens": 51107,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 384,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 7.703807,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/akron_living/rug_center/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.940221,
+            "box": [
+              320.94963,
+              596.466067,
+              1047.14151,
+              1023
+            ],
+            "changed_px": 58127,
+            "mask_px": 61891
+          },
+          "product": "rug_200x140",
+          "real_cm": {
+            "width": 200.0,
+            "depth": 140.0,
+            "height": 1.0
+          },
+          "tolerance": 0.07,
+          "measured_cm": {
+            "length": 197.146055,
+            "width": 145.036706
+          },
+          "errors_pct": {
+            "length": -1.426973,
+            "width": 3.597647
+          },
+          "primary": "footprint (worst of length / width)",
+          "primary_error_pct": 3.597647,
+          "measurement_rel_sigma_pct": 1.546035,
+          "pass": true,
+          "status": "pass",
+          "seconds": 36.831265,
+          "usage": {
+            "input_tokens": 51107,
+            "cached_input_tokens": 40192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 384,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 7.703807
+        }
+      ],
+      "wall_seconds": 0.50643
+    },
+    {
+      "room": "akron_living",
+      "case": "bookshelf_right_wall",
+      "product": "bookshelf",
+      "real_cm": {
+        "width": 80.0,
+        "depth": 30.0,
+        "height": 180.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.748185,
+          "box": [
+            704.4,
+            317.4,
+            1027.6,
+            818.6
+          ],
+          "changed_px": 117424,
+          "mask_px": 16825
+        },
+        "product": "bookshelf",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 30.0,
+          "height": 180.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 8,
+        "measured_cm": {
+          "height": 185.481076,
+          "base_width_along_axis": 6.420845
+        },
+        "height_methods_cm": {
+          "vertical_lines": 198.745188,
+          "depth_top": 185.481076,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.067843,
+          "n_px": 11151,
+          "p90": 1.690466
+        },
+        "height_methods_disagreement_pct": 6.673929,
+        "errors_pct": {
+          "height": 3.045042
+        },
+        "primary": "height",
+        "n_lines": 2,
+        "line_spread_pct": 1.382726,
+        "primary_error_pct": 3.045042,
+        "measurement_rel_sigma_pct": 1.535148,
+        "pass": true,
+        "status": "pass",
+        "seconds": 34.852417,
+        "usage": {
+          "input_tokens": 48722,
+          "cached_input_tokens": 43264,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 281,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 12.673812
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.7027,
+          "box": [
+            849.893944,
+            299.990659,
+            1210.015846,
+            893.593615
+          ],
+          "changed_px": 153291,
+          "mask_px": 20955
+        },
+        "product": "bookshelf",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 30.0,
+          "height": 180.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 0,
+        "measured_cm": {
+          "height": 170.776335,
+          "base_width_along_axis": null
+        },
+        "height_methods_cm": {
+          "vertical_lines": null,
+          "depth_top": 170.776335,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.061363,
+          "n_px": 15324,
+          "p90": 1.567371
+        },
+        "errors_pct": {
+          "height": -5.124258
+        },
+        "primary": "height",
+        "n_lines": 0,
+        "line_spread_pct": null,
+        "primary_error_pct": -5.124258,
+        "measurement_rel_sigma_pct": 1.535148,
+        "pass": true,
+        "status": "pass",
+        "seconds": 42.013941,
+        "usage": {
+          "input_tokens": 51272,
+          "cached_input_tokens": 40448,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 473,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 8.900927
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/akron_living/bookshelf_right_wall/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.7027,
+          "box": [
+            849.893944,
+            299.990659,
+            1210.015846,
+            893.593615
+          ],
+          "changed_px": 153291,
+          "mask_px": 20955
+        },
+        "product": "bookshelf",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 30.0,
+          "height": 180.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 0,
+        "measured_cm": {
+          "height": 170.776335,
+          "base_width_along_axis": null
+        },
+        "height_methods_cm": {
+          "vertical_lines": null,
+          "depth_top": 170.776335,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.061363,
+          "n_px": 15324,
+          "p90": 1.567371
+        },
+        "errors_pct": {
+          "height": -5.124258
+        },
+        "primary": "height",
+        "n_lines": 0,
+        "line_spread_pct": null,
+        "primary_error_pct": -5.124258,
+        "measurement_rel_sigma_pct": 1.535148,
+        "pass": true,
+        "status": "pass",
+        "seconds": 42.013941,
+        "usage": {
+          "input_tokens": 51272,
+          "cached_input_tokens": 40448,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 473,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 8.900927,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/akron_living/bookshelf_right_wall/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.7027,
+            "box": [
+              849.893944,
+              299.990659,
+              1210.015846,
+              893.593615
+            ],
+            "changed_px": 153291,
+            "mask_px": 20955
+          },
+          "product": "bookshelf",
+          "real_cm": {
+            "width": 80.0,
+            "depth": 30.0,
+            "height": 180.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 0,
+          "measured_cm": {
+            "height": 170.776335,
+            "base_width_along_axis": null
+          },
+          "height_methods_cm": {
+            "vertical_lines": null,
+            "depth_top": 170.776335,
+            "used": "depth_top"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.061363,
+            "n_px": 15324,
+            "p90": 1.567371
+          },
+          "errors_pct": {
+            "height": -5.124258
+          },
+          "primary": "height",
+          "n_lines": 0,
+          "line_spread_pct": null,
+          "primary_error_pct": -5.124258,
+          "measurement_rel_sigma_pct": 1.535148,
+          "pass": true,
+          "status": "pass",
+          "seconds": 42.013941,
+          "usage": {
+            "input_tokens": 51272,
+            "cached_input_tokens": 40448,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 473,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 8.900927
+        }
+      ],
+      "wall_seconds": 0.56331
+    },
+    {
+      "room": "akron_living",
+      "case": "plant_auto",
+      "product": "potted_plant",
+      "real_cm": {
+        "width": 60.0,
+        "depth": 60.0,
+        "height": 120.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.971191,
+          "box": [
+            723.0,
+            399.0,
+            1100.0,
+            819.0
+          ],
+          "changed_px": 297644,
+          "mask_px": 42919
+        },
+        "product": "potted_plant",
+        "real_cm": {
+          "width": 60.0,
+          "depth": 60.0,
+          "height": 120.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 44,
+        "measured_cm": {
+          "height": 137.703223,
+          "base_width_along_axis": 98.106757
+        },
+        "height_methods_cm": {
+          "vertical_lines": 143.485688,
+          "depth_top": 137.703223,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.080306,
+          "n_px": 35320,
+          "p90": 1.253039
+        },
+        "height_methods_disagreement_pct": 4.029995,
+        "errors_pct": {
+          "height": 14.752685
+        },
+        "primary": "height",
+        "n_lines": 44,
+        "line_spread_pct": 8.706558,
+        "primary_error_pct": 14.752685,
+        "measurement_rel_sigma_pct": 1.553991,
+        "pass": false,
+        "status": "fail",
+        "reason": "height too large by 15%",
+        "seconds": 35.029442,
+        "usage": {
+          "input_tokens": 48694,
+          "cached_input_tokens": 42752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 292,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 14.112387
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.953429,
+          "box": [
+            620.996665,
+            442.479241,
+            990.763789,
+            1023
+          ],
+          "changed_px": 137738,
+          "mask_px": 49187
+        },
+        "product": "potted_plant",
+        "real_cm": {
+          "width": 60.0,
+          "depth": 60.0,
+          "height": 120.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 68,
+        "measured_cm": {
+          "height": 114.924687,
+          "base_width_along_axis": 157.241061
+        },
+        "height_methods_cm": {
+          "vertical_lines": 113.144579,
+          "depth_top": 114.924687,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.073418,
+          "n_px": 42076,
+          "p90": 1.038288
+        },
+        "height_methods_disagreement_pct": 1.548935,
+        "errors_pct": {
+          "height": -4.229427
+        },
+        "primary": "height",
+        "n_lines": 68,
+        "line_spread_pct": 14.481832,
+        "primary_error_pct": -4.229427,
+        "measurement_rel_sigma_pct": 1.553991,
+        "pass": true,
+        "status": "pass",
+        "seconds": 36.925182,
+        "usage": {
+          "input_tokens": 51155,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 415,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 8.025126
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/akron_living/plant_auto/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.953429,
+          "box": [
+            620.996665,
+            442.479241,
+            990.763789,
+            1023
+          ],
+          "changed_px": 137738,
+          "mask_px": 49187
+        },
+        "product": "potted_plant",
+        "real_cm": {
+          "width": 60.0,
+          "depth": 60.0,
+          "height": 120.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 68,
+        "measured_cm": {
+          "height": 114.924687,
+          "base_width_along_axis": 157.241061
+        },
+        "height_methods_cm": {
+          "vertical_lines": 113.144579,
+          "depth_top": 114.924687,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.073418,
+          "n_px": 42076,
+          "p90": 1.038288
+        },
+        "height_methods_disagreement_pct": 1.548935,
+        "errors_pct": {
+          "height": -4.229427
+        },
+        "primary": "height",
+        "n_lines": 68,
+        "line_spread_pct": 14.481832,
+        "primary_error_pct": -4.229427,
+        "measurement_rel_sigma_pct": 1.553991,
+        "pass": true,
+        "status": "pass",
+        "seconds": 36.925182,
+        "usage": {
+          "input_tokens": 51155,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 415,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 8.025126,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/akron_living/plant_auto/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.953429,
+            "box": [
+              620.996665,
+              442.479241,
+              990.763789,
+              1023
+            ],
+            "changed_px": 137738,
+            "mask_px": 49187
+          },
+          "product": "potted_plant",
+          "real_cm": {
+            "width": 60.0,
+            "depth": 60.0,
+            "height": 120.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 68,
+          "measured_cm": {
+            "height": 114.924687,
+            "base_width_along_axis": 157.241061
+          },
+          "height_methods_cm": {
+            "vertical_lines": 113.144579,
+            "depth_top": 114.924687,
+            "used": "depth_top"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.073418,
+            "n_px": 42076,
+            "p90": 1.038288
+          },
+          "height_methods_disagreement_pct": 1.548935,
+          "errors_pct": {
+            "height": -4.229427
+          },
+          "primary": "height",
+          "n_lines": 68,
+          "line_spread_pct": 14.481832,
+          "primary_error_pct": -4.229427,
+          "measurement_rel_sigma_pct": 1.553991,
+          "pass": true,
+          "status": "pass",
+          "seconds": 36.925182,
+          "usage": {
+            "input_tokens": 51155,
+            "cached_input_tokens": 40192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 415,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 8.025126
+        }
+      ],
+      "wall_seconds": 0.587031
+    },
+    {
+      "room": "akron_living",
+      "case": "armchair_auto",
+      "product": "armchair",
+      "real_cm": {
+        "width": 80.0,
+        "depth": 85.0,
+        "height": 95.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.992719,
+          "box": [
+            657.0,
+            471.0,
+            1142.0,
+            996.0
+          ],
+          "changed_px": 345278,
+          "mask_px": 86248
+        },
+        "product": "armchair",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 85.0,
+          "height": 95.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 110,
+        "measured_cm": {
+          "height": 107.813962,
+          "base_width_along_axis": 141.003219
+        },
+        "height_methods_cm": {
+          "vertical_lines": 73.902134,
+          "depth_top": 107.813962,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.101856,
+          "n_px": 81316,
+          "p90": 0.958922
+        },
+        "errors_pct": {
+          "height": 13.488381
+        },
+        "primary": "height",
+        "n_lines": 22,
+        "line_spread_pct": 24.50886,
+        "primary_error_pct": 13.488381,
+        "measurement_rel_sigma_pct": 1.553469,
+        "pass": false,
+        "status": "fail",
+        "reason": "height too large by 13%",
+        "seconds": 33.185413,
+        "usage": {
+          "input_tokens": 48912,
+          "cached_input_tokens": 42752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 342,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 14.262075
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.992627,
+          "box": [
+            603.855422,
+            496.80583,
+            1115.049302,
+            1023
+          ],
+          "changed_px": 359954,
+          "mask_px": 93928
+        },
+        "product": "armchair",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 85.0,
+          "height": 95.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 123,
+        "measured_cm": {
+          "height": 97.857168,
+          "base_width_along_axis": 111.829893
+        },
+        "height_methods_cm": {
+          "vertical_lines": 81.01525,
+          "depth_top": 97.857168,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.126023,
+          "n_px": 88086,
+          "p90": 0.83463
+        },
+        "errors_pct": {
+          "height": 3.007545
+        },
+        "primary": "height",
+        "n_lines": 26,
+        "line_spread_pct": 21.541851,
+        "primary_error_pct": 3.007545,
+        "measurement_rel_sigma_pct": 1.553469,
+        "pass": true,
+        "status": "pass",
+        "seconds": 36.21419,
+        "usage": {
+          "input_tokens": 51240,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 478,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 9.114666
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/akron_living/armchair_auto/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.992627,
+          "box": [
+            603.855422,
+            496.80583,
+            1115.049302,
+            1023
+          ],
+          "changed_px": 359954,
+          "mask_px": 93928
+        },
+        "product": "armchair",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 85.0,
+          "height": 95.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 123,
+        "measured_cm": {
+          "height": 97.857168,
+          "base_width_along_axis": 111.829893
+        },
+        "height_methods_cm": {
+          "vertical_lines": 81.01525,
+          "depth_top": 97.857168,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.126023,
+          "n_px": 88086,
+          "p90": 0.83463
+        },
+        "errors_pct": {
+          "height": 3.007545
+        },
+        "primary": "height",
+        "n_lines": 26,
+        "line_spread_pct": 21.541851,
+        "primary_error_pct": 3.007545,
+        "measurement_rel_sigma_pct": 1.553469,
+        "pass": true,
+        "status": "pass",
+        "seconds": 36.21419,
+        "usage": {
+          "input_tokens": 51240,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 478,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 9.114666,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/akron_living/armchair_auto/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.992627,
+            "box": [
+              603.855422,
+              496.80583,
+              1115.049302,
+              1023
+            ],
+            "changed_px": 359954,
+            "mask_px": 93928
+          },
+          "product": "armchair",
+          "real_cm": {
+            "width": 80.0,
+            "depth": 85.0,
+            "height": 95.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 123,
+          "measured_cm": {
+            "height": 97.857168,
+            "base_width_along_axis": 111.829893
+          },
+          "height_methods_cm": {
+            "vertical_lines": 81.01525,
+            "depth_top": 97.857168,
+            "used": "depth_top"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.126023,
+            "n_px": 88086,
+            "p90": 0.83463
+          },
+          "errors_pct": {
+            "height": 3.007545
+          },
+          "primary": "height",
+          "n_lines": 26,
+          "line_spread_pct": 21.541851,
+          "primary_error_pct": 3.007545,
+          "measurement_rel_sigma_pct": 1.553469,
+          "pass": true,
+          "status": "pass",
+          "seconds": 36.21419,
+          "usage": {
+            "input_tokens": 51240,
+            "cached_input_tokens": 40192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 478,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 9.114666
+        }
+      ],
+      "wall_seconds": 0.694241
+    },
+    {
+      "room": "lebombo_door",
+      "case": "lamp_between_door_window",
+      "product": "floor_lamp",
+      "real_cm": {
+        "width": 45.0,
+        "depth": 45.0,
+        "height": 160.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.834043,
+          "box": [
+            347.2,
+            112.2,
+            784.8,
+            1023
+          ],
+          "changed_px": 43693,
+          "mask_px": 14042
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 51,
+        "measured_cm": {
+          "height": 18.240715,
+          "base_width_along_axis": 27.306226
+        },
+        "height_methods_cm": {
+          "vertical_lines": 18.240715,
+          "depth_top": 125.921578,
+          "used": "vertical_lines"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.061707,
+          "n_px": 9165,
+          "p90": 0.948388
+        },
+        "height_methods_disagreement_pct": 85.514226,
+        "status": "unreliable",
+        "pass": false,
+        "primary_error_pct": null,
+        "reason": "not measurable: height methods disagree (18 vs 126 cm), object only partly segmented",
+        "seconds": 31.91009,
+        "usage": {
+          "input_tokens": 46892,
+          "cached_input_tokens": 42752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 318,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 11.896854
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.938637,
+          "box": [
+            356.875903,
+            78.265035,
+            871.019416,
+            1023
+          ],
+          "changed_px": 136194,
+          "mask_px": 49754
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 57,
+        "measured_cm": {
+          "height": 159.881048,
+          "base_width_along_axis": 29.404943
+        },
+        "height_methods_cm": {
+          "vertical_lines": 159.881048,
+          "depth_top": 160.361193,
+          "used": "vertical_lines"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.1028,
+          "n_px": 43097,
+          "p90": 1.562134
+        },
+        "height_methods_disagreement_pct": 0.299415,
+        "errors_pct": {
+          "height": -0.074345
+        },
+        "primary": "height",
+        "n_lines": 57,
+        "line_spread_pct": 15.575623,
+        "primary_error_pct": -0.074345,
+        "measurement_rel_sigma_pct": 3.623553,
+        "pass": true,
+        "status": "pass",
+        "seconds": 43.650359,
+        "usage": {
+          "input_tokens": 51254,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 487,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 12.211543
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/lebombo_door/lamp_between_door_window/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.938637,
+          "box": [
+            356.875903,
+            78.265035,
+            871.019416,
+            1023
+          ],
+          "changed_px": 136194,
+          "mask_px": 49754
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 57,
+        "measured_cm": {
+          "height": 159.881048,
+          "base_width_along_axis": 29.404943
+        },
+        "height_methods_cm": {
+          "vertical_lines": 159.881048,
+          "depth_top": 160.361193,
+          "used": "vertical_lines"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.1028,
+          "n_px": 43097,
+          "p90": 1.562134
+        },
+        "height_methods_disagreement_pct": 0.299415,
+        "errors_pct": {
+          "height": -0.074345
+        },
+        "primary": "height",
+        "n_lines": 57,
+        "line_spread_pct": 15.575623,
+        "primary_error_pct": -0.074345,
+        "measurement_rel_sigma_pct": 3.623553,
+        "pass": true,
+        "status": "pass",
+        "seconds": 43.650359,
+        "usage": {
+          "input_tokens": 51254,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 487,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 12.211543,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/lebombo_door/lamp_between_door_window/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.938637,
+            "box": [
+              356.875903,
+              78.265035,
+              871.019416,
+              1023
+            ],
+            "changed_px": 136194,
+            "mask_px": 49754
+          },
+          "product": "floor_lamp",
+          "real_cm": {
+            "width": 45.0,
+            "depth": 45.0,
+            "height": 160.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 57,
+          "measured_cm": {
+            "height": 159.881048,
+            "base_width_along_axis": 29.404943
+          },
+          "height_methods_cm": {
+            "vertical_lines": 159.881048,
+            "depth_top": 160.361193,
+            "used": "vertical_lines"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.1028,
+            "n_px": 43097,
+            "p90": 1.562134
+          },
+          "height_methods_disagreement_pct": 0.299415,
+          "errors_pct": {
+            "height": -0.074345
+          },
+          "primary": "height",
+          "n_lines": 57,
+          "line_spread_pct": 15.575623,
+          "primary_error_pct": -0.074345,
+          "measurement_rel_sigma_pct": 3.623553,
+          "pass": true,
+          "status": "pass",
+          "seconds": 43.650359,
+          "usage": {
+            "input_tokens": 51254,
+            "cached_input_tokens": 40192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 487,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 12.211543
+        }
+      ],
+      "wall_seconds": 0.691642
+    },
+    {
+      "room": "lebombo_door",
+      "case": "bookshelf_wall",
+      "product": "bookshelf",
+      "real_cm": {
+        "width": 80.0,
+        "depth": 30.0,
+        "height": 180.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.895764,
+          "box": [
+            271.4,
+            57.4,
+            865.6,
+            1020.6
+          ],
+          "changed_px": 247186,
+          "mask_px": 180251
+        },
+        "product": "bookshelf",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 30.0,
+          "height": 180.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 99,
+        "measured_cm": {
+          "height": 172.927064,
+          "base_width_along_axis": 10.507405
+        },
+        "height_methods_cm": {
+          "vertical_lines": 162.899822,
+          "depth_top": 172.927064,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.011707,
+          "n_px": 164006,
+          "p90": 1.606317
+        },
+        "height_methods_disagreement_pct": 5.798538,
+        "errors_pct": {
+          "height": -3.929409
+        },
+        "primary": "height",
+        "n_lines": 20,
+        "line_spread_pct": 16.068625,
+        "primary_error_pct": -3.929409,
+        "measurement_rel_sigma_pct": 3.712635,
+        "pass": true,
+        "status": "pass",
+        "seconds": 31.45914,
+        "usage": {
+          "input_tokens": 48699,
+          "cached_input_tokens": 42752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 287,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 17.522439
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.588067,
+          "box": [
+            244.608017,
+            0,
+            979.12002,
+            1023
+          ],
+          "changed_px": 304604,
+          "mask_px": 200260
+        },
+        "product": "bookshelf",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 30.0,
+          "height": 180.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 128,
+        "measured_cm": {
+          "height": 177.070972,
+          "base_width_along_axis": 80.240743
+        },
+        "height_methods_cm": {
+          "vertical_lines": 173.799516,
+          "depth_top": 177.070972,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.059776,
+          "n_px": 170916,
+          "p90": 1.707637
+        },
+        "height_methods_disagreement_pct": 1.84754,
+        "errors_pct": {
+          "height": -1.627238
+        },
+        "primary": "height",
+        "n_lines": 26,
+        "line_spread_pct": 24.333016,
+        "primary_error_pct": -1.627238,
+        "measurement_rel_sigma_pct": 3.712635,
+        "pass": true,
+        "status": "pass",
+        "seconds": 39.444719,
+        "usage": {
+          "input_tokens": 53122,
+          "cached_input_tokens": 45312,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 497,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 10.557498
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/lebombo_door/bookshelf_wall/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.588067,
+          "box": [
+            244.608017,
+            0,
+            979.12002,
+            1023
+          ],
+          "changed_px": 304604,
+          "mask_px": 200260
+        },
+        "product": "bookshelf",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 30.0,
+          "height": 180.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 128,
+        "measured_cm": {
+          "height": 177.070972,
+          "base_width_along_axis": 80.240743
+        },
+        "height_methods_cm": {
+          "vertical_lines": 173.799516,
+          "depth_top": 177.070972,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.059776,
+          "n_px": 170916,
+          "p90": 1.707637
+        },
+        "height_methods_disagreement_pct": 1.84754,
+        "errors_pct": {
+          "height": -1.627238
+        },
+        "primary": "height",
+        "n_lines": 26,
+        "line_spread_pct": 24.333016,
+        "primary_error_pct": -1.627238,
+        "measurement_rel_sigma_pct": 3.712635,
+        "pass": true,
+        "status": "pass",
+        "seconds": 39.444719,
+        "usage": {
+          "input_tokens": 53122,
+          "cached_input_tokens": 45312,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 497,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 10.557498,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/lebombo_door/bookshelf_wall/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.588067,
+            "box": [
+              244.608017,
+              0,
+              979.12002,
+              1023
+            ],
+            "changed_px": 304604,
+            "mask_px": 200260
+          },
+          "product": "bookshelf",
+          "real_cm": {
+            "width": 80.0,
+            "depth": 30.0,
+            "height": 180.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 128,
+          "measured_cm": {
+            "height": 177.070972,
+            "base_width_along_axis": 80.240743
+          },
+          "height_methods_cm": {
+            "vertical_lines": 173.799516,
+            "depth_top": 177.070972,
+            "used": "depth_top"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.059776,
+            "n_px": 170916,
+            "p90": 1.707637
+          },
+          "height_methods_disagreement_pct": 1.84754,
+          "errors_pct": {
+            "height": -1.627238
+          },
+          "primary": "height",
+          "n_lines": 26,
+          "line_spread_pct": 24.333016,
+          "primary_error_pct": -1.627238,
+          "measurement_rel_sigma_pct": 3.712635,
+          "pass": true,
+          "status": "pass",
+          "seconds": 39.444719,
+          "usage": {
+            "input_tokens": 53122,
+            "cached_input_tokens": 45312,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 497,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 10.557498
+        }
+      ],
+      "wall_seconds": 0.757071
+    },
+    {
+      "room": "lythwood_bedroom",
+      "case": "armchair_auto",
+      "product": "armchair",
+      "real_cm": {
+        "width": 80.0,
+        "depth": 85.0,
+        "height": 95.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.891427,
+          "box": [
+            592.0,
+            328.0,
+            1051.0,
+            860.0
+          ],
+          "changed_px": 201084,
+          "mask_px": 72298
+        },
+        "product": "armchair",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 85.0,
+          "height": 95.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 97,
+        "measured_cm": {
+          "height": 100.881619,
+          "base_width_along_axis": 102.672167
+        },
+        "height_methods_cm": {
+          "vertical_lines": 79.150302,
+          "depth_top": 100.881619,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.108361,
+          "n_px": 66739,
+          "p90": 0.917691
+        },
+        "errors_pct": {
+          "height": 6.191178
+        },
+        "primary": "height",
+        "n_lines": 20,
+        "line_spread_pct": 27.85194,
+        "primary_error_pct": 6.191178,
+        "measurement_rel_sigma_pct": 5.312855,
+        "pass": true,
+        "status": "pass",
+        "seconds": 31.36689,
+        "usage": {
+          "input_tokens": 46894,
+          "cached_input_tokens": 42752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 335,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 16.416182
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.626145,
+          "box": [
+            544.90718,
+            338.697046,
+            1169.94286,
+            1023
+          ],
+          "changed_px": 277220,
+          "mask_px": 122741
+        },
+        "product": "armchair",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 85.0,
+          "height": 95.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 137,
+        "measured_cm": {
+          "height": 95.534218,
+          "base_width_along_axis": 116.89955
+        },
+        "height_methods_cm": {
+          "vertical_lines": 64.150929,
+          "depth_top": 95.534218,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.095184,
+          "n_px": 90035,
+          "p90": 0.812567
+        },
+        "errors_pct": {
+          "height": 0.562335
+        },
+        "primary": "height",
+        "n_lines": 28,
+        "line_spread_pct": 29.809374,
+        "primary_error_pct": 0.562335,
+        "measurement_rel_sigma_pct": 5.312855,
+        "pass": true,
+        "status": "pass",
+        "seconds": 36.160058,
+        "usage": {
+          "input_tokens": 51166,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 468,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 15.953174
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/lythwood_bedroom/armchair_auto/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.626145,
+          "box": [
+            544.90718,
+            338.697046,
+            1169.94286,
+            1023
+          ],
+          "changed_px": 277220,
+          "mask_px": 122741
+        },
+        "product": "armchair",
+        "real_cm": {
+          "width": 80.0,
+          "depth": 85.0,
+          "height": 95.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 137,
+        "measured_cm": {
+          "height": 95.534218,
+          "base_width_along_axis": 116.89955
+        },
+        "height_methods_cm": {
+          "vertical_lines": 64.150929,
+          "depth_top": 95.534218,
+          "used": "depth_top"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.095184,
+          "n_px": 90035,
+          "p90": 0.812567
+        },
+        "errors_pct": {
+          "height": 0.562335
+        },
+        "primary": "height",
+        "n_lines": 28,
+        "line_spread_pct": 29.809374,
+        "primary_error_pct": 0.562335,
+        "measurement_rel_sigma_pct": 5.312855,
+        "pass": true,
+        "status": "pass",
+        "seconds": 36.160058,
+        "usage": {
+          "input_tokens": 51166,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 468,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 15.953174,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/lythwood_bedroom/armchair_auto/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.626145,
+            "box": [
+              544.90718,
+              338.697046,
+              1169.94286,
+              1023
+            ],
+            "changed_px": 277220,
+            "mask_px": 122741
+          },
+          "product": "armchair",
+          "real_cm": {
+            "width": 80.0,
+            "depth": 85.0,
+            "height": 95.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 137,
+          "measured_cm": {
+            "height": 95.534218,
+            "base_width_along_axis": 116.89955
+          },
+          "height_methods_cm": {
+            "vertical_lines": 64.150929,
+            "depth_top": 95.534218,
+            "used": "depth_top"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.095184,
+            "n_px": 90035,
+            "p90": 0.812567
+          },
+          "errors_pct": {
+            "height": 0.562335
+          },
+          "primary": "height",
+          "n_lines": 28,
+          "line_spread_pct": 29.809374,
+          "primary_error_pct": 0.562335,
+          "measurement_rel_sigma_pct": 5.312855,
+          "pass": true,
+          "status": "pass",
+          "seconds": 36.160058,
+          "usage": {
+            "input_tokens": 51166,
+            "cached_input_tokens": 40192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 468,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 15.953174
+        }
+      ],
+      "wall_seconds": 0.662632
+    },
+    {
+      "room": "lythwood_bedroom",
+      "case": "lamp_auto",
+      "product": "floor_lamp",
+      "real_cm": {
+        "width": 45.0,
+        "depth": 45.0,
+        "height": 160.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.754621,
+          "box": [
+            767.0,
+            179.0,
+            1038.0,
+            725.0
+          ],
+          "changed_px": 19996,
+          "mask_px": 11257
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 26,
+        "measured_cm": {
+          "height": 157.669884,
+          "base_width_along_axis": 18.158036
+        },
+        "height_methods_cm": {
+          "vertical_lines": 157.669884,
+          "depth_top": 158.472458,
+          "used": "vertical_lines"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.088909,
+          "n_px": 7683,
+          "p90": 1.55424
+        },
+        "height_methods_disagreement_pct": 0.506444,
+        "errors_pct": {
+          "height": -1.456323
+        },
+        "primary": "height",
+        "n_lines": 26,
+        "line_spread_pct": 2.575167,
+        "primary_error_pct": -1.456323,
+        "measurement_rel_sigma_pct": 6.386664,
+        "pass": true,
+        "status": "pass",
+        "seconds": 33.803242,
+        "usage": {
+          "input_tokens": 48742,
+          "cached_input_tokens": 43264,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 319,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 12.71942
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.874407,
+          "box": [
+            701.596059,
+            166.474966,
+            981.150069,
+            735.622078
+          ],
+          "changed_px": 21188,
+          "mask_px": 18674
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 39,
+        "measured_cm": {
+          "height": 159.818351,
+          "base_width_along_axis": 32.82597
+        },
+        "height_methods_cm": {
+          "vertical_lines": 159.818351,
+          "depth_top": 160.407535,
+          "used": "vertical_lines"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.11673,
+          "n_px": 14842,
+          "p90": 1.561818
+        },
+        "height_methods_disagreement_pct": 0.367304,
+        "errors_pct": {
+          "height": -0.113531
+        },
+        "primary": "height",
+        "n_lines": 39,
+        "line_spread_pct": 14.591993,
+        "primary_error_pct": -0.113531,
+        "measurement_rel_sigma_pct": 6.386664,
+        "pass": true,
+        "status": "pass",
+        "seconds": 42.840226,
+        "usage": {
+          "input_tokens": 51254,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 527,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 12.778943
+      },
+      "C": {
+        "attempt": 1,
+        "dir": "runs/gen/lythwood_bedroom/lamp_auto/B/attempt_1",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.874407,
+          "box": [
+            701.596059,
+            166.474966,
+            981.150069,
+            735.622078
+          ],
+          "changed_px": 21188,
+          "mask_px": 18674
+        },
+        "product": "floor_lamp",
+        "real_cm": {
+          "width": 45.0,
+          "depth": 45.0,
+          "height": 160.0
+        },
+        "tolerance": 0.07,
+        "floor_contact_lines": 39,
+        "measured_cm": {
+          "height": 159.818351,
+          "base_width_along_axis": 32.82597
+        },
+        "height_methods_cm": {
+          "vertical_lines": 159.818351,
+          "depth_top": 160.407535,
+          "used": "vertical_lines"
+        },
+        "depth_info": {
+          "depth_scale_ratio": 1.11673,
+          "n_px": 14842,
+          "p90": 1.561818
+        },
+        "height_methods_disagreement_pct": 0.367304,
+        "errors_pct": {
+          "height": -0.113531
+        },
+        "primary": "height",
+        "n_lines": 39,
+        "line_spread_pct": 14.591993,
+        "primary_error_pct": -0.113531,
+        "measurement_rel_sigma_pct": 6.386664,
+        "pass": true,
+        "status": "pass",
+        "seconds": 42.840226,
+        "usage": {
+          "input_tokens": 51254,
+          "cached_input_tokens": 40192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 527,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 12.778943,
+        "attempts_used": 1,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/lythwood_bedroom/lamp_auto/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.874407,
+            "box": [
+              701.596059,
+              166.474966,
+              981.150069,
+              735.622078
+            ],
+            "changed_px": 21188,
+            "mask_px": 18674
+          },
+          "product": "floor_lamp",
+          "real_cm": {
+            "width": 45.0,
+            "depth": 45.0,
+            "height": 160.0
+          },
+          "tolerance": 0.07,
+          "floor_contact_lines": 39,
+          "measured_cm": {
+            "height": 159.818351,
+            "base_width_along_axis": 32.82597
+          },
+          "height_methods_cm": {
+            "vertical_lines": 159.818351,
+            "depth_top": 160.407535,
+            "used": "vertical_lines"
+          },
+          "depth_info": {
+            "depth_scale_ratio": 1.11673,
+            "n_px": 14842,
+            "p90": 1.561818
+          },
+          "height_methods_disagreement_pct": 0.367304,
+          "errors_pct": {
+            "height": -0.113531
+          },
+          "primary": "height",
+          "n_lines": 39,
+          "line_spread_pct": 14.591993,
+          "primary_error_pct": -0.113531,
+          "measurement_rel_sigma_pct": 6.386664,
+          "pass": true,
+          "status": "pass",
+          "seconds": 42.840226,
+          "usage": {
+            "input_tokens": 51254,
+            "cached_input_tokens": 40192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 527,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 12.778943
+        }
+      ],
+      "wall_seconds": 0.630441
+    },
+    {
+      "room": "lythwood_bedroom",
+      "case": "rug_auto",
+      "product": "rug_200x140",
+      "real_cm": {
+        "width": 200.0,
+        "depth": 140.0,
+        "height": 1.0
+      },
+      "A": {
+        "locate": {
+          "found": true,
+          "how": "new pixels of the product class (Mask2Former) + SAM 2",
+          "sam_score": 0.789191,
+          "box": [
+            490.0,
+            507.0,
+            1267.0,
+            1023
+          ],
+          "changed_px": 112137,
+          "mask_px": 100192
+        },
+        "product": "rug_200x140",
+        "real_cm": {
+          "width": 200.0,
+          "depth": 140.0,
+          "height": 1.0
+        },
+        "tolerance": 0.07,
+        "measured_cm": {
+          "length": 144.057368,
+          "width": 135.576455
+        },
+        "errors_pct": {
+          "length": -27.971316,
+          "width": -3.159675
+        },
+        "primary": "footprint (worst of length / width)",
+        "primary_error_pct": -27.971316,
+        "measurement_rel_sigma_pct": 5.310673,
+        "pass": false,
+        "status": "fail",
+        "reason": "footprint (worst of length / width) too small by 28%",
+        "seconds": 30.009905,
+        "usage": {
+          "input_tokens": 48850,
+          "cached_input_tokens": 43264,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 258,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 13.367955
+      },
+      "B": {
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.906193,
+          "box": [
+            456.697733,
+            451.530317,
+            1401.130409,
+            1023
+          ],
+          "changed_px": 47892,
+          "mask_px": 57547
+        },
+        "product": "rug_200x140",
+        "real_cm": {
+          "width": 200.0,
+          "depth": 140.0,
+          "height": 1.0
+        },
+        "tolerance": 0.07,
+        "measured_cm": {
+          "length": 122.558741,
+          "width": 103.11553
+        },
+        "errors_pct": {
+          "length": -38.72063,
+          "width": -26.34605
+        },
+        "primary": "footprint (worst of length / width)",
+        "primary_error_pct": -38.72063,
+        "measurement_rel_sigma_pct": 5.310673,
+        "pass": false,
+        "status": "fail",
+        "reason": "footprint (worst of length / width) too small by 39%",
+        "seconds": 36.688263,
+        "usage": {
+          "input_tokens": 52812,
+          "cached_input_tokens": 45056,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 294,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 11.729122
+      },
+      "C": {
+        "attempt": 2,
+        "dir": "runs/gen/lythwood_bedroom/rug_auto/C/attempt_2",
+        "locate": {
+          "found": true,
+          "how": "planned box",
+          "sam_score": 0.93883,
+          "box": [
+            456.697733,
+            451.530317,
+            1401.130409,
+            1023
+          ],
+          "changed_px": 104178,
+          "mask_px": 122525
+        },
+        "product": "rug_200x140",
+        "real_cm": {
+          "width": 200.0,
+          "depth": 140.0,
+          "height": 1.0
+        },
+        "tolerance": 0.07,
+        "measured_cm": {
+          "length": 190.818303,
+          "width": 138.555371
+        },
+        "errors_pct": {
+          "length": -4.590849,
+          "width": -1.031878
+        },
+        "primary": "footprint (worst of length / width)",
+        "primary_error_pct": -4.590849,
+        "measurement_rel_sigma_pct": 5.310673,
+        "pass": true,
+        "status": "pass",
+        "seconds": 38.204218,
+        "usage": {
+          "input_tokens": 53229,
+          "cached_input_tokens": 40448,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 407,
+          "reasoning_output_tokens": 0
+        },
+        "drift_raw": 12.89948,
+        "attempts_used": 2,
+        "accepted": true
+      },
+      "C_attempts": [
+        {
+          "attempt": 1,
+          "dir": "runs/gen/lythwood_bedroom/rug_auto/B/attempt_1",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.906193,
+            "box": [
+              456.697733,
+              451.530317,
+              1401.130409,
+              1023
+            ],
+            "changed_px": 47892,
+            "mask_px": 57547
+          },
+          "product": "rug_200x140",
+          "real_cm": {
+            "width": 200.0,
+            "depth": 140.0,
+            "height": 1.0
+          },
+          "tolerance": 0.07,
+          "measured_cm": {
+            "length": 122.558741,
+            "width": 103.11553
+          },
+          "errors_pct": {
+            "length": -38.72063,
+            "width": -26.34605
+          },
+          "primary": "footprint (worst of length / width)",
+          "primary_error_pct": -38.72063,
+          "measurement_rel_sigma_pct": 5.310673,
+          "pass": false,
+          "status": "fail",
+          "reason": "footprint (worst of length / width) too small by 39%",
+          "seconds": 36.688263,
+          "usage": {
+            "input_tokens": 52812,
+            "cached_input_tokens": 45056,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 294,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 11.729122
+        },
+        {
+          "attempt": 2,
+          "dir": "runs/gen/lythwood_bedroom/rug_auto/C/attempt_2",
+          "locate": {
+            "found": true,
+            "how": "planned box",
+            "sam_score": 0.93883,
+            "box": [
+              456.697733,
+              451.530317,
+              1401.130409,
+              1023
+            ],
+            "changed_px": 104178,
+            "mask_px": 122525
+          },
+          "product": "rug_200x140",
+          "real_cm": {
+            "width": 200.0,
+            "depth": 140.0,
+            "height": 1.0
+          },
+          "tolerance": 0.07,
+          "measured_cm": {
+            "length": 190.818303,
+            "width": 138.555371
+          },
+          "errors_pct": {
+            "length": -4.590849,
+            "width": -1.031878
+          },
+          "primary": "footprint (worst of length / width)",
+          "primary_error_pct": -4.590849,
+          "measurement_rel_sigma_pct": 5.310673,
+          "pass": true,
+          "status": "pass",
+          "seconds": 38.204218,
+          "usage": {
+            "input_tokens": 53229,
+            "cached_input_tokens": 40448,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 407,
+            "reasoning_output_tokens": 0
+          },
+          "drift_raw": 12.89948
+        }
+      ],
+      "wall_seconds": 1.07213
+    }
+  ]
+}

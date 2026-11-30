@@ -1,0 +1,236 @@
+{
+  "room_id": "akron_living",
+  "request": {
+    "product_id": "floor_lamp",
+    "anchor_px": [
+      560.0,
+      720.0
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "lamp_by_window"
+  },
+  "product": {
+    "id": "floor_lamp",
+    "name": "floor lamp",
+    "dims_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "placement": "free"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [],
+  "pose": {
+    "center_cam_m": [
+      -1.260061,
+      1.260061,
+      3.835253
+    ],
+    "center_floor_st_m": [
+      -1.899585,
+      -3.562628
+    ],
+    "center_px": [
+      560.0,
+      720.0
+    ],
+    "x_axis": [
+      0.691513,
+      0.000385,
+      0.722364
+    ],
+    "z_axis_front": [
+      0.722364,
+      -0.00022,
+      -0.691513
+    ],
+    "distance_m": 4.037417,
+    "depth_z_m": 3.835253,
+    "front_vs_camera_deg": 28.066423
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -1.578184,
+        1.260024,
+        3.828312
+      ],
+      [
+        -1.267003,
+        1.260197,
+        4.153375
+      ],
+      [
+        -0.941939,
+        1.260098,
+        3.842195
+      ],
+      [
+        -1.25312,
+        1.259925,
+        3.517131
+      ],
+      [
+        -1.578012,
+        -0.339976,
+        3.829
+      ],
+      [
+        -1.266832,
+        -0.339803,
+        4.154063
+      ],
+      [
+        -0.941768,
+        -0.339902,
+        3.842883
+      ],
+      [
+        -1.252949,
+        -0.340075,
+        3.517819
+      ]
+    ],
+    "corners_px": [
+      [
+        507.014762,
+        720.371021
+      ],
+      [
+        574.873405,
+        704.089252
+      ],
+      [
+        612.793788,
+        719.630319
+      ],
+      [
+        542.436014,
+        738.788982
+      ],
+      [
+        507.089962,
+        455.788106
+      ],
+      [
+        574.931482,
+        460.213176
+      ],
+      [
+        612.849779,
+        456.003378
+      ],
+      [
+        542.510939,
+        450.797867
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -1.674585,
+        -3.787628
+      ],
+      [
+        -2.124585,
+        -3.787628
+      ],
+      [
+        -2.124585,
+        -3.337628
+      ],
+      [
+        -1.674585,
+        -3.337628
+      ]
+    ],
+    "footprint_px": [
+      [
+        507.014762,
+        720.371021
+      ],
+      [
+        574.873405,
+        704.089252
+      ],
+      [
+        612.793788,
+        719.630319
+      ],
+      [
+        542.436014,
+        738.788982
+      ]
+    ],
+    "silhouette_bbox_px": [
+      520.20826,
+      452.384075,
+      598.471947,
+      728.453061
+    ],
+    "silhouette_area_px": 6786
+  },
+  "target": {
+    "base_px": [
+      560.0,
+      720.0
+    ],
+    "top_px": [
+      560.065561,
+      455.895936
+    ],
+    "height_px": 264.104072,
+    "height_px_sigma": 4.161953,
+    "height_px_mc_mean": 265.777758,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 380,
+      "counts": {
+        "free floor": 380,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 3.534486
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.0,
+        "clearance_m": 1.09978
+      }
+    ],
+    "window_covered_frac": 0.019342,
+    "target_frac_of_image": 0.257914,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.037708,
+    "edit_margin_px": 8,
+    "shadow_assumption": "hard light: footprint swept 40 deg sun elevation (assumed)",
+    "expected": "accept"
+  },
+  "wall": null
+}

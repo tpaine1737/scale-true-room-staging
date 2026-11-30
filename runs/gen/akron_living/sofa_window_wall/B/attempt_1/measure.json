@@ -1,0 +1,57 @@
+{
+  "locate": {
+    "found": true,
+    "how": "planned box",
+    "sam_score": 0.919437,
+    "box": [
+      0,
+      473.70542,
+      621.48452,
+      885.199745
+    ],
+    "changed_px": 124944,
+    "mask_px": 67996
+  },
+  "product": "sofa_3seat",
+  "real_cm": {
+    "width": 210.0,
+    "depth": 90.0,
+    "height": 85.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 164,
+  "measured_cm": {
+    "height": 78.59433,
+    "base_width_along_axis": 228.372807
+  },
+  "height_methods_cm": {
+    "vertical_lines": 65.539526,
+    "depth_top": 78.59433,
+    "used": "depth_top"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.055953,
+    "n_px": 63118,
+    "p90": 0.712968
+  },
+  "errors_pct": {
+    "height": -7.536082
+  },
+  "primary": "height",
+  "n_lines": 34,
+  "line_spread_pct": 17.371788,
+  "primary_error_pct": -7.536082,
+  "measurement_rel_sigma_pct": 1.605028,
+  "pass": false,
+  "status": "fail",
+  "reason": "height too small by 8%",
+  "seconds": 39.295762,
+  "usage": {
+    "input_tokens": 53028,
+    "cached_input_tokens": 40448,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 401,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 7.880153
+}

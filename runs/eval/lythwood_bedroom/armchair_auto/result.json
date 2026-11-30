@@ -1,0 +1,243 @@
+{
+  "room": "lythwood_bedroom",
+  "case": "armchair_auto",
+  "product": "armchair",
+  "real_cm": {
+    "width": 80.0,
+    "depth": 85.0,
+    "height": 95.0
+  },
+  "A": {
+    "locate": {
+      "found": true,
+      "how": "new pixels of the product class (Mask2Former) + SAM 2",
+      "sam_score": 0.891427,
+      "box": [
+        592.0,
+        328.0,
+        1051.0,
+        860.0
+      ],
+      "changed_px": 201084,
+      "mask_px": 72298
+    },
+    "product": "armchair",
+    "real_cm": {
+      "width": 80.0,
+      "depth": 85.0,
+      "height": 95.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 97,
+    "measured_cm": {
+      "height": 100.881619,
+      "base_width_along_axis": 102.672167
+    },
+    "height_methods_cm": {
+      "vertical_lines": 79.150302,
+      "depth_top": 100.881619,
+      "used": "depth_top"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.108361,
+      "n_px": 66739,
+      "p90": 0.917691
+    },
+    "errors_pct": {
+      "height": 6.191178
+    },
+    "primary": "height",
+    "n_lines": 20,
+    "line_spread_pct": 27.85194,
+    "primary_error_pct": 6.191178,
+    "measurement_rel_sigma_pct": 5.312855,
+    "pass": true,
+    "status": "pass",
+    "seconds": 31.36689,
+    "usage": {
+      "input_tokens": 46894,
+      "cached_input_tokens": 42752,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 335,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 16.416182
+  },
+  "B": {
+    "locate": {
+      "found": true,
+      "how": "planned box",
+      "sam_score": 0.626145,
+      "box": [
+        544.90718,
+        338.697046,
+        1169.94286,
+        1023
+      ],
+      "changed_px": 277220,
+      "mask_px": 122741
+    },
+    "product": "armchair",
+    "real_cm": {
+      "width": 80.0,
+      "depth": 85.0,
+      "height": 95.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 137,
+    "measured_cm": {
+      "height": 95.534218,
+      "base_width_along_axis": 116.89955
+    },
+    "height_methods_cm": {
+      "vertical_lines": 64.150929,
+      "depth_top": 95.534218,
+      "used": "depth_top"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.095184,
+      "n_px": 90035,
+      "p90": 0.812567
+    },
+    "errors_pct": {
+      "height": 0.562335
+    },
+    "primary": "height",
+    "n_lines": 28,
+    "line_spread_pct": 29.809374,
+    "primary_error_pct": 0.562335,
+    "measurement_rel_sigma_pct": 5.312855,
+    "pass": true,
+    "status": "pass",
+    "seconds": 36.160058,
+    "usage": {
+      "input_tokens": 51166,
+      "cached_input_tokens": 40192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 468,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 15.953174
+  },
+  "C": {
+    "attempt": 1,
+    "dir": "runs/gen/lythwood_bedroom/armchair_auto/B/attempt_1",
+    "locate": {
+      "found": true,
+      "how": "planned box",
+      "sam_score": 0.626145,
+      "box": [
+        544.90718,
+        338.697046,
+        1169.94286,
+        1023
+      ],
+      "changed_px": 277220,
+      "mask_px": 122741
+    },
+    "product": "armchair",
+    "real_cm": {
+      "width": 80.0,
+      "depth": 85.0,
+      "height": 95.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 137,
+    "measured_cm": {
+      "height": 95.534218,
+      "base_width_along_axis": 116.89955
+    },
+    "height_methods_cm": {
+      "vertical_lines": 64.150929,
+      "depth_top": 95.534218,
+      "used": "depth_top"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.095184,
+      "n_px": 90035,
+      "p90": 0.812567
+    },
+    "errors_pct": {
+      "height": 0.562335
+    },
+    "primary": "height",
+    "n_lines": 28,
+    "line_spread_pct": 29.809374,
+    "primary_error_pct": 0.562335,
+    "measurement_rel_sigma_pct": 5.312855,
+    "pass": true,
+    "status": "pass",
+    "seconds": 36.160058,
+    "usage": {
+      "input_tokens": 51166,
+      "cached_input_tokens": 40192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 468,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 15.953174,
+    "attempts_used": 1,
+    "accepted": true
+  },
+  "C_attempts": [
+    {
+      "attempt": 1,
+      "dir": "runs/gen/lythwood_bedroom/armchair_auto/B/attempt_1",
+      "locate": {
+        "found": true,
+        "how": "planned box",
+        "sam_score": 0.626145,
+        "box": [
+          544.90718,
+          338.697046,
+          1169.94286,
+          1023
+        ],
+        "changed_px": 277220,
+        "mask_px": 122741
+      },
+      "product": "armchair",
+      "real_cm": {
+        "width": 80.0,
+        "depth": 85.0,
+        "height": 95.0
+      },
+      "tolerance": 0.07,
+      "floor_contact_lines": 137,
+      "measured_cm": {
+        "height": 95.534218,
+        "base_width_along_axis": 116.89955
+      },
+      "height_methods_cm": {
+        "vertical_lines": 64.150929,
+        "depth_top": 95.534218,
+        "used": "depth_top"
+      },
+      "depth_info": {
+        "depth_scale_ratio": 1.095184,
+        "n_px": 90035,
+        "p90": 0.812567
+      },
+      "errors_pct": {
+        "height": 0.562335
+      },
+      "primary": "height",
+      "n_lines": 28,
+      "line_spread_pct": 29.809374,
+      "primary_error_pct": 0.562335,
+      "measurement_rel_sigma_pct": 5.312855,
+      "pass": true,
+      "status": "pass",
+      "seconds": 36.160058,
+      "usage": {
+        "input_tokens": 51166,
+        "cached_input_tokens": 40192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 468,
+        "reasoning_output_tokens": 0
+      },
+      "drift_raw": 15.953174
+    }
+  ],
+  "wall_seconds": 0.662632
+}

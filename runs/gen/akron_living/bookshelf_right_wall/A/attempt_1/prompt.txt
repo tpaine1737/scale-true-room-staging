@@ -1,0 +1,6 @@
+Use case: precise-object-edit
+Input images: Image 1 = edit target (photo of a living room).
+Primary request: Add a tall open bookshelf with five fixed shelves holding a few plain books and storage boxes against the long wall on the right in this room photo. Real size 80 cm wide, 30 cm deep, 180 cm high.
+Materials/textures: light oak veneer with a satin finish; books with plain unlabeled spines.
+Constraints: photorealistic; keep the rest of the room unchanged; output the full room photo with the same framing.
+Avoid: labels or text; extra objects.

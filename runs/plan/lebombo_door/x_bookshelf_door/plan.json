@@ -1,0 +1,244 @@
+{
+  "room_id": "lebombo_door",
+  "request": {
+    "product_id": "bookshelf",
+    "anchor_px": [
+      290.0,
+      880.0
+    ],
+    "against_wall": true,
+    "axis": "auto",
+    "label": "x_bookshelf_door"
+  },
+  "product": {
+    "id": "bookshelf",
+    "name": "bookshelf",
+    "dims_cm": {
+      "width": 80.0,
+      "depth": 30.0,
+      "height": 180.0
+    },
+    "placement": "against_wall"
+  },
+  "accepted": false,
+  "reasons": [
+    "blocks a door (10 cm from it, 92% covered)"
+  ],
+  "warnings": [],
+  "pose": {
+    "center_cam_m": [
+      -1.277335,
+      0.976877,
+      2.064509
+    ],
+    "center_floor_st_m": [
+      -1.615617,
+      -1.576476
+    ],
+    "center_px": [
+      321.00441,
+      853.852032
+    ],
+    "x_axis": [
+      0.986737,
+      0.017497,
+      -0.161382
+    ],
+    "z_axis_front": [
+      -0.161833,
+      0.183627,
+      -0.969583
+    ],
+    "distance_m": 2.257321,
+    "depth_z_m": 2.064509,
+    "front_vs_camera_deg": 44.297484
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -1.647755,
+        0.942334,
+        2.2745
+      ],
+      [
+        -0.858366,
+        0.956332,
+        2.145394
+      ],
+      [
+        -0.906915,
+        1.01142,
+        1.854519
+      ],
+      [
+        -1.696305,
+        0.997422,
+        1.983625
+      ],
+      [
+        -1.670559,
+        -0.826778,
+        1.943258
+      ],
+      [
+        -0.88117,
+        -0.81278,
+        1.814152
+      ],
+      [
+        -0.92972,
+        -0.757692,
+        1.523277
+      ],
+      [
+        -1.719109,
+        -0.77169,
+        1.652383
+      ]
+    ],
+    "corners_px": [
+      [
+        244.614186,
+        811.318878
+      ],
+      [
+        478.945028,
+        834.045137
+      ],
+      [
+        414.69423,
+        906.017391
+      ],
+      [
+        150.183382,
+        875.274223
+      ],
+      [
+        146.921442,
+        204.621391
+      ],
+      [
+        417.085751,
+        188.320969
+      ],
+      [
+        327.051182,
+        152.640624
+      ],
+      [
+        16.363571,
+        174.598285
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -1.765617,
+        -1.976476
+      ],
+      [
+        -1.765617,
+        -1.176476
+      ],
+      [
+        -1.465617,
+        -1.176476
+      ],
+      [
+        -1.465617,
+        -1.976476
+      ]
+    ],
+    "footprint_px": [
+      [
+        244.614186,
+        811.318878
+      ],
+      [
+        478.945028,
+        834.045137
+      ],
+      [
+        414.69423,
+        906.017391
+      ],
+      [
+        150.183382,
+        875.274223
+      ]
+    ],
+    "silhouette_bbox_px": [
+      16.363571,
+      152.640624,
+      478.945028,
+      906.017391
+    ],
+    "silhouette_area_px": 265029
+  },
+  "target": {
+    "base_px": [
+      321.00441,
+      853.852032
+    ],
+    "top_px": [
+      226.074693,
+      181.779817
+    ],
+    "height_px": 678.74348,
+    "height_px_sigma": 24.794451,
+    "height_px_mc_mean": 678.122421,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 444,
+      "counts": {
+        "free floor": 444,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.917634,
+        "clearance_m": 0.099565
+      }
+    ],
+    "window_covered_frac": 0.0,
+    "target_frac_of_image": 0.662835,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.229493,
+    "edit_margin_px": 20,
+    "shadow_assumption": "hard light: footprint swept 40 deg sun elevation (assumed)",
+    "expected": "reject"
+  },
+  "wall": {
+    "axis": "s",
+    "offset_m": -1.785617,
+    "extent_m": [
+      -2.840831,
+      1.499169
+    ],
+    "room_side": 1,
+    "anchor_distance_m": 0.280287,
+    "gap_m": 0.02,
+    "shift_along_m": 0.0
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "locate": {
+    "found": true,
+    "how": "new pixels of the product class (Mask2Former) + SAM 2",
+    "sam_score": 0.981047,
+    "box": [
+      149.2,
+      554.2,
+      1064.8,
+      1023
+    ],
+    "changed_px": 135789,
+    "mask_px": 112307
+  },
+  "product": "rug_200x140",
+  "real_cm": {
+    "width": 200.0,
+    "depth": 140.0,
+    "height": 1.0
+  },
+  "tolerance": 0.07,
+  "measured_cm": {
+    "length": 258.105783,
+    "width": 192.531429
+  },
+  "errors_pct": {
+    "length": 29.052891,
+    "width": 37.52245
+  },
+  "primary": "footprint (worst of length / width)",
+  "primary_error_pct": 37.52245,
+  "measurement_rel_sigma_pct": 1.546035,
+  "pass": false,
+  "status": "fail",
+  "reason": "footprint (worst of length / width) too large by 38%",
+  "seconds": 35.292329,
+  "usage": {
+    "input_tokens": 48711,
+    "cached_input_tokens": 30464,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 288,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 9.857707
+}

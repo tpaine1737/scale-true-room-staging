@@ -1,0 +1,86 @@
+{
+  "room_id": "lythwood_bedroom",
+  "case": "rug_auto",
+  "variant": "C",
+  "attempt": 2,
+  "product": {
+    "id": "rug_200x140",
+    "name": "rug",
+    "dims_cm": {
+      "width": 200.0,
+      "depth": 140.0,
+      "height": 1.0
+    },
+    "placement": "flat"
+  },
+  "plan": "runs/plan/lythwood_bedroom/rug_auto",
+  "backend": "codex_image_gen",
+  "model": "gpt-image-2 (Codex built-in image_gen)",
+  "template_version": "v1",
+  "cache_key": "86e634902f41495c8cb7cbac",
+  "cache_hit": true,
+  "seconds": 38.204218,
+  "usage": {
+    "input_tokens": 53229,
+    "cached_input_tokens": 40448,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 407,
+    "reasoning_output_tokens": 0
+  },
+  "backend_meta": {
+    "thread_id": "01a22cf9-2bf2-77e0-b49e-ebd42cba13a8",
+    "codex_output": "$CODEX_HOME/generated_images/01a22cf9-2bf2-77e0-b49e-ebd42cba13a8/exec-e46f257d-a84f-4d35-8035-e56684dcd362.png",
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "orchestrator_reasoning_effort": "low",
+    "n_inputs": 2
+  },
+  "raw_size": [
+    1536,
+    1024
+  ],
+  "composite": {
+    "mode": "planned_mask_union_changed",
+    "alignment": {
+      "aligned": true,
+      "ecc": 0.997263,
+      "shift_px": 0.201753,
+      "linear_dev": 0.001339,
+      "warp": [
+        [
+          0.999924,
+          0.000129,
+          -0.192084
+        ],
+        [
+          -9.1e-05,
+          0.998661,
+          0.06171
+        ]
+      ]
+    },
+    "color_fit_gain_offset": [
+      [
+        0.958912,
+        -4.559655
+      ],
+      [
+        0.956792,
+        0.203023
+      ],
+      [
+        0.921903,
+        2.143004
+      ]
+    ],
+    "drift_outside_zone_mean_abs_raw": 12.89948,
+    "drift_outside_zone_mean_abs_after_align_color": 5.105803,
+    "changed_outside_zone_frac": 0.000112,
+    "edit_mask_px": 193994,
+    "composite_mask_px": 194032,
+    "composite_beyond_plan_px": 38,
+    "zone_radius_px": 86
+  },
+  "cost_usd": null,
+  "cost_note": "Codex sign-in (subscription); no per-call price is returned",
+  "timestamp": "2026-11-30T15:04:18+00:00"
+}

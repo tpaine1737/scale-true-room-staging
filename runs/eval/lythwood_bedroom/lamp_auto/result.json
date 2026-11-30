@@ -1,0 +1,247 @@
+{
+  "room": "lythwood_bedroom",
+  "case": "lamp_auto",
+  "product": "floor_lamp",
+  "real_cm": {
+    "width": 45.0,
+    "depth": 45.0,
+    "height": 160.0
+  },
+  "A": {
+    "locate": {
+      "found": true,
+      "how": "new pixels of the product class (Mask2Former) + SAM 2",
+      "sam_score": 0.754621,
+      "box": [
+        767.0,
+        179.0,
+        1038.0,
+        725.0
+      ],
+      "changed_px": 19996,
+      "mask_px": 11257
+    },
+    "product": "floor_lamp",
+    "real_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 26,
+    "measured_cm": {
+      "height": 157.669884,
+      "base_width_along_axis": 18.158036
+    },
+    "height_methods_cm": {
+      "vertical_lines": 157.669884,
+      "depth_top": 158.472458,
+      "used": "vertical_lines"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.088909,
+      "n_px": 7683,
+      "p90": 1.55424
+    },
+    "height_methods_disagreement_pct": 0.506444,
+    "errors_pct": {
+      "height": -1.456323
+    },
+    "primary": "height",
+    "n_lines": 26,
+    "line_spread_pct": 2.575167,
+    "primary_error_pct": -1.456323,
+    "measurement_rel_sigma_pct": 6.386664,
+    "pass": true,
+    "status": "pass",
+    "seconds": 33.803242,
+    "usage": {
+      "input_tokens": 48742,
+      "cached_input_tokens": 43264,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 319,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 12.71942
+  },
+  "B": {
+    "locate": {
+      "found": true,
+      "how": "planned box",
+      "sam_score": 0.874407,
+      "box": [
+        701.596059,
+        166.474966,
+        981.150069,
+        735.622078
+      ],
+      "changed_px": 21188,
+      "mask_px": 18674
+    },
+    "product": "floor_lamp",
+    "real_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 39,
+    "measured_cm": {
+      "height": 159.818351,
+      "base_width_along_axis": 32.82597
+    },
+    "height_methods_cm": {
+      "vertical_lines": 159.818351,
+      "depth_top": 160.407535,
+      "used": "vertical_lines"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.11673,
+      "n_px": 14842,
+      "p90": 1.561818
+    },
+    "height_methods_disagreement_pct": 0.367304,
+    "errors_pct": {
+      "height": -0.113531
+    },
+    "primary": "height",
+    "n_lines": 39,
+    "line_spread_pct": 14.591993,
+    "primary_error_pct": -0.113531,
+    "measurement_rel_sigma_pct": 6.386664,
+    "pass": true,
+    "status": "pass",
+    "seconds": 42.840226,
+    "usage": {
+      "input_tokens": 51254,
+      "cached_input_tokens": 40192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 527,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 12.778943
+  },
+  "C": {
+    "attempt": 1,
+    "dir": "runs/gen/lythwood_bedroom/lamp_auto/B/attempt_1",
+    "locate": {
+      "found": true,
+      "how": "planned box",
+      "sam_score": 0.874407,
+      "box": [
+        701.596059,
+        166.474966,
+        981.150069,
+        735.622078
+      ],
+      "changed_px": 21188,
+      "mask_px": 18674
+    },
+    "product": "floor_lamp",
+    "real_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "tolerance": 0.07,
+    "floor_contact_lines": 39,
+    "measured_cm": {
+      "height": 159.818351,
+      "base_width_along_axis": 32.82597
+    },
+    "height_methods_cm": {
+      "vertical_lines": 159.818351,
+      "depth_top": 160.407535,
+      "used": "vertical_lines"
+    },
+    "depth_info": {
+      "depth_scale_ratio": 1.11673,
+      "n_px": 14842,
+      "p90": 1.561818
+    },
+    "height_methods_disagreement_pct": 0.367304,
+    "errors_pct": {
+      "height": -0.113531
+    },
+    "primary": "height",
+    "n_lines": 39,
+    "line_spread_pct": 14.591993,
+    "primary_error_pct": -0.113531,
+    "measurement_rel_sigma_pct": 6.386664,
+    "pass": true,
+    "status": "pass",
+    "seconds": 42.840226,
+    "usage": {
+      "input_tokens": 51254,
+      "cached_input_tokens": 40192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 527,
+      "reasoning_output_tokens": 0
+    },
+    "drift_raw": 12.778943,
+    "attempts_used": 1,
+    "accepted": true
+  },
+  "C_attempts": [
+    {
+      "attempt": 1,
+      "dir": "runs/gen/lythwood_bedroom/lamp_auto/B/attempt_1",
+      "locate": {
+        "found": true,
+        "how": "planned box",
+        "sam_score": 0.874407,
+        "box": [
+          701.596059,
+          166.474966,
+          981.150069,
+          735.622078
+        ],
+        "changed_px": 21188,
+        "mask_px": 18674
+      },
+      "product": "floor_lamp",
+      "real_cm": {
+        "width": 45.0,
+        "depth": 45.0,
+        "height": 160.0
+      },
+      "tolerance": 0.07,
+      "floor_contact_lines": 39,
+      "measured_cm": {
+        "height": 159.818351,
+        "base_width_along_axis": 32.82597
+      },
+      "height_methods_cm": {
+        "vertical_lines": 159.818351,
+        "depth_top": 160.407535,
+        "used": "vertical_lines"
+      },
+      "depth_info": {
+        "depth_scale_ratio": 1.11673,
+        "n_px": 14842,
+        "p90": 1.561818
+      },
+      "height_methods_disagreement_pct": 0.367304,
+      "errors_pct": {
+        "height": -0.113531
+      },
+      "primary": "height",
+      "n_lines": 39,
+      "line_spread_pct": 14.591993,
+      "primary_error_pct": -0.113531,
+      "measurement_rel_sigma_pct": 6.386664,
+      "pass": true,
+      "status": "pass",
+      "seconds": 42.840226,
+      "usage": {
+        "input_tokens": 51254,
+        "cached_input_tokens": 40192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 527,
+        "reasoning_output_tokens": 0
+      },
+      "drift_raw": 12.778943
+    }
+  ],
+  "wall_seconds": 0.630441
+}

@@ -1,0 +1,86 @@
+{
+  "room_id": "akron_living",
+  "case": "rug_center",
+  "variant": "B",
+  "attempt": 1,
+  "product": {
+    "id": "rug_200x140",
+    "name": "rug",
+    "dims_cm": {
+      "width": 200.0,
+      "depth": 140.0,
+      "height": 1.0
+    },
+    "placement": "flat"
+  },
+  "plan": "runs/plan/akron_living/rug_center",
+  "backend": "codex_image_gen",
+  "model": "gpt-image-2 (Codex built-in image_gen)",
+  "template_version": "v1",
+  "cache_key": "e5bc925dbc90e981fa7ec7e3",
+  "cache_hit": true,
+  "seconds": 36.831265,
+  "usage": {
+    "input_tokens": 51107,
+    "cached_input_tokens": 40192,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 384,
+    "reasoning_output_tokens": 0
+  },
+  "backend_meta": {
+    "thread_id": "01a22ce2-bd63-73f3-80b0-ea14ff82d842",
+    "codex_output": "$CODEX_HOME/generated_images/01a22ce2-bd63-73f3-80b0-ea14ff82d842/exec-21092e86-1fcc-4916-9722-23a602a31102.png",
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "orchestrator_reasoning_effort": "low",
+    "n_inputs": 2
+  },
+  "raw_size": [
+    1536,
+    1024
+  ],
+  "composite": {
+    "mode": "planned_mask_union_changed",
+    "alignment": {
+      "aligned": true,
+      "ecc": 0.992456,
+      "shift_px": 0.694719,
+      "linear_dev": 0.000422,
+      "warp": [
+        [
+          0.999578,
+          0.000131,
+          0.037598
+        ],
+        [
+          -7.5e-05,
+          0.999841,
+          -0.693701
+        ]
+      ]
+    },
+    "color_fit_gain_offset": [
+      [
+        0.958454,
+        2.463398
+      ],
+      [
+        0.94756,
+        4.857409
+      ],
+      [
+        0.950997,
+        4.46225
+      ]
+    ],
+    "drift_outside_zone_mean_abs_raw": 7.703807,
+    "drift_outside_zone_mean_abs_after_align_color": 5.60337,
+    "changed_outside_zone_frac": 0.00226,
+    "edit_mask_px": 94745,
+    "composite_mask_px": 94745,
+    "composite_beyond_plan_px": 0,
+    "zone_radius_px": 71
+  },
+  "cost_usd": null,
+  "cost_note": "Codex sign-in (subscription); no per-call price is returned",
+  "timestamp": "2026-11-30T15:04:14+00:00"
+}

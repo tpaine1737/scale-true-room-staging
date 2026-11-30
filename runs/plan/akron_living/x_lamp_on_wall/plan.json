@@ -1,0 +1,35 @@
+{
+  "room_id": "akron_living",
+  "request": {
+    "product_id": "floor_lamp",
+    "anchor_px": [
+      900.0,
+      600.0
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "x_lamp_on_wall"
+  },
+  "product": {
+    "id": "floor_lamp",
+    "name": "floor lamp",
+    "dims_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "placement": "free"
+  },
+  "accepted": false,
+  "reasons": [
+    "anchor pixel is on wall, not on the floor"
+  ],
+  "warnings": [],
+  "pose": {},
+  "geometry": {},
+  "target": {},
+  "checks": {
+    "expected": "reject"
+  },
+  "wall": null
+}

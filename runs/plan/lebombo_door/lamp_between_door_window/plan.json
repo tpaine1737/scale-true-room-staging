@@ -1,0 +1,233 @@
+{
+  "room_id": "lebombo_door",
+  "request": {
+    "product_id": "floor_lamp",
+    "anchor_px": [
+      650.0,
+      905.0
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "lamp_between_door_window"
+  },
+  "product": {
+    "id": "floor_lamp",
+    "name": "floor lamp",
+    "dims_cm": {
+      "width": 45.0,
+      "depth": 45.0,
+      "height": 160.0
+    },
+    "placement": "free"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [
+    "nudged 2 cm away from a wall"
+  ],
+  "pose": {
+    "center_cam_m": [
+      -0.304531,
+      1.008115,
+      1.830702
+    ],
+    "center_floor_st_m": [
+      -1.540617,
+      -0.578296
+    ],
+    "center_px": [
+      647.820814,
+      909.839293
+    ],
+    "x_axis": [
+      0.986737,
+      0.017497,
+      -0.161382
+    ],
+    "z_axis_front": [
+      -0.161833,
+      0.183627,
+      -0.969583
+    ],
+    "distance_m": 1.645578,
+    "depth_z_m": 1.830702,
+    "front_vs_camera_deg": 20.574441
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        -0.490135,
+        0.962862,
+        2.085169
+      ],
+      [
+        -0.046103,
+        0.970736,
+        2.012547
+      ],
+      [
+        -0.118928,
+        1.053368,
+        1.576235
+      ],
+      [
+        -0.562959,
+        1.045494,
+        1.648857
+      ],
+      [
+        -0.510405,
+        -0.609682,
+        1.790732
+      ],
+      [
+        -0.066373,
+        -0.601808,
+        1.71811
+      ],
+      [
+        -0.139198,
+        -0.519176,
+        1.281798
+      ],
+      [
+        -0.58323,
+        -0.52705,
+        1.35442
+      ]
+    ],
+    "corners_px": [
+      [
+        598.179869,
+        845.609198
+      ],
+      [
+        751.450013,
+        860.473903
+      ],
+      [
+        713.48982,
+        994.807992
+      ],
+      [
+        521.333998,
+        970.093266
+      ],
+      [
+        562.079612,
+        266.026814
+      ],
+      [
+        740.090134,
+        258.940802
+      ],
+      [
+        689.543452,
+        219.375836
+      ],
+      [
+        456.898922,
+        230.865952
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -1.765617,
+        -0.803296
+      ],
+      [
+        -1.765617,
+        -0.353296
+      ],
+      [
+        -1.315617,
+        -0.353296
+      ],
+      [
+        -1.315617,
+        -0.803296
+      ]
+    ],
+    "footprint_px": [
+      [
+        598.179869,
+        845.609198
+      ],
+      [
+        751.450013,
+        860.473903
+      ],
+      [
+        713.48982,
+        994.807992
+      ],
+      [
+        521.333998,
+        970.093266
+      ]
+    ],
+    "silhouette_bbox_px": [
+      503.24535,
+      224.634482,
+      724.649969,
+      956.481717
+    ],
+    "silhouette_area_px": 54252
+  },
+  "target": {
+    "base_px": [
+      647.820814,
+      909.839293
+    ],
+    "top_px": [
+      615.254966,
+      246.564963
+    ],
+    "height_px": 664.073317,
+    "height_px_sigma": 24.063046,
+    "height_px_mc_mean": 663.653375,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 400,
+      "counts": {
+        "free floor": 400,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 0.555624
+      }
+    ],
+    "window_covered_frac": 0.0,
+    "target_frac_of_image": 0.648509,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.091551,
+    "edit_margin_px": 20,
+    "shadow_assumption": "hard light: footprint swept 40 deg sun elevation (assumed)",
+    "expected": "accept"
+  },
+  "wall": null
+}

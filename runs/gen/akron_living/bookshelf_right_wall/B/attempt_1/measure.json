@@ -1,0 +1,56 @@
+{
+  "locate": {
+    "found": true,
+    "how": "planned box",
+    "sam_score": 0.7027,
+    "box": [
+      849.893944,
+      299.990659,
+      1210.015846,
+      893.593615
+    ],
+    "changed_px": 153291,
+    "mask_px": 20955
+  },
+  "product": "bookshelf",
+  "real_cm": {
+    "width": 80.0,
+    "depth": 30.0,
+    "height": 180.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 0,
+  "measured_cm": {
+    "height": 170.776335,
+    "base_width_along_axis": null
+  },
+  "height_methods_cm": {
+    "vertical_lines": null,
+    "depth_top": 170.776335,
+    "used": "depth_top"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.061363,
+    "n_px": 15324,
+    "p90": 1.567371
+  },
+  "errors_pct": {
+    "height": -5.124258
+  },
+  "primary": "height",
+  "n_lines": 0,
+  "line_spread_pct": null,
+  "primary_error_pct": -5.124258,
+  "measurement_rel_sigma_pct": 1.535148,
+  "pass": true,
+  "status": "pass",
+  "seconds": 42.013941,
+  "usage": {
+    "input_tokens": 51272,
+    "cached_input_tokens": 40448,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 473,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 8.900927
+}

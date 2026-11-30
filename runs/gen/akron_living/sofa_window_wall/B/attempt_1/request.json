@@ -1,0 +1,86 @@
+{
+  "room_id": "akron_living",
+  "case": "sofa_window_wall",
+  "variant": "B",
+  "attempt": 1,
+  "product": {
+    "id": "sofa_3seat",
+    "name": "three-seat sofa",
+    "dims_cm": {
+      "width": 210.0,
+      "depth": 90.0,
+      "height": 85.0
+    },
+    "placement": "against_wall"
+  },
+  "plan": "runs/plan/akron_living/sofa_window_wall",
+  "backend": "codex_image_gen",
+  "model": "gpt-image-2 (Codex built-in image_gen)",
+  "template_version": "v1",
+  "cache_key": "f874b15b6885ad92c1dda68e",
+  "cache_hit": true,
+  "seconds": 39.295762,
+  "usage": {
+    "input_tokens": 53028,
+    "cached_input_tokens": 40448,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 401,
+    "reasoning_output_tokens": 0
+  },
+  "backend_meta": {
+    "thread_id": "01a22ce2-bd63-73a1-aa81-f9e9645534ff",
+    "codex_output": "$CODEX_HOME/generated_images/01a22ce2-bd63-73a1-aa81-f9e9645534ff/exec-2f26e2df-93e8-40bb-ba90-3151cb894a0c.png",
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "orchestrator_reasoning_effort": "low",
+    "n_inputs": 2
+  },
+  "raw_size": [
+    1536,
+    1024
+  ],
+  "composite": {
+    "mode": "planned_mask_union_changed",
+    "alignment": {
+      "aligned": true,
+      "ecc": 0.984188,
+      "shift_px": 2.166977,
+      "linear_dev": 0.002147,
+      "warp": [
+        [
+          1.000242,
+          0.000752,
+          -1.128377
+        ],
+        [
+          -0.000135,
+          1.002147,
+          -1.850014
+        ]
+      ]
+    },
+    "color_fit_gain_offset": [
+      [
+        0.966242,
+        1.874703
+      ],
+      [
+        0.957254,
+        4.065225
+      ],
+      [
+        0.94934,
+        5.378517
+      ]
+    ],
+    "drift_outside_zone_mean_abs_raw": 7.880153,
+    "drift_outside_zone_mean_abs_after_align_color": 6.133815,
+    "changed_outside_zone_frac": 0.00234,
+    "edit_mask_px": 135540,
+    "composite_mask_px": 150345,
+    "composite_beyond_plan_px": 14805,
+    "zone_radius_px": 72
+  },
+  "cost_usd": null,
+  "cost_note": "Codex sign-in (subscription); no per-call price is returned",
+  "timestamp": "2026-11-30T15:04:14+00:00"
+}

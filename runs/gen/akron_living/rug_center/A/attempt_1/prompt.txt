@@ -1,0 +1,6 @@
+Use case: precise-object-edit
+Input images: Image 1 = edit target (photo of a living room).
+Primary request: Add a rectangular low-pile wool rug with a subtle abstract pattern on the floor in the middle of the room in this room photo. Real size 200 cm wide, 140 cm deep, 1 cm high.
+Materials/textures: matte wool in muted beige and warm grey, no sheen, flat on the floor.
+Constraints: photorealistic; keep the rest of the room unchanged; output the full room photo with the same framing.
+Avoid: labels or text; extra objects.

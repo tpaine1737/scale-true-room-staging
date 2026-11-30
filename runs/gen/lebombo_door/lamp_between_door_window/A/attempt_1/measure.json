@@ -1,0 +1,51 @@
+{
+  "locate": {
+    "found": true,
+    "how": "new pixels of the product class (Mask2Former) + SAM 2",
+    "sam_score": 0.834043,
+    "box": [
+      347.2,
+      112.2,
+      784.8,
+      1023
+    ],
+    "changed_px": 43693,
+    "mask_px": 14042
+  },
+  "product": "floor_lamp",
+  "real_cm": {
+    "width": 45.0,
+    "depth": 45.0,
+    "height": 160.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 51,
+  "measured_cm": {
+    "height": 18.240715,
+    "base_width_along_axis": 27.306226
+  },
+  "height_methods_cm": {
+    "vertical_lines": 18.240715,
+    "depth_top": 125.921578,
+    "used": "vertical_lines"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.061707,
+    "n_px": 9165,
+    "p90": 0.948388
+  },
+  "height_methods_disagreement_pct": 85.514226,
+  "status": "unreliable",
+  "pass": false,
+  "primary_error_pct": null,
+  "reason": "not measurable: height methods disagree (18 vs 126 cm), object only partly segmented",
+  "seconds": 31.91009,
+  "usage": {
+    "input_tokens": 46892,
+    "cached_input_tokens": 42752,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 318,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 11.896854
+}

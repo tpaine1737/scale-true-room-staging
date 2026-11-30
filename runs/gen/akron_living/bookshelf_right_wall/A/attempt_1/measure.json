@@ -1,0 +1,57 @@
+{
+  "locate": {
+    "found": true,
+    "how": "new pixels of the product class (Mask2Former) + SAM 2",
+    "sam_score": 0.748185,
+    "box": [
+      704.4,
+      317.4,
+      1027.6,
+      818.6
+    ],
+    "changed_px": 117424,
+    "mask_px": 16825
+  },
+  "product": "bookshelf",
+  "real_cm": {
+    "width": 80.0,
+    "depth": 30.0,
+    "height": 180.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 8,
+  "measured_cm": {
+    "height": 185.481076,
+    "base_width_along_axis": 6.420845
+  },
+  "height_methods_cm": {
+    "vertical_lines": 198.745188,
+    "depth_top": 185.481076,
+    "used": "depth_top"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.067843,
+    "n_px": 11151,
+    "p90": 1.690466
+  },
+  "height_methods_disagreement_pct": 6.673929,
+  "errors_pct": {
+    "height": 3.045042
+  },
+  "primary": "height",
+  "n_lines": 2,
+  "line_spread_pct": 1.382726,
+  "primary_error_pct": 3.045042,
+  "measurement_rel_sigma_pct": 1.535148,
+  "pass": true,
+  "status": "pass",
+  "seconds": 34.852417,
+  "usage": {
+    "input_tokens": 48722,
+    "cached_input_tokens": 43264,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 281,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 12.673812
+}

@@ -1,0 +1,48 @@
+{
+  "room_id": "lythwood_bedroom",
+  "case": "rug_auto",
+  "variant": "A",
+  "attempt": 1,
+  "product": {
+    "id": "rug_200x140",
+    "name": "rug",
+    "dims_cm": {
+      "width": 200.0,
+      "depth": 140.0,
+      "height": 1.0
+    },
+    "placement": "flat"
+  },
+  "plan": "runs/plan/lythwood_bedroom/rug_auto",
+  "backend": "codex_image_gen",
+  "model": "gpt-image-2 (Codex built-in image_gen)",
+  "template_version": "v1",
+  "cache_key": "0ff38078445d101b5fd56d7d",
+  "cache_hit": true,
+  "seconds": 30.009905,
+  "usage": {
+    "input_tokens": 48850,
+    "cached_input_tokens": 43264,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 258,
+    "reasoning_output_tokens": 0
+  },
+  "backend_meta": {
+    "thread_id": "01a22cf9-29a6-7113-8c4b-405bd4c5c34b",
+    "codex_output": "$CODEX_HOME/generated_images/01a22cf9-29a6-7113-8c4b-405bd4c5c34b/exec-50b7651f-b1bd-484a-a5c0-487934f8feb7.png",
+    "codex_cli": "codex-cli 0.171.0-alpha.13.2",
+    "orchestrator_reasoning_effort": "low",
+    "n_inputs": 1
+  },
+  "raw_size": [
+    1536,
+    1024
+  ],
+  "composite": {
+    "mode": "none",
+    "mean_abs_diff_raw": 13.367955
+  },
+  "cost_usd": null,
+  "cost_note": "Codex sign-in (subscription); no per-call price is returned",
+  "timestamp": "2026-11-30T15:04:17+00:00"
+}

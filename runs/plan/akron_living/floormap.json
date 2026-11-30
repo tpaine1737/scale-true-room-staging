@@ -1,0 +1,54 @@
+{
+  "walls": [
+    {
+      "axis": "s",
+      "offset": -3.251436,
+      "lo": -5.056102,
+      "hi": 0.383898,
+      "room_side": 1,
+      "support_m": 4.64
+    },
+    {
+      "axis": "t",
+      "offset": -5.095183,
+      "lo": -3.196953,
+      "hi": 0.323047,
+      "room_side": 1,
+      "support_m": 3.48
+    },
+    {
+      "axis": "t",
+      "offset": -0.46992,
+      "lo": -4.396953,
+      "hi": -3.296953,
+      "room_side": 1,
+      "support_m": 1.1
+    },
+    {
+      "axis": "s",
+      "offset": 0.323047,
+      "lo": -5.116102,
+      "hi": -4.636102,
+      "room_side": -1,
+      "support_m": 0.48
+    },
+    {
+      "axis": "s",
+      "offset": -4.471007,
+      "lo": -0.336102,
+      "hi": 0.403898,
+      "room_side": 1,
+      "support_m": 0.74
+    },
+    {
+      "axis": "t",
+      "offset": 0.359308,
+      "lo": -4.496953,
+      "hi": -3.276953,
+      "room_side": -1,
+      "support_m": 1.22
+    }
+  ],
+  "cell_m": 0.02,
+  "free_area_m2": 16.1656
+}

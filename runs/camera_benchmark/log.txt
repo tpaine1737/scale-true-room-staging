@@ -1,0 +1,47 @@
+[     4s] lebombo_0                    all                    f_err   -1.4%  z  -0.4  pitch -0.23  roll +0.05  vanishing_points
+[     7s] lebombo_1                    all                    f_err  +10.3%  z  +1.9  pitch -0.77  roll -0.58  vanishing_points
+[     8s] lebombo_2                    all                    f_err   -2.2%  z  -0.3  pitch +0.14  roll -0.00  vp+prior
+[    10s] lebombo_3                    all                    f_err  +24.5%  z  +0.7  pitch -3.27  roll -0.61  prior
+[    13s] small_empty_room_1_0         all                    f_err   +1.0%  z  +0.3  pitch -0.12  roll +0.28  vanishing_points
+[    14s] small_empty_room_1_1         all                    f_err  -14.6%  z  -0.6  pitch +7.81  roll +2.12  prior
+[    16s] small_empty_room_1_2         all                    f_err   -0.5%  z  -0.2  pitch -0.32  roll +0.25  vanishing_points
+[    17s] small_empty_room_1_3         all                    f_err   +0.6%  z  +0.0  pitch +0.04  roll -0.23  vp+prior
+[    19s] lythwood_room_0              all                    f_err   -3.6%  z  -0.1  pitch +0.60  roll +0.11  prior
+[    21s] lythwood_room_1              all                    f_err   -2.8%  z  -0.4  pitch -1.95  roll -0.97  vp+prior
+[    25s] lythwood_room_2              all                    f_err   -0.6%  z  -0.2  pitch -0.58  roll +0.05  vanishing_points
+[    27s] lythwood_room_3              all                    f_err   +3.0%  z  +0.7  pitch +0.29  roll -0.24  vanishing_points
+[    30s] reading_room_0               all                    f_err  +28.4%  z  +0.8  pitch +1.97  roll -0.59  prior
+[    31s] reading_room_1               all                    f_err   +3.9%  z  +0.8  pitch -0.22  roll +0.15  vanishing_points
+[    33s] reading_room_2               all                    f_err   +3.7%  z  +0.4  pitch -0.37  roll +0.01  vp+prior
+[    36s] reading_room_3               all                    f_err   -3.7%  z  -1.3  pitch -0.04  roll +0.04  vanishing_points
+[    38s] relax_inn_seaview_suite_0    all                    f_err   -3.1%  z  -1.1  pitch -0.29  roll +0.39  vanishing_points
+[    42s] relax_inn_seaview_suite_1    all                    f_err   -7.0%  z  -1.5  pitch -1.47  roll -2.15  vanishing_points
+[    44s] relax_inn_seaview_suite_2    all                    f_err  +52.6%  z  +1.2  pitch -1.14  roll -1.36  prior
+[    49s] relax_inn_seaview_suite_3    all                    f_err   +0.6%  z  +0.2  pitch -0.98  roll -1.40  vanishing_points
+[    50s] small_empty_house_0          all                    f_err   -5.1%  z  -0.2  pitch +1.23  roll +0.66  prior
+[    52s] small_empty_house_1          all                    f_err   -0.5%  z  -0.1  pitch -1.67  roll +0.95  vp+prior
+[    53s] small_empty_house_2          all                    f_err   +0.1%  z  +0.0  pitch +0.13  roll +0.05  vanishing_points
+[    55s] small_empty_house_3          all                    f_err   +0.1%  z  +0.0  pitch +0.06  roll +0.09  vanishing_points
+[    57s] brown_photostudio_05_0       all                    f_err   -9.2%  z  -0.3  pitch +0.42  roll -0.00  prior
+[    59s] brown_photostudio_05_1       all                    f_err  +21.9%  z  +0.6  pitch -1.01  roll -0.12  prior
+[    62s] brown_photostudio_05_2       all                    f_err  +36.4%  z  +0.9  pitch -3.23  roll +0.02  prior
+[    64s] brown_photostudio_05_3       all                    f_err   -2.0%  z  -0.7  pitch +0.25  roll -0.32  vanishing_points
+{
+  "all": {
+    "n_views": 28,
+    "n_ok": 28,
+    "f_abs_err_pct_median": 3.3639450344606914,
+    "f_abs_err_pct_p90": 25.645563839886822,
+    "f_abs_err_pct_max": 52.623160182967446,
+    "f_within_2sigma_frac": 1.0,
+    "pitch_abs_err_deg_median": 0.5019322726480467,
+    "pitch_abs_err_deg_max": 7.807534446803034,
+    "roll_abs_err_deg_median": 0.2436400464995578,
+    "roll_abs_err_deg_max": 2.154153070537437,
+    "f_source_counts": {
+      "prior": 9,
+      "vanishing_points": 14,
+      "vp+prior": 5
+    }
+  }
+}

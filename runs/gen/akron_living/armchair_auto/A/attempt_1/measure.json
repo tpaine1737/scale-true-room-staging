@@ -1,0 +1,57 @@
+{
+  "locate": {
+    "found": true,
+    "how": "new pixels of the product class (Mask2Former) + SAM 2",
+    "sam_score": 0.992719,
+    "box": [
+      657.0,
+      471.0,
+      1142.0,
+      996.0
+    ],
+    "changed_px": 345278,
+    "mask_px": 86248
+  },
+  "product": "armchair",
+  "real_cm": {
+    "width": 80.0,
+    "depth": 85.0,
+    "height": 95.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 110,
+  "measured_cm": {
+    "height": 107.813962,
+    "base_width_along_axis": 141.003219
+  },
+  "height_methods_cm": {
+    "vertical_lines": 73.902134,
+    "depth_top": 107.813962,
+    "used": "depth_top"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.101856,
+    "n_px": 81316,
+    "p90": 0.958922
+  },
+  "errors_pct": {
+    "height": 13.488381
+  },
+  "primary": "height",
+  "n_lines": 22,
+  "line_spread_pct": 24.50886,
+  "primary_error_pct": 13.488381,
+  "measurement_rel_sigma_pct": 1.553469,
+  "pass": false,
+  "status": "fail",
+  "reason": "height too large by 13%",
+  "seconds": 33.185413,
+  "usage": {
+    "input_tokens": 48912,
+    "cached_input_tokens": 42752,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 342,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 14.262075
+}

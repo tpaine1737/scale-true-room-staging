@@ -1,0 +1,6 @@
+Use case: precise-object-edit
+Input images: Image 1 = edit target (photo of a bedroom).
+Primary request: Add a lounge armchair with a high back, wide armrests and tapered legs in the free space between the bed and the desk in this room photo. Real size 80 cm wide, 85 cm deep, 95 cm high.
+Materials/textures: olive-green boucle fabric (matte, textured); walnut legs.
+Constraints: photorealistic; keep the rest of the room unchanged; output the full room photo with the same framing.
+Avoid: labels or text; extra objects.

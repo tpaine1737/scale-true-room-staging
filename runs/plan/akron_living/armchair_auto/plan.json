@@ -1,0 +1,246 @@
+{
+  "room_id": "akron_living",
+  "request": {
+    "product_id": "armchair",
+    "anchor_px": [
+      861.825666,
+      880.168725
+    ],
+    "against_wall": false,
+    "axis": "auto",
+    "label": "armchair_auto"
+  },
+  "product": {
+    "id": "armchair",
+    "name": "armchair",
+    "dims_cm": {
+      "width": 80.0,
+      "depth": 85.0,
+      "height": 95.0
+    },
+    "placement": "free"
+  },
+  "accepted": true,
+  "reasons": [],
+  "warnings": [],
+  "pose": {
+    "center_cam_m": [
+      0.32098,
+      1.259513,
+      2.165815
+    ],
+    "center_floor_st_m": [
+      -1.786952,
+      -1.266102
+    ],
+    "center_px": [
+      861.825666,
+      880.168725
+    ],
+    "x_axis": [
+      0.722364,
+      -0.00022,
+      -0.691513
+    ],
+    "z_axis_front": [
+      -0.691513,
+      -0.000385,
+      -0.722364
+    ],
+    "distance_m": 2.190026,
+    "depth_z_m": 2.165815,
+    "front_vs_camera_deg": 35.318559
+  },
+  "geometry": {
+    "corners_cam_m": [
+      [
+        0.325927,
+        1.259764,
+        2.749425
+      ],
+      [
+        0.903818,
+        1.259588,
+        2.196214
+      ],
+      [
+        0.316032,
+        1.259261,
+        1.582205
+      ],
+      [
+        -0.261859,
+        1.259437,
+        2.135415
+      ],
+      [
+        0.326029,
+        0.309764,
+        2.749833
+      ],
+      [
+        0.90392,
+        0.309588,
+        2.196623
+      ],
+      [
+        0.316134,
+        0.309261,
+        1.582614
+      ],
+      [
+        -0.261757,
+        0.309437,
+        2.135824
+      ]
+    ],
+    "corners_px": [
+      [
+        843.048851,
+        802.076867
+      ],
+      [
+        1028.53856,
+        875.094361
+      ],
+      [
+        894.45446,
+        1015.870283
+      ],
+      [
+        690.366164,
+        885.387565
+      ],
+      [
+        843.061105,
+        583.316572
+      ],
+      [
+        1028.519405,
+        601.226616
+      ],
+      [
+        894.462483,
+        635.713248
+      ],
+      [
+        690.411143,
+        603.721848
+      ]
+    ],
+    "hidden_edges": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "footprint_floor_st_m": [
+      [
+        -2.211952,
+        -1.666102
+      ],
+      [
+        -2.211952,
+        -0.866102
+      ],
+      [
+        -1.361952,
+        -0.866102
+      ],
+      [
+        -1.361952,
+        -1.666102
+      ]
+    ],
+    "footprint_px": [
+      [
+        843.048851,
+        802.076867
+      ],
+      [
+        1028.53856,
+        875.094361
+      ],
+      [
+        894.45446,
+        1015.870283
+      ],
+      [
+        690.366164,
+        885.387565
+      ]
+    ],
+    "silhouette_bbox_px": [
+      690.366164,
+      583.316572,
+      1028.53856,
+      1015.870283
+    ],
+    "silhouette_area_px": 121247
+  },
+  "target": {
+    "base_px": [
+      861.825666,
+      880.168725
+    ],
+    "top_px": [
+      861.837681,
+      602.456723
+    ],
+    "height_px": 277.712002,
+    "height_px_sigma": 4.314171,
+    "height_px_mc_mean": 278.985821,
+    "n": 30
+  },
+  "checks": {
+    "footprint_cells": {
+      "cells": 1443,
+      "counts": {
+        "free floor": 1443,
+        "furniture/object": 0,
+        "behind a wall": 0,
+        "not visible": 0
+      },
+      "off_map": false
+    },
+    "footprint_nonfree_frac": 0.0,
+    "doors": [
+      {
+        "door": 1,
+        "covered_frac": 0.0,
+        "clearance_m": 2.073685
+      },
+      {
+        "door": 2,
+        "covered_frac": 0.01411,
+        "clearance_m": 2.571178
+      }
+    ],
+    "target_frac_of_image": 0.271203,
+    "occluded_frac": 0.0,
+    "edit_mask_frac_of_image": 0.116929,
+    "edit_margin_px": 8,
+    "shadow_assumption": "hard light: footprint swept 40 deg sun elevation (assumed)",
+    "auto_search": {
+      "n_candidates": 1610,
+      "n_accepted": 939,
+      "rejection_reasons": {
+        "cut by the image border": 366,
+        "blocks a door": 287,
+        "extends beyond the visible floor": 265,
+        "goes through a wall": 77,
+        "collides with existing furniture/object": 15
+      }
+    },
+    "expected": "accept"
+  },
+  "wall": null
+}

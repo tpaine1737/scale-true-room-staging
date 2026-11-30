@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.cache/
+.DS_Store
+# raw downloads (equirect HDRI sources are large; the rendered views live in data/rooms)
+data/_downloads/
+runs/*_log.txt

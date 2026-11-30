@@ -1,0 +1,59 @@
+# Source definitions for every room image used in the repo.
+# `scaletrue prepare-rooms` downloads (into data/_downloads, git-ignored) and renders /
+# resizes each source into data/rooms/<room_id>/image.jpg + room.yaml.
+#
+# priors: real-world reference sizes used for metric scale, each with a 1-sigma
+# uncertainty. They are assumptions, not measurements, and are reported as such.
+# Door sigma is 5 cm, not the ~1 cm manufacturing tolerance: the segmented "door" may
+# include the frame or sill, or miss a part hidden behind a closet track. On akron_living
+# a closet door and the front door measured 198 vs 211 cm with a 3 cm prior (2.7 sigma apart).
+
+working_size: [1536, 1024]   # all rooms are processed at this size (3:2)
+
+rooms:
+  lebombo_door:
+    kind: equirect_view
+    source:
+      name: "Lebombo (Poly Haven HDRI)"
+      url: "https://polyhaven.com/a/lebombo"
+      file_url: "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/lebombo.jpg"
+      md5: "64ac9ae7e4711d96da237d85e929337a"
+      author: "Greg Zaal"
+      license: "CC0 1.0"
+    render: {hfov_deg: 90.0, yaw_deg: 15.0, pitch_deg: -11.0, roll_deg: 1.0}
+    room_type: living_room
+    region: "ZA"
+    priors:
+      door_height_cm: {mean: 203.2, sigma: 5.0, note: "South African standard leaf 813 x 2032 mm; sigma covers what the mask includes (frame, sill, hidden track)"}
+      ceiling_height_cm: {mean: 255.0, sigma: 15.0, note: "generic residential prior"}
+
+  akron_living:
+    kind: photo
+    source:
+      name: "Empty room with grey walls (Unsplash 6u-OwLmA510)"
+      url: "https://unsplash.com/photos/empty-room-with-grey-walls-6u-OwLmA510"
+      file_url: "https://unsplash.com/photos/6u-OwLmA510/download?force=true"
+      author: "Josh Lemmon"
+      license: "Unsplash License"
+      camera: "Nikon Z6III (lens/focal length not published; EXIF stripped)"
+    room_type: living_room
+    region: "US"
+    priors:
+      door_height_cm: {mean: 203.2, sigma: 5.0, note: "US standard leaf 80 in; sigma covers what the mask includes (frame, sill, hidden track)"}
+      ceiling_height_cm: {mean: 244.0, sigma: 10.0, note: "US ranch house, 8 ft standard ceiling"}
+
+  lythwood_bedroom:
+    kind: equirect_view
+    source:
+      name: "Lythwood Room (Poly Haven HDRI)"
+      url: "https://polyhaven.com/a/lythwood_room"
+      file_url: "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/lythwood_room.jpg"
+      md5: "004ed677597376a17b4642f4d6e61883"
+      author: "Greg Zaal"
+      license: "CC0 1.0"
+    render: {hfov_deg: 95.0, yaw_deg: 250.0, pitch_deg: -14.0, roll_deg: 0.5}
+    room_type: bedroom
+    region: "ZA"
+    priors:
+      door_height_cm: {mean: 203.2, sigma: 5.0, note: "South African standard leaf 813 x 2032 mm; sigma covers what the mask includes (frame, sill, hidden track)"}
+      ceiling_height_cm: {mean: 255.0, sigma: 15.0, note: "generic residential prior"}

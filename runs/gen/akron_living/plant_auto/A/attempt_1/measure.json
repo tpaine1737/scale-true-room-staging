@@ -1,0 +1,58 @@
+{
+  "locate": {
+    "found": true,
+    "how": "new pixels of the product class (Mask2Former) + SAM 2",
+    "sam_score": 0.971191,
+    "box": [
+      723.0,
+      399.0,
+      1100.0,
+      819.0
+    ],
+    "changed_px": 297644,
+    "mask_px": 42919
+  },
+  "product": "potted_plant",
+  "real_cm": {
+    "width": 60.0,
+    "depth": 60.0,
+    "height": 120.0
+  },
+  "tolerance": 0.07,
+  "floor_contact_lines": 44,
+  "measured_cm": {
+    "height": 137.703223,
+    "base_width_along_axis": 98.106757
+  },
+  "height_methods_cm": {
+    "vertical_lines": 143.485688,
+    "depth_top": 137.703223,
+    "used": "depth_top"
+  },
+  "depth_info": {
+    "depth_scale_ratio": 1.080306,
+    "n_px": 35320,
+    "p90": 1.253039
+  },
+  "height_methods_disagreement_pct": 4.029995,
+  "errors_pct": {
+    "height": 14.752685
+  },
+  "primary": "height",
+  "n_lines": 44,
+  "line_spread_pct": 8.706558,
+  "primary_error_pct": 14.752685,
+  "measurement_rel_sigma_pct": 1.553991,
+  "pass": false,
+  "status": "fail",
+  "reason": "height too large by 15%",
+  "seconds": 35.029442,
+  "usage": {
+    "input_tokens": 48694,
+    "cached_input_tokens": 42752,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 292,
+    "reasoning_output_tokens": 0
+  },
+  "drift_raw": 14.112387
+}
